@@ -18,14 +18,14 @@ body{background:var(--space);color:var(--iv);font-family:var(--fb);overflow-x:hi
 #gate.gone{opacity:0;visibility:hidden;pointer-events:none}
 #gate-logo{font-family:var(--fd);font-size:clamp(2.4rem,6vw,4rem);font-weight:700;color:var(--iv);letter-spacing:-.04em}
 #gate-logo span{color:var(--cr)}
-#gate-sub{font-family:var(--fm);font-size:clamp(0.42rem,0.6vw,0.55rem);letter-spacing:.22em;text-transform:uppercase;color:var(--st);opacity:.6}
+#gate-sub{font-family:var(--fm);font-size:clamp(0.625rem,0.6vw,0.7rem);letter-spacing:.22em;text-transform:uppercase;color:var(--st);opacity:.6}
 #gate-form{display:flex;flex-direction:column;align-items:center;gap:1rem;margin-top:1rem}
 #gate-input{background:transparent;border:none;border-bottom:1px solid rgba(245,240,232,.2);padding:.6rem 0;font-family:var(--fm);font-size:clamp(0.7rem,1vw,0.9rem);letter-spacing:.14em;color:var(--iv);text-align:center;width:200px;outline:none;transition:border-color .2s}
 #gate-input:focus{border-color:var(--cr)}
 #gate-input::placeholder{color:rgba(245,240,232,.25);letter-spacing:.2em}
-#gate-btn{font-family:var(--fm);font-size:clamp(0.42rem,0.6vw,0.55rem);letter-spacing:.2em;text-transform:uppercase;color:var(--iv);background:none;border:1px solid rgba(245,240,232,.2);padding:.55rem 1.6rem;cursor:pointer;transition:border-color .2s,color .2s}
+#gate-btn{font-family:var(--fm);font-size:clamp(0.625rem,0.6vw,0.7rem);letter-spacing:.2em;text-transform:uppercase;color:var(--iv);background:none;border:1px solid rgba(245,240,232,.2);padding:.55rem 1.6rem;cursor:pointer;transition:border-color .2s,color .2s}
 #gate-btn:hover{border-color:var(--cr);color:var(--cr)}
-#gate-err{font-family:var(--fm);font-size:clamp(0.38rem,0.5vw,0.5rem);letter-spacing:.12em;color:var(--cr);opacity:0;transition:opacity .3s}
+#gate-err{font-family:var(--fm);font-size:clamp(0.625rem,0.5vw,0.7rem);letter-spacing:.12em;color:var(--cr);opacity:0;transition:opacity .3s}
 #gate-err.show{opacity:1}
 #gate-rule{width:1px;height:3rem;background:linear-gradient(to bottom,transparent,var(--cr),transparent);margin-bottom:.5rem}
 #cur,#curR{display:none}
@@ -38,23 +38,23 @@ body{background:var(--space);color:var(--iv);font-family:var(--fb);overflow-x:hi
 nav{position:fixed;top:0;left:0;right:0;z-index:300;display:flex;justify-content:space-between;align-items:center;padding:1.4rem clamp(1.5rem,4vw,3.5rem);background:rgba(0,13,26,.96);backdrop-filter:blur(14px)}
 .nlogo{font-family:var(--fm);font-size:clamp(0.68rem,0.95vw,0.84rem);letter-spacing:.2em;text-transform:uppercase;color:var(--iv);text-decoration:none;opacity:.82}
 .nlinks{display:flex;gap:2.5rem;list-style:none;align-items:center}
-.nlinks a{font-family:var(--fm);font-size:clamp(0.62rem,0.85vw,0.75rem);letter-spacing:.14em;text-transform:uppercase;color:var(--iv);text-decoration:none;opacity:.45;transition:opacity .2s;position:relative;padding:.2rem 0}
+.nlinks a{font-family:var(--fm);font-size:clamp(0.625rem,0.85vw,0.75rem);letter-spacing:.14em;text-transform:uppercase;color:var(--iv);text-decoration:none;opacity:.45;transition:opacity .2s;position:relative;padding:.2rem 0}
 .nlinks a::after{content:'';position:absolute;bottom:-2px;left:0;width:0;height:1px;background:var(--cr);transition:width .3s}
 .nlinks a:hover{opacity:1}.nlinks a:hover::after{width:100%}
 .nlinks .active-link{opacity:.9;color:var(--st)}
-.hamburger{display:none;flex-direction:column;justify-content:center;gap:5px;background:none;border:none;padding:.5rem;z-index:400;width:36px;height:36px}
+.hamburger{display:none;flex-direction:column;justify-content:center;gap:5px;background:none;border:none;padding:.5rem;z-index:400;width:44px;height:44px;align-items:center}
 .hamburger span{display:block;width:22px;height:1.5px;background:var(--iv);transition:transform .3s,opacity .3s;transform-origin:center}
 .hamburger.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
 .hamburger.open span:nth-child(2){opacity:0;transform:scaleX(0)}
 .hamburger.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
-.drawer{position:fixed;inset:0;background:var(--space);z-index:350;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2.8rem;opacity:0;pointer-events:none;transition:opacity .3s}
+.drawer{position:fixed;inset:0;background:var(--space);z-index:290;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2.8rem;opacity:0;pointer-events:none;transition:opacity .3s;overflow-y:auto;overscroll-behavior:contain}
 .drawer.open{opacity:1;pointer-events:all}
 .drawer a{font-family:var(--fd);font-size:clamp(2.2rem,7vw,3.5rem);color:var(--iv);text-decoration:none;font-style:italic;opacity:.6;transition:opacity .2s,color .2s}
 .drawer a:hover,.drawer a:active{opacity:1;color:var(--st)}
-.drawer-foot{position:absolute;bottom:2rem;font-family:var(--fm);font-size:clamp(0.38rem,0.5vw,0.5rem);letter-spacing:.18em;text-transform:uppercase;color:var(--iv);opacity:.2}
+.drawer-foot{position:absolute;bottom:2rem;font-family:var(--fm);font-size:clamp(0.625rem,0.5vw,0.7rem);letter-spacing:.18em;text-transform:uppercase;color:var(--iv);opacity:.2}
 
 /* HERO — full height for contact, cinematic */
-.hero{height:100svh;min-height:520px;background:var(--space);position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:0 clamp(1.5rem,4vw,4rem)}
+.hero{height:auto;min-height:100svh;background:var(--space);position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:6rem clamp(1.5rem,4vw,4rem) clamp(3rem,6vw,5rem)}
 #eegCanvas{position:absolute;inset:0;width:100%;height:100%;z-index:3;opacity:.35}
 .hgrid{position:absolute;inset:0;background-image:linear-gradient(rgba(102,155,188,.018) 1px,transparent 1px),linear-gradient(90deg,rgba(102,155,188,.018) 1px,transparent 1px);background-size:80px 80px;pointer-events:none}
 .vrule{position:absolute;top:0;left:clamp(1.5rem,4vw,4rem);width:1px;height:100%;background:linear-gradient(to bottom,transparent,var(--cr) 25%,var(--cr) 75%,transparent);opacity:.4}
@@ -69,21 +69,21 @@ nav{position:fixed;top:0;left:0;right:0;z-index:300;display:flex;justify-content
 .cx-h{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:20px;height:1px;background:var(--cr);opacity:.55}
 .cx-v{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:1px;height:20px;background:var(--cr);opacity:.55}
 .hcontent{position:relative;z-index:10;max-width:640px}
-.heyebrow{font-family:var(--fm);font-size:clamp(0.42rem,0.6vw,0.55rem);letter-spacing:.24em;text-transform:uppercase;color:var(--st);margin-bottom:1.8rem;display:flex;align-items:center;gap:1.3rem}
+.heyebrow{font-family:var(--fm);font-size:clamp(0.625rem,0.6vw,0.7rem);letter-spacing:.24em;text-transform:uppercase;color:var(--st);margin-bottom:1.8rem;display:flex;align-items:center;gap:1.3rem;flex-wrap:wrap}
 .heyebrow::before{content:'';display:inline-block;width:2.8rem;height:1px;background:var(--cr);flex-shrink:0}
 .hpagetitle{font-family:var(--fd);font-weight:700;color:var(--iv);font-size:clamp(3.5rem,8vw,8rem);line-height:.88;letter-spacing:-.04em;margin-bottom:2.5rem}
 .hpagetitle .cr{color:var(--cr)}
 .contact-links{display:flex;flex-direction:column;width:100%;max-width:480px}
 .clink{display:flex;align-items:center;justify-content:space-between;padding:1.3rem 0;border-bottom:1px solid rgba(245,240,232,.07);text-decoration:none;transition:padding-left .24s;-webkit-tap-highlight-color:transparent}
 .clink:hover{padding-left:.7rem}
-.clink-l{font-family:var(--fm);font-size:clamp(0.44rem,0.65vw,0.57rem);letter-spacing:.16em;text-transform:uppercase;color:var(--iv);opacity:.38;transition:opacity .2s,color .2s}
+.clink-l{font-family:var(--fm);font-size:clamp(0.625rem,0.65vw,0.7rem);letter-spacing:.16em;text-transform:uppercase;color:var(--iv);opacity:.38;transition:opacity .2s,color .2s}
 .clink:hover .clink-l{opacity:1;color:var(--st)}
-.clink-arr{font-family:var(--fm);font-size:clamp(0.55rem,0.8vw,0.7rem);color:var(--cr);opacity:0;transition:opacity .2s}
+.clink-arr{font-family:var(--fm);font-size:clamp(0.625rem,0.8vw,0.7rem);color:var(--cr);opacity:0;transition:opacity .2s}
 .clink:hover .clink-arr{opacity:1}
 .hblurb{font-family:var(--fb);font-size:clamp(0.95rem,1.3vw,1.12rem);color:var(--iv);opacity:.38;line-height:1.88;font-style:italic;margin-bottom:2.5rem}
 
 footer{background:#00060d;padding:2rem clamp(1.5rem,4vw,4rem);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.8rem}
-.fl{font-family:var(--fm);font-size:clamp(0.38rem,0.52vw,0.5rem);letter-spacing:.14em;color:var(--iv);opacity:.17;text-transform:uppercase}
+.fl{font-family:var(--fm);font-size:clamp(0.625rem,0.52vw,0.7rem);letter-spacing:.14em;color:var(--iv);opacity:.17;text-transform:uppercase}
 .fl-mark{color:var(--cr);opacity:.4;margin-right:.4rem}
 
 @media(max-width:768px){
@@ -91,6 +91,39 @@ footer{background:#00060d;padding:2rem clamp(1.5rem,4vw,4rem);display:flex;justi
   .pulse-ring,.cx-origin{display:none}
   .hero{justify-content:flex-end;padding-bottom:clamp(3rem,6vw,5rem)}
   footer{flex-direction:column;align-items:flex-start;gap:.4rem}
+}
+
+/* TABLET NAV — keep all five links (incl. Reads) on one line without clipping */
+@media(min-width:769px) and (max-width:1024px){
+  .nlinks{gap:clamp(1.1rem,2.2vw,2.5rem)}
+}
+
+/* PHONE NAV — portrait phones and touch phones in landscape get the hamburger */
+@media(max-width:768px),(pointer:coarse) and (max-height:500px){
+  nav{padding:1rem 1.5rem}.nlinks{display:none}.hamburger{display:flex}
+}
+
+/* SHORT LANDSCAPE — drawer scrolls from the top; page-specific hero tweaks below */
+@media(max-height:500px) and (orientation:landscape){
+  .drawer{justify-content:flex-start;gap:1rem;padding:5rem 0 2rem}
+  .drawer a{font-size:clamp(1.4rem,7svh,2rem)}
+  .drawer-foot{position:static;margin-top:1rem}
+  .hpagetitle{font-size:clamp(2.5rem,13svh,4rem);margin-bottom:1.2rem}
+  .hblurb{margin-bottom:1.2rem}
+}
+
+/* TOUCH — 44 px tap targets; 16 px inputs so iOS doesn't zoom on focus */
+@media(pointer:coarse){
+  #gate-btn,.tag,.drawer a,.filter-btn,.card-link,.admin-toggle-btn,.cancel-btn,.submit-btn{min-height:44px;display:inline-flex;align-items:center}
+  #gate-btn,.submit-btn{justify-content:center}
+  .card-delete{min-height:44px;min-width:44px;align-items:center;justify-content:center}body.admin-mode .card-delete{display:inline-flex}
+  .url-fetch-btn{height:44px}
+  #gate-input,.admin-login input,.form-input,.form-textarea,.form-select{font-size:16px}
+}
+
+/* TABLET — pulse rings and crosshair would sit behind the stacked content */
+@media(min-width:769px) and (max-width:1024px){
+  .pulse-ring,.cx-origin{display:none}
 }
 </style>
 </head>
@@ -203,18 +236,26 @@ hbtn.addEventListener('click',()=>toggleMenu(!drawer.classList.contains('open'))
 drawer.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>toggleMenu(false)));
 document.addEventListener('keydown',e=>{if(e.key==='Escape')toggleMenu(false);});
 
+/* EEG CANVAS — backing store at CSS size × min(DPR,2), drawn in CSS px (same look, sharper).
+   Animates only while the hero is on screen and the tab is visible; reduced motion → one static frame. */
 const eeg=document.getElementById('eegCanvas'),ec=eeg.getContext('2d');
-function rEEG(){eeg.width=eeg.offsetWidth;eeg.height=eeg.offsetHeight}
-rEEG();window.addEventListener('resize',rEEG,{passive:true});
-let et=0;
+const eegRM=matchMedia('(prefers-reduced-motion: reduce)');
+let eW=0,eH=0,eegRaf=0,eegInView=true,et=0;
 const ws=[
   {y:.28,amp:28,freq:.013,speed:.015,col:'rgba(102,155,188,',b:.2},
   {y:.52,amp:20,freq:.02,speed:.023,col:'rgba(148,0,0,',b:.16},
   {y:.75,amp:34,freq:.009,speed:.012,col:'rgba(102,155,188,',b:.13},
 ];
-function drawEEG(){
-  ec.clearRect(0,0,eeg.width,eeg.height);
-  const W=eeg.width,H=eeg.height;
+function rEEG(){
+  const d=Math.min(window.devicePixelRatio||1,2);
+  eW=eeg.offsetWidth;eH=eeg.offsetHeight;
+  eeg.width=Math.max(1,Math.round(eW*d));eeg.height=Math.max(1,Math.round(eH*d));
+  ec.setTransform(d,0,0,d,0,0);
+  if(!eegRaf)eegFrame();                       // resizing clears the canvas; repaint when paused/static
+}
+function eegFrame(){
+  ec.clearRect(0,0,eW,eH);
+  const W=eW,H=eH;
   ws.forEach(w=>{
     ec.beginPath();
     for(let x=0;x<=W;x+=2){
@@ -229,9 +270,28 @@ function drawEEG(){
     g.addColorStop(.75,w.col+w.b+')');g.addColorStop(1,w.col+'0)');
     ec.strokeStyle=g;ec.lineWidth=1.2;ec.stroke();
   });
-  et+=.007;requestAnimationFrame(drawEEG);
 }
-drawEEG();
+rEEG();
+window.addEventListener('resize',rEEG,{passive:true});
+window.addEventListener('orientationchange',rEEG,{passive:true});
+if('ResizeObserver' in window)new ResizeObserver(()=>{if(eeg.offsetWidth!==eW||eeg.offsetHeight!==eH)rEEG()}).observe(eeg); // hero is height:auto: font swap can resize it without a window resize
+function drawEEG(){
+  eegFrame();
+  et+=.007;eegRaf=requestAnimationFrame(drawEEG);
+}
+function eegSync(){
+  const run=eegInView&&!document.hidden&&!eegRM.matches;
+  if(run&&!eegRaf)eegRaf=requestAnimationFrame(drawEEG);
+  else if(!run&&eegRaf){cancelAnimationFrame(eegRaf);eegRaf=0}
+  if(eegRM.matches)eegFrame();                 // static frame, no loop
+}
+document.addEventListener('visibilitychange',eegSync);
+if('IntersectionObserver' in window){
+  new IntersectionObserver(es=>{eegInView=es[es.length-1].isIntersecting;eegSync()},{threshold:0}).observe(document.querySelector('.hero'));
+}
+if(eegRM.addEventListener)eegRM.addEventListener('change',eegSync);
+else if(eegRM.addListener)eegRM.addListener(eegSync);
+eegSync();
 </script>
 </body>
 </html>
