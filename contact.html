@@ -12,7 +12,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=DM+Mono:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,600&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{--cr:#940000;--pr:#003049;--space:#000d1a;--st:#669bbc;--iv:#F5F0E8;--sa:#C9B99A;--fd:'Libre Baskerville',serif;--fb:'Cormorant Garamond',serif;--fm:'DM Mono',monospace;}
+:root{--signal:#E0263A;--signal-paper:#940000;--signal-hover:#F2596B;--ink-2:#C4CDD4;--paper-ink-2:#33505F;--cr:#940000;--pr:#003049;--space:#000d1a;--st:#669bbc;--iv:#F5F0E8;--sa:#C9B99A;--fd:'Libre Baskerville',serif;--fb:'Cormorant Garamond',serif;--fm:'DM Mono',monospace;}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{background:var(--space);color:var(--iv);font-family:var(--fb);overflow-x:hidden}
 #gate{position:fixed;inset:0;background:var(--space);z-index:10000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2rem;transition:opacity .6s,visibility .6s}
@@ -130,12 +130,12 @@ footer{background:#00060d;padding:2rem clamp(1.5rem,4vw,4rem);display:flex;justi
 /* A11Y + CONTRAST LAYER (impeccable critique, 2026-12-20): readable text on every ground, 12px label floor, visible focus */
 :focus-visible{outline:2px solid var(--st);outline-offset:3px}
 .nlinks a{opacity:.78}.nlinks .reads-link{opacity:.78;color:var(--iv)}
-h1 em,.cr{color:#E0263A!important}
-.rfeat-link{color:#F2596B!important}
+h1 em{color:var(--st)!important}.cr{color:var(--signal)!important}
+.rfeat-link{color:var(--signal-hover)!important}
 .hsubtitle{opacity:1}
 .hscroll{opacity:.7}
 .rfeat-num,.rcard-num,.pfeat-num,.pcard-num,.pfeat-status{color:var(--st);opacity:1}
-.rfeat-body,.rcard-body,.pfeat-body,.pcard-body,.cright p,.hblurb{color:rgba(245,240,232,.82);opacity:1}
+.rfeat-body,.rcard-body,.pfeat-body,.pcard-body,.cright p,.hblurb{color:var(--ink-2);opacity:1}
 .clink-l{opacity:.86}
 .stat-l,.cv-section-label,.cv-year,.cv-inst,.interest-body,.wdesc,.wdate{color:var(--pr);opacity:.82}
 .wtag{color:var(--pr);opacity:.7}
@@ -204,8 +204,8 @@ html:not(.js) .rv{opacity:1;transform:none}
   </div>
   <div class="hcontent">
     <div class="heyebrow">Get in touch</div>
-    <h1 class="hpagetitle">Let's<br>con<span class="cr">nect</span><span class="cr">.</span></h1>
-    <p class="hblurb">Reach out for research collaboration, residency inquiries, or to exchange ideas at the edge of mind and medicine.</p>
+    <h1 class="hpagetitle">Write<br>to me<span class="cr">.</span></h1>
+    <p class="hblurb">About a case, a research collaboration, or media commentary on psychiatry and neuromodulation.</p>
     <div class="contact-links">
       <a class="clink" href="mailto:elliot@elliotcrooks.com">
         <span class="clink-l">Email</span>
