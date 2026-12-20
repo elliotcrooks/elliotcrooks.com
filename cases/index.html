@@ -28,7 +28,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:300;display:flex;justify-content
 .nlinks a::after{content:'';position:absolute;bottom:-2px;left:0;width:0;height:1px;background:var(--crt);transition:width .3s}
 .nlinks a:hover,.nlinks a.cur{opacity:1}.nlinks a:hover::after,.nlinks a.cur::after{width:100%}
 .hamburger{display:none;flex-direction:column;justify-content:center;align-items:center;gap:5px;background:none;border:none;z-index:400;width:44px;height:44px}
-.hamburger span{display:block;width:22px;height:1.5px;background:var(--iv);transition:transform .3s,opacity .3s}
+.hamburger span{display:block;width:22px;height:1.5px;background:var(--paper);transition:transform .3s,opacity .3s}
 .hamburger.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}.hamburger.open span:nth-child(2){opacity:0}.hamburger.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
 .drawer{position:fixed;inset:0;background:var(--space);z-index:350;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2.2rem;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
 .drawer.open{opacity:1;visibility:visible}
@@ -63,6 +63,7 @@ footer .row{margin-top:2rem;font-family:var(--fm);font-size:.75rem;letter-spacin
 #gate-btn{font-family:var(--fm);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--iv);background:none;border:1px solid rgba(245,240,232,.3);padding:.8rem 1.6rem;min-height:44px}#gate-btn:hover{border-color:var(--crt);color:var(--crt)}
 #gate-err{font-family:var(--fm);font-size:.78rem;letter-spacing:.1em;color:var(--crl);opacity:0;transition:opacity .3s}#gate-err.show{opacity:1}
 </style>
+<script src="/assets/theme.js"></script>
 <link rel="stylesheet" href="/assets/system.css">
 </head>
 <body>
@@ -99,6 +100,17 @@ footer .row{margin-top:2rem;font-family:var(--fm);font-size:.75rem;letter-spacin
     <p class="lede">Published neuropsychiatry case reports, retold as stories you scroll through. Each one stops for your differential, shows the reasoning, and traces every fact to its source.</p>
     <ol class="list">
 <!-- cases:list -->
+      <li class="case">
+        <a href="/cases/03-anton-cotard/">
+          <span class="n">03</span><img class="cthumb" src="/cases/03-anton-cotard/his-mri.jpg" alt="His brain MRI: damage in the right frontal lobe and at the back of the brain on both sides" loading="lazy">
+          <div>
+            <h2>Vision loss and nihilistic delusions after a brain hemorrhage</h2>
+            <p>Home after a ruptured aneurysm, he walks into furniture. He says he can see. He also says he is dead.</p>
+            <div class="meta">Cerebral Circulation: Cognition and Behavior, 2021 · open access</div><div class="thumbc">MRI from the case report, Barojas-Alvarez et al. 2021, CC BY 4.0</div>
+          </div>
+          <span class="go">Read</span>
+        </a>
+      </li>
       <li class="case">
         <a href="/cases/02-wilson-catatonia/">
           <span class="n">02</span><img class="cthumb" src="/cases/02-wilson-catatonia/kayser-fleischer-ring.jpg" alt="Close-up of an eye with a brownish ring at the edge of the cornea, a Kayser-Fleischer ring (another patient)" loading="lazy">

@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Silent Lesion, case 03. After a ruptured aneurysm, a man walks into furniture, insists he can see, and says he is dead. A scroll-through case retold from a published open-access report.">
+<meta name="theme-color" content="#000d1a">
+<meta name="robots" content="noindex">
+<title>Case 03: Vision loss and nihilistic delusions after a brain hemorrhage. Silent Lesion, Elliot Crooks</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23000d1a'/><text y='72' x='50' text-anchor='middle' font-size='54' font-family='serif' fill='%23940000' font-weight='bold'>EC</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400;1,700&family=DM+Mono:wght@400;500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.className='js'</script>
+<style>
+/* ---------- tokens: site DESIGN.md colour roles + one type scale ---------- */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --space:#000d1a;--pr:#003049;--iv:#F5F0E8;--st:#669bbc;--sa:#C9B99A;
+  --signal:#E0263A;--signal-paper:#940000;--signal-hover:#F2596B;--ink-2:#C4CDD4;--paper-ink-2:#33505F;
+  --line:rgba(245,240,232,.16);--line-2:rgba(245,240,232,.3);
+  --fd:'Libre Baskerville',Georgia,serif;--fb:'Cormorant Garamond',Georgia,serif;--fm:'DM Mono',ui-monospace,monospace;
+  /* six sizes, used everywhere */
+  --t-label:.8rem;                       /* mono labels, axis ticks */
+  --t-data:clamp(.95rem,1vw,1.02rem);    /* mono values */
+  --t-small:clamp(1.15rem,1.25vw,1.25rem);/* rows, captions */
+  --t-body:clamp(1.28rem,1.5vw,1.45rem); /* reading text */
+  --t-h3:clamp(1.45rem,2.3vw,2rem);
+  --t-h2:clamp(2.3rem,5vw,4.4rem);
+  --t-h1:clamp(3.1rem,9.5vw,7.6rem);
+  --gut:clamp(1.25rem,5vw,4.5rem);--rail:0px;--ease:cubic-bezier(.16,1,.3,1)
+}
+html{-webkit-text-size-adjust:100%;scrollbar-color:var(--st) var(--space);font-synthesis:none}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+::selection{background:var(--signal);color:#fff}
+[id]{scroll-margin-top:4.5rem}
+body{background:var(--space);color:var(--iv);font-family:var(--fb);font-weight:500;overflow-x:hidden;caret-color:var(--signal)}
+a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1px}
+:focus-visible{outline:2px solid var(--st);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--iv);color:var(--pr);padding:.95rem 1.1rem;font-family:var(--fm);font-size:var(--t-label);z-index:1000}
+.skip:focus{left:0}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* cursor (site pattern, fine pointers only) */
+#cur,#curR{display:none}
+@media(pointer:fine) and (prefers-reduced-motion:no-preference){body,a,button,input{cursor:none}#cur{display:block;position:fixed;width:7px;height:7px;background:var(--signal);border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%)}#curR{display:block;position:fixed;width:30px;height:30px;border:1px solid rgba(102,155,188,.6);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:width .25s,height .25s,border-color .25s}#curR.h{width:52px;height:52px;border-color:var(--signal)}}
+
+/* nav (site pattern) */
+nav{position:fixed;top:0;left:0;right:0;z-index:300;display:flex;justify-content:space-between;align-items:center;padding:.45rem clamp(1.25rem,4vw,3.5rem);background:rgba(0,13,26,.94);backdrop-filter:blur(14px)}
+.nlogo{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.2em;text-transform:uppercase;color:var(--iv);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.nlinks{display:flex;gap:2.2rem;list-style:none;align-items:center}
+.nlinks a{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);text-decoration:none;transition:color .2s;position:relative;padding:.3rem 0}
+.nlinks a::after{content:'';position:absolute;bottom:-2px;left:0;width:0;height:1px;background:var(--iv);transition:width .3s}
+.nlinks a:hover,.nlinks a.cur{color:var(--iv)}.nlinks a.cur::after,.nlinks a:hover::after{width:100%}
+.nch{display:none;font-family:var(--fm);font-size:var(--t-label);letter-spacing:.1em;text-transform:uppercase;color:var(--st);margin-left:auto;margin-right:.6rem}
+.hamburger{display:none;flex-direction:column;justify-content:center;align-items:center;gap:5px;background:none;border:none;z-index:400;width:44px;height:44px}
+.hamburger span{display:block;width:22px;height:1.5px;background:var(--iv);transition:transform .3s,opacity .3s}
+.hamburger.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}.hamburger.open span:nth-child(2){opacity:0}.hamburger.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+.drawer{position:fixed;inset:0;background:var(--space);z-index:350;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2.2rem;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+.drawer.open{opacity:1;visibility:visible}
+.drawer a{font-family:var(--fd);font-size:clamp(2rem,7vw,3.2rem);color:var(--iv);text-decoration:none;font-style:italic}
+#prog{position:fixed;top:0;left:0;height:2px;width:100%;background:var(--st);transform-origin:0 50%;transform:scaleX(0);z-index:500}
+
+/* chapter rail */
+.rail{display:none}
+@media(min-width:1180px){
+  :root{--rail:10.5rem}
+  .rail{display:block;position:fixed;left:clamp(1.25rem,3vw,3rem);top:50%;transform:translateY(-50%);z-index:200}
+  .rail ol{list-style:none;display:flex;flex-direction:column;gap:.1rem}
+  .rail a{display:flex;align-items:center;gap:.7rem;padding:.34rem 0;font-family:var(--fm);font-size:var(--t-label);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--ink-2);transition:color .25s}
+  .rail a::before{content:'';width:.9rem;height:1px;background:currentColor;transition:width .45s var(--ease)}
+  .rail a:hover{color:var(--iv)}
+  .rail a.on{color:var(--iv)}.rail a.on::before{width:2rem}
+  .rail.paper a{color:var(--paper-ink-2)}.rail.paper a.on{color:var(--pr)}
+}
+
+/* ---------- type ---------- */
+h1,h2,h3{font-family:var(--fd);font-weight:700;letter-spacing:-.03em;line-height:1.02;text-wrap:balance}
+h2{font-size:var(--t-h2);margin-bottom:clamp(1.6rem,3vw,2.6rem);max-width:16ch}
+h3{font-size:var(--t-h3);letter-spacing:-.02em;line-height:1.12;margin-bottom:.8rem}
+h1 em{font-style:italic;color:var(--signal)}
+h2 em{font-style:italic;color:var(--st)}
+p{font-size:var(--t-body);line-height:1.55;max-width:34em;text-wrap:pretty}
+p+p{margin-top:1.15rem}
+.sec{color:var(--ink-2)}
+.q{font-family:var(--fd);font-style:italic;font-weight:400;font-size:var(--t-h3);line-height:1.35;margin-top:clamp(2.4rem,5vw,4rem);max-width:24em;padding-top:1.1rem;border-top:1px solid var(--line-2)}
+.mono{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.1em;text-transform:uppercase;color:var(--st);line-height:1.6}
+sup.f{display:none;font-family:var(--fm);font-size:.75rem;letter-spacing:.04em;color:var(--st);margin-left:.25em;vertical-align:super;line-height:0;font-style:normal;font-weight:400}
+.trace sup.f{display:inline}
+sup.f a{color:inherit;text-decoration:none}sup.f a:hover{text-decoration:underline}
+
+section{position:relative;padding:clamp(5rem,10vw,9rem) var(--gut) clamp(5rem,10vw,9rem) calc(var(--gut) + var(--rail))}
+.wrap{max-width:1080px}
+.rv>.ln{display:block;clip-path:inset(0 -5% 100% -5%);transform:translateY(.28em);transition:clip-path 1.1s var(--ease),transform 1.1s var(--ease)}
+.rv.on>.ln{clip-path:inset(-12% -5% -30% -5%);transform:none}
+
+/* ---------- hero ---------- */
+.hero{min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:clamp(1.5rem,4vw,4rem);padding:7rem var(--gut) clamp(4rem,8vw,6.5rem) calc(var(--gut) + var(--rail))}
+h1{font-size:var(--t-h1);line-height:.94;letter-spacing:-.04em;margin-bottom:clamp(1.4rem,3vw,2.4rem)}
+h1 span{display:block}
+.js h1 span{clip-path:inset(0 -5% 100% -5%);transform:translateY(.3em);transition:clip-path 1.2s var(--ease),transform 1.2s var(--ease)}
+.js h1 span:nth-child(2){transition-delay:.16s}
+.js .in h1 span{clip-path:inset(-12% -5% -30% -5%);transform:none}
+.hero-sub{font-family:var(--fd);font-style:italic;font-weight:400;font-size:var(--t-h3);line-height:1.45;max-width:24em}
+.by{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.03em;line-height:1.7;color:var(--ink-2);margin-top:1.4rem;max-width:34rem}
+.js .hero-sub,.js .by,.js .cu{opacity:0;transition:opacity 1s ease .7s}
+.js .in .hero-sub,.js .in .by,.js .in .cu{opacity:1}
+/* element tile: Cu, from the periodic table. Factual, not decorative chrome. */
+.cu{width:clamp(8.5rem,17vw,13rem);aspect-ratio:1;border:1.5px solid var(--iv);display:grid;grid-template-rows:auto 1fr auto;padding:clamp(.7rem,1.4vw,1rem);font-family:var(--fm);color:var(--iv)}
+.cu .z{font-size:var(--t-data)}
+.cu .s{font-family:var(--fd);font-weight:700;font-size:clamp(3.4rem,7.5vw,5.8rem);letter-spacing:-.04em;line-height:1;align-self:center}
+.cu .n{font-size:var(--t-label);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);line-height:1.5}
+
+/* ---------- course tape (rewind) ---------- */
+.beats{list-style:none;margin:clamp(2rem,4vw,3.2rem) 0;border-top:1px solid var(--line)}
+.beats li{display:grid;grid-template-columns:clamp(5.5rem,11vw,9.5rem) minmax(0,1fr);gap:1rem;align-items:baseline;padding:clamp(1.2rem,2.4vw,2rem) 0;border-bottom:1px solid var(--line)}
+.beats .when{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.12em;text-transform:uppercase;color:var(--st);line-height:1.5}
+.beats .what{font-family:var(--fd);font-size:var(--t-h3);line-height:1.3;letter-spacing:-.02em}
+.beats .what small{display:block;font-family:var(--fb);font-size:var(--t-small);letter-spacing:0;line-height:1.5;color:var(--ink-2);margin-top:.5rem}
+.beats li.turn .what{color:var(--iv)}
+.beats li.turn .when{color:var(--signal-hover)}
+
+/* ---------- findings marker (shared by exam rows, labs, imaging) ---------- */
+.mk{flex:none;width:.72rem;height:.72rem;display:inline-block;border-radius:50%;margin-top:.48em}
+.mk.ab{background:var(--signal)}
+.mk.ok{border:1.5px solid var(--ink-2)}
+.mk.nr{border:1.5px dashed rgba(196,205,212,.55)}
+.legend{display:flex;flex-wrap:wrap;gap:.6rem 1.6rem;font-family:var(--fm);font-size:var(--t-label);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+.legend span{display:inline-flex;align-items:center;gap:.55rem}.legend .mk{margin-top:0}
+
+/* ---------- exam: ROS / PE / MSE ---------- */
+.exam-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1.2rem 2rem;margin:clamp(2rem,4vw,3rem) 0 1.2rem}
+.tabs{display:flex;border-bottom:1px solid var(--line-2);overflow-x:auto;scrollbar-width:none}
+.tabs button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:baseline;gap:.6rem;padding:1rem 1.4rem 1rem 0;margin-right:1.4rem;min-height:48px;font-family:var(--fd);font-size:var(--t-small);color:var(--ink-2);border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap;transition:color .2s,border-color .2s}
+.tabs button .c{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.06em;color:var(--signal-hover)}
+.tabs button[aria-selected=true]{color:var(--iv);border-color:var(--iv)}
+.tabs button:hover{color:var(--iv)}
+.tabs button:focus-visible{outline:2px solid var(--st);outline-offset:-2px}
+.panel{padding-top:.4rem}
+.panel h3{margin:1.6rem 0 .6rem}
+.no-js .panel[hidden]{display:block}
+.rows{list-style:none}
+.rows li{display:grid;grid-template-columns:minmax(7rem,12rem) minmax(0,1fr);gap:.4rem clamp(1rem,3vw,2.5rem);padding:1rem 0;border-bottom:1px solid var(--line)}
+.rows .sys{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.1em;text-transform:uppercase;color:var(--st);padding-top:.3rem;line-height:1.5}
+.rows .fx{display:flex;flex-direction:column;gap:.5rem}
+.fd{display:flex;gap:.75rem;font-size:var(--t-small);line-height:1.45}
+.fd.ab{color:var(--signal-hover)}
+.fd.ok{color:var(--iv)}
+.fd.nr{color:var(--ink-2);font-style:italic}
+.fd .after{display:none}
+.post .fd .before{display:none}.post .fd .after{display:inline}
+.fd .chg{font-family:var(--fm);font-style:normal;font-size:var(--t-label);letter-spacing:.08em;text-transform:uppercase;color:var(--st);margin-left:.4rem;white-space:nowrap}
+.post .fd.flip{color:var(--iv)}.post .fd.flip .mk{background:none;border:1.5px solid var(--ink-2)}
+
+/* lorazepam switch */
+.lzp{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.lzp button{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:.9rem;min-height:48px;padding:.55rem 1.1rem .55rem .6rem;border:1px solid var(--line-2);border-radius:999px;font-family:var(--fm);font-size:var(--t-label);letter-spacing:.1em;text-transform:uppercase;color:var(--iv);transition:border-color .2s}
+.lzp button:hover{border-color:var(--iv)}
+.lzp button:focus-visible{outline:2px solid var(--st);outline-offset:3px}
+.lzp .track{width:2.8rem;height:1.5rem;border-radius:999px;background:rgba(245,240,232,.14);position:relative;transition:background .3s}
+.lzp .track::after{content:'';position:absolute;top:.2rem;left:.2rem;width:1.1rem;height:1.1rem;border-radius:50%;background:var(--iv);transition:transform .35s var(--ease)}
+.lzp button[aria-pressed=true] .track{background:var(--st)}
+.lzp button[aria-pressed=true] .track::after{transform:translateX(1.3rem)}
+.lzp .state{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+
+/* ---------- pause / differential ---------- */
+.pause{background:var(--pr)}
+.pause .mono,.pause sup.f{color:var(--sa)}
+.ddx{margin-top:clamp(2rem,4vw,3.2rem);border-top:1px solid var(--line-2)}
+.ddx-item{border-bottom:1px solid var(--line-2)}
+.ddx-item button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:2.6rem 1fr auto;gap:1rem;align-items:baseline;padding:clamp(1.05rem,2vw,1.5rem) 0;font-family:var(--fd);font-size:var(--t-h3);letter-spacing:-.015em;line-height:1.2;color:var(--iv)}
+.ddx-item button:focus-visible{outline:2px solid var(--sa);outline-offset:3px}
+.ddx-item button .n{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.12em;color:var(--sa)}
+.ddx-item button .t{transition:transform .45s var(--ease)}
+.ddx-item button .pm{position:relative;width:1rem;height:1rem;align-self:center;color:var(--sa);transition:transform .45s var(--ease)}
+.ddx-item button .pm::before,.ddx-item button .pm::after{content:'';position:absolute;left:0;right:0;top:50%;height:1.5px;margin-top:-.75px;background:currentColor}
+.ddx-item button .pm::after{transform:rotate(90deg)}
+.ddx-item button[aria-expanded=true] .pm{transform:rotate(45deg)}
+@media(hover:hover){.ddx-item button:hover .t{transform:translateX(.35rem)}}
+.ddx-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.2,.7,.2,1)}
+.ddx-body>div{overflow:hidden;visibility:hidden;transition:visibility .45s}
+.ddx-item.open .ddx-body{grid-template-rows:1fr}
+.ddx-item.open .ddx-body>div{visibility:visible}
+.ddx-cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1rem,3vw,3rem);padding:0 0 clamp(1.3rem,2.4vw,2rem) 3.6rem}
+.ddx-cols h3{font-family:var(--fm);font-weight:400;font-size:var(--t-label);letter-spacing:.14em;text-transform:uppercase;color:var(--sa);margin-bottom:.5rem}
+.ddx-cols p{font-size:var(--t-small);line-height:1.5}
+
+/* ---------- labs on a shared ×ULN axis ---------- */
+.labs{margin:clamp(2rem,4vw,3rem) 0}
+.lab-head,.lab{display:grid;grid-template-columns:minmax(9rem,13rem) minmax(7.5rem,9rem) minmax(0,1fr);gap:0 clamp(.8rem,2vw,1.8rem);align-items:center}
+.lab-head{padding-bottom:.6rem;border-bottom:1px solid var(--line-2)}
+.lab-head .mono{font-size:.75rem}
+.axis-ticks{position:relative;height:1.2rem}
+.axis-ticks span{position:absolute;transform:translateX(-50%);font-family:var(--fm);font-size:.75rem;color:var(--ink-2);top:0}
+.lab{padding:1rem 0;border-bottom:1px solid var(--line)}
+.lab .nm{font-family:var(--fd);font-size:var(--t-small);line-height:1.25}
+.lab .nm small{display:block;font-family:var(--fm);font-size:.75rem;letter-spacing:.02em;color:var(--ink-2);margin-top:.25rem}
+.lab .val{font-family:var(--fm);font-size:var(--t-data);font-weight:500;font-variant-numeric:tabular-nums;display:flex;align-items:baseline;gap:.5rem;flex-wrap:wrap}
+.lab .val.hi,.lab .val.lo{color:var(--signal-hover)}
+.lab .val .u{font-weight:400;font-size:.75rem;color:var(--ink-2)}
+.flag{display:inline-grid;place-items:center;min-width:1.5rem;height:1.5rem;padding:0 .3rem;border:1.5px solid var(--signal);color:var(--signal-hover);font-family:var(--fm);font-weight:500;font-size:.78rem;line-height:1}
+.bar{position:relative;height:2.2rem}
+.bar .track{position:absolute;left:0;right:0;top:50%;height:1px;background:var(--line-2)}
+.bar .norm{position:absolute;top:calc(50% - .55rem);height:1.1rem;background:rgba(102,155,188,.28);border-left:1px solid var(--st);border-right:1px solid var(--st)}
+.bar .norm.soft{background:repeating-linear-gradient(90deg,rgba(102,155,188,.28) 0 2px,transparent 2px 5px);border-left:none}
+.bar .grid{position:absolute;top:15%;bottom:15%;width:1px;background:rgba(245,240,232,.08)}
+.bar .dot{position:absolute;top:50%;width:.95rem;height:.95rem;margin:-.475rem 0 0 -.475rem;border-radius:50%;background:var(--signal);box-shadow:0 0 0 3px var(--space)}
+.bar .ghost{position:absolute;top:50%;width:.8rem;height:.8rem;margin:-.4rem 0 0 -.4rem;border-radius:50%;border:1.5px solid var(--ink-2);background:var(--space)}
+.bar .x{position:absolute;top:-.15rem;font-family:var(--fm);font-size:.75rem;color:var(--signal-hover);white-space:nowrap;transform:translateX(-50%)}
+.bar .x.r{transform:translateX(calc(-100% + .4rem))}.bar .x.l{transform:translateX(-.4rem)}
+.lab-note{display:flex;flex-wrap:wrap;gap:.5rem 1.6rem;margin-top:1rem;font-family:var(--fm);font-size:.75rem;letter-spacing:.04em;color:var(--ink-2);line-height:1.6}
+.lab-note span{display:inline-flex;align-items:center;gap:.5rem}
+.lab-note .sw{display:inline-block;width:1.4rem;height:.7rem;background:rgba(102,155,188,.28);border-left:1px solid var(--st);border-right:1px solid var(--st)}
+.lab-note .g{display:inline-block;width:.7rem;height:.7rem;border-radius:50%;border:1.5px solid var(--ink-2)}
+.lab-note .d{display:inline-block;width:.75rem;height:.75rem;border-radius:50%;background:var(--signal)}
+.lab.text .txt{grid-column:2 / -1;font-size:var(--t-small);line-height:1.45;display:flex;gap:.75rem}
+.lab.text .txt.ab{color:var(--signal-hover)}
+
+/* ---------- figures (one component for every image) ---------- */
+.figs{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.5rem);margin:clamp(2.4rem,5vw,4rem) 0}
+figure{border:1px solid var(--line-2);display:flex;flex-direction:column;min-width:0}
+figure .art{aspect-ratio:4/3;display:grid;place-items:center;background:#00070f;overflow:hidden}
+figure .art svg,figure .art img{width:100%;height:100%;object-fit:contain;display:block}
+figure .art img{object-fit:cover}
+figcaption{padding:1rem 1.1rem 1.2rem;border-top:1px solid var(--line-2);display:flex;flex-direction:column;gap:.55rem}
+figcaption .t{font-family:var(--fd);font-size:var(--t-small);line-height:1.35}
+figcaption .t .fd{font-family:var(--fb)}
+figcaption .k{font-family:var(--fm);font-size:.75rem;letter-spacing:.02em;line-height:1.6;color:var(--ink-2)}
+figcaption .k b{font-weight:500;color:var(--iv);text-transform:uppercase;letter-spacing:.1em}
+.svgt{font-family:var(--fm);font-size:13px;letter-spacing:.08em;fill:#C4CDD4;text-transform:uppercase}
+
+/* ---------- reveal ---------- */
+.reveal{min-height:100svh;display:flex;align-items:center;background:radial-gradient(120% 80% at 80% 20%,#062238 0%,var(--space) 60%)}
+.reveal h2{font-size:clamp(3rem,10vw,8.4rem);line-height:.92;max-width:none}
+.reveal h2 span{display:block;overflow:hidden;padding-bottom:.08em}
+.reveal h2 span b{display:block;font-weight:700}
+.js .reveal h2 span b{transform:translateY(135%);transition:transform 1.2s var(--ease)}
+.reveal h2 span:nth-child(2) b{font-style:italic;color:var(--signal)}
+.js .reveal h2 span:nth-child(2) b{transition-delay:.45s}
+.js .reveal h2.on span b{transform:none}
+.criteria{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line-2);margin-top:clamp(2rem,4vw,3rem)}
+.criteria li{padding:1.1rem 1.1rem 1.2rem 0;border-bottom:1px solid var(--line-2);font-size:var(--t-small);line-height:1.4;display:flex;gap:.7rem}
+.criteria-total{display:flex;align-items:baseline;gap:1rem;margin-top:1.4rem;flex-wrap:wrap}
+.criteria-total .nocap{text-transform:none;letter-spacing:.02em}
+.criteria-total b{font-family:var(--fm);font-weight:500;font-size:var(--t-h3);font-variant-numeric:tabular-nums}
+
+/* ---------- mechanism (the page's one authored scroll moment) ---------- */
+.mech{padding:0;height:330svh}
+.mech-stick{position:sticky;top:0;height:100svh;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(1.5rem,3.5vw,4rem);align-items:center;padding:5rem var(--gut) 1.5rem calc(var(--gut) + var(--rail));overflow:hidden}
+.mech svg{width:100%;height:auto;max-height:calc(100svh - 7rem);display:block}
+.steps{position:relative;min-height:24rem}
+.step{position:absolute;inset:0;opacity:0;transform:translateY(16px);transition:opacity .6s var(--ease),transform .6s var(--ease);pointer-events:none}
+.step.on{opacity:1;transform:none;pointer-events:auto}
+.pips{display:flex;gap:.4rem;margin-bottom:1.2rem}.pips i{width:2.2rem;height:2px;background:rgba(245,240,232,.2)}.pips i.on{background:var(--iv)}
+.step p{font-size:var(--t-small)}
+.step .mono{margin-top:1.3rem;display:block}
+.m-g{transition:opacity .6s var(--ease)}
+.cuP{transition:transform 1s var(--ease),opacity .6s}
+
+/* ---------- twist: pedigree ---------- */
+.ped{margin:clamp(2rem,4vw,3rem) 0;max-width:62rem}
+.ped svg{width:100%;height:auto;display:block}
+.ped .k{display:flex;flex-wrap:wrap;gap:.5rem 1.6rem;margin-top:1rem;font-family:var(--fm);font-size:.75rem;letter-spacing:.04em;color:var(--ink-2)}
+.big{font-family:var(--fd);font-size:var(--t-h2);font-weight:700;letter-spacing:-.03em;line-height:1.02;max-width:16ch;margin:clamp(3rem,6vw,5rem) 0 1.4rem;text-wrap:balance}
+.big em{font-style:italic;color:var(--st)}
+
+/* ---------- paper sections ---------- */
+.paper{background:var(--iv);color:var(--pr)}
+.paper .sec{color:var(--paper-ink-2)}
+.paper h2 em{color:var(--pr)}
+.paper .mono{color:var(--paper-ink-2)}
+.paper sup.f{color:var(--pr)}
+.paper ::selection{background:var(--signal-paper);color:var(--iv)}
+.ledger{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:clamp(2.2rem,4.5vw,4rem) 0;border-top:2px solid var(--pr)}
+.ledger li{padding:1.2rem 1.6rem 1.4rem 0;display:flex;flex-direction:column;gap:.6rem}
+.ledger b{font-family:var(--fm);font-weight:500;font-size:var(--t-data);letter-spacing:.06em;text-transform:uppercase;color:var(--signal-paper)}
+.ledger b.n{color:var(--pr)}
+.ledger span{font-size:var(--t-small);line-height:1.45}
+.points{list-style:none;counter-reset:pt;margin-top:clamp(2rem,4vw,3rem);border-top:1px solid rgba(0,48,73,.25)}
+.points li{counter-increment:pt;display:grid;grid-template-columns:clamp(2.6rem,6vw,5rem) minmax(0,1fr);gap:1rem;padding:clamp(1.4rem,2.6vw,2.2rem) 0;border-bottom:1px solid rgba(0,48,73,.25)}
+.points li::before{content:counter(pt);font-family:var(--fm);font-size:var(--t-data);color:var(--signal-paper);padding-top:.3rem}
+.points p{font-size:var(--t-small)}
+.teach{padding-top:0}
+
+/* ---------- footer ---------- */
+footer{background:#00060d;padding:clamp(3rem,6vw,5rem) var(--gut) 2.5rem calc(var(--gut) + var(--rail))}
+footer h2{font-family:var(--fm);font-weight:400;font-size:var(--t-label);letter-spacing:.16em;text-transform:uppercase;color:var(--st);margin-bottom:1rem;line-height:1.5;max-width:none}
+footer p{font-size:var(--t-small);line-height:1.6;color:var(--ink-2);max-width:46em}
+footer p+p{margin-top:1rem}
+footer .disc{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.02em;line-height:1.75;color:var(--iv);border:1px solid var(--line-2);padding:1rem 1.2rem;margin:2rem 0;max-width:48rem}
+footer .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;align-items:center;margin-top:2.5rem;font-family:var(--fm);font-size:var(--t-label);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2)}
+footer a{transition:color .2s}footer a:hover{color:var(--signal-hover)}
+.facts{margin:2rem 0 0;max-width:48rem;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:44px;padding:.9rem 0;font-family:var(--fm);font-size:var(--t-label);letter-spacing:.1em;text-transform:uppercase;color:var(--iv)}
+.facts summary::-webkit-details-marker{display:none}
+.facts summary span{color:var(--st);letter-spacing:.04em;text-transform:none}
+.facts summary::after{content:'+';font-size:1.1rem;color:var(--sa);transition:transform .3s var(--ease)}
+.facts[open] summary::after{transform:rotate(45deg)}
+.facts-body{padding:0 0 1.6rem}
+.facts h3{font-family:var(--fm);font-weight:400;font-size:var(--t-label);letter-spacing:.14em;text-transform:uppercase;color:var(--sa);margin:1.6rem 0 .6rem;line-height:1.4}
+.facts dl div{display:grid;grid-template-columns:3.2rem minmax(0,1fr);gap:.8rem;padding:.55rem 0;border-top:1px solid rgba(245,240,232,.1);scroll-margin-top:5rem}
+.facts dl div:target{background:rgba(224,38,58,.14)}
+.facts dt{font-family:var(--fm);font-size:var(--t-label);color:var(--st);padding-top:.15rem}
+.facts dd{font-size:1.06rem;line-height:1.5;color:var(--ink-2)}
+#traceBtn{background:none;border:1px solid var(--line-2);color:var(--iv);font-family:var(--fm);font-size:var(--t-label);letter-spacing:.14em;text-transform:uppercase;padding:.8rem 1.1rem;min-height:44px;transition:border-color .2s,color .2s;cursor:pointer}
+#traceBtn:hover,#traceBtn[aria-pressed=true]{border-color:var(--signal-hover);color:var(--signal-hover)}
+
+/* ---------- responsive ---------- */
+@media(max-width:1179px){.nch{display:block}}
+@media(max-width:1024px){.nlinks{display:none}.hamburger{display:flex}
+  .mech-stick{grid-template-columns:1fr;grid-template-rows:auto 1fr;align-items:start;padding-top:4.6rem;gap:1rem}
+  .mech svg{max-height:48svh}
+  .steps{min-height:0;height:100%;max-width:38rem}
+  .criteria{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .hero{grid-template-columns:1fr;align-items:end}
+  .cu{order:-1;width:7.5rem}
+  .rows li{grid-template-columns:1fr;gap:.35rem}
+  .rows .sys{padding-top:0}
+  .lab-head{display:none}
+  .lab{grid-template-columns:minmax(0,1fr) auto;row-gap:.5rem}
+  .lab .bar{grid-column:1 / -1}
+  .lab.text .txt{grid-column:1 / -1}
+  .figs{grid-template-columns:1fr}
+  .ddx-cols{grid-template-columns:1fr;padding-left:0}
+  .ddx-item button{grid-template-columns:2rem 1fr auto}
+  .ledger{grid-template-columns:1fr}.ledger li{border-bottom:1px solid rgba(0,48,73,.2)}
+  .criteria{grid-template-columns:1fr}
+  .beats li{grid-template-columns:1fr;gap:.4rem}
+  .svgt{font-size:17px}
+}
+@media(max-height:560px){
+  .mech{height:auto}
+  .mech-stick{position:static;height:auto;overflow:visible;padding-bottom:4rem}
+  .steps{height:auto}
+  .step{position:static;opacity:1;transform:none;pointer-events:auto;margin-bottom:2rem}
+}
+@media(prefers-reduced-motion:reduce){
+  .rv>.ln,.js h1 span{clip-path:none;transform:none;transition:none}
+  .js .hero-sub,.js .by,.js .cu{opacity:1;transition:none}
+  .js .reveal h2 span b{transform:none;transition:none}
+  .step,.m-g,.cuP,.ddx-body,.ddx-body>div,.ddx-item button .t,.ddx-item button .pm,.lzp .track,.lzp .track::after,.tabs button{transition:none}
+}
+/* newsletter signup (Interictal): hidden until a provider is connected, same as case 01 */
+.signup{border-top:1px solid var(--line)}
+.signup .flabel{display:block;font-family:var(--fm);font-size:var(--t-label);letter-spacing:.12em;text-transform:uppercase;color:var(--st);margin-top:2rem}
+.signup form{display:flex;margin-top:.2rem;max-width:36rem;border-bottom:1px solid var(--iv)}
+.signup form:focus-within{border-color:var(--signal)}
+.signup input{flex:1;min-width:0;background:none;border:none;color:var(--iv);font-family:var(--fm);font-size:1rem;padding:1rem 0;outline:none}
+.signup input::placeholder{color:var(--ink-2)}
+.signup button{background:none;border:none;color:var(--iv);font-family:var(--fm);font-size:var(--t-label);letter-spacing:.14em;text-transform:uppercase;padding:1rem 0 1rem 1.2rem;min-height:44px}
+.signup button:hover{color:var(--signal-hover)}
+/* temporary site gate (site pattern; remove with the rest of the site's gates) */
+#gate{position:fixed;inset:0;background:var(--space);z-index:10000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2rem;transition:opacity .6s,visibility .6s}
+#gate.gone{opacity:0;visibility:hidden;pointer-events:none}
+#gate-logo{font-family:var(--fd);font-size:clamp(2.4rem,6vw,4rem);font-weight:700;color:var(--iv);letter-spacing:-.04em}#gate-logo span{color:var(--signal)}
+#gate-sub{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.18em;text-transform:uppercase;color:var(--st)}
+#gate-form{display:flex;flex-direction:column;align-items:center;gap:1rem;margin-top:1rem}
+#gate-input{background:transparent;border:none;border-bottom:1px solid var(--line-2);padding:.6rem 0;font-family:var(--fm);font-size:1rem;letter-spacing:.14em;color:var(--iv);text-align:center;width:220px;outline:none}#gate-input:focus{border-color:var(--signal)}
+#gate-btn{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.2em;text-transform:uppercase;color:var(--iv);background:none;border:1px solid var(--line-2);padding:.8rem 1.6rem;min-height:44px}#gate-btn:hover{border-color:var(--signal);color:var(--signal-hover)}
+#gate-err{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.1em;color:var(--signal-hover);opacity:0;transition:opacity .3s}#gate-err.show{opacity:1}
+
+/* ---- case 03 page additions (DESIGN.md v2) ---- */
+.svgt{font-family:var(--fb);font-weight:600;letter-spacing:.06em}
+.mech svg .svgt{font-size:22px;letter-spacing:0;text-transform:none;fill:#EEE9E1}
+@media(max-width:768px){.mech svg .svgt{font-size:30px}}
+.cu{font-family:var(--fb)}.cu .s{font-family:var(--fb);font-weight:700;font-size:clamp(2.4rem,4.6vw,3.6rem);letter-spacing:.02em}
+.figs.one{grid-template-columns:minmax(0,30rem)}
+.figs.scan .art{aspect-ratio:1/1;background:#000}.figs.scan .art img{object-fit:contain}
+.portrait{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:1.2rem;align-items:start;margin:1.8rem 0 1.2rem;max-width:44rem;border:0}
+.portrait figcaption{border:0;padding:0;gap:0}
+@media(max-width:768px){.portrait{grid-template-columns:5.5rem minmax(0,1fr)}.portrait img{width:5.5rem}}
+.portrait img{width:7rem;height:auto;border:1px solid var(--line-2);filter:grayscale(1)}
+.portrait .t{display:block;font-size:var(--t-small);line-height:1.5}
+.portrait .k{display:block;margin-top:.6rem;font-size:var(--t-label);color:var(--ink-2);letter-spacing:.02em}
+.scanrow{margin:clamp(1.6rem,3vw,2.4rem) 0;max-width:46rem}
+.fd.read>span{font-weight:400}
+.zoom{display:block;cursor:zoom-in}
+.synth-sum{font-size:var(--t-body);font-weight:600;line-height:1.5;margin:1.2rem 0 0;max-width:44rem}
+.scanrow .art{aspect-ratio:auto;background:#000}.scanrow .art img{width:100%;height:auto;object-fit:contain}
+.scanrow.small{max-width:26rem}
+.synth-h{font-family:var(--fb);font-size:var(--t-h3);font-weight:700;margin:2.2rem 0 .8rem}
+.synth{width:100%;border-collapse:collapse;font-size:var(--t-small);line-height:1.5}
+.synth th{text-align:left;font-size:var(--t-label);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);font-weight:600;padding:.5rem .8rem .5rem 0;border-bottom:1px solid var(--line-2)}
+.synth td{vertical-align:top;padding:.8rem .8rem .8rem 0;border-bottom:1px solid var(--line)}
+.synth td:first-child{width:52%}
+.synth b{font-weight:700}
+@media(max-width:640px){.synth thead{display:none}.synth tr{display:block;padding:.6rem 0;border-bottom:1px solid var(--line)}.synth td{display:block;width:auto!important;border:0;padding:.2rem 0}}
+.steps-list{margin-top:1rem}
+.panel-note{font-size:var(--t-small);color:var(--ink-2);margin:0 0 .6rem}
+.fd .chg{font-family:var(--fb);font-weight:600}
+.ledger b,.tabs button .c{font-family:var(--fb);font-weight:700;letter-spacing:.06em}
+.post .fd.up{color:var(--text)}
+.post .fd.up .mk{background:var(--signal);border:0}
+.post .fd.up>span:last-child{font-weight:600}
+</style>
+<link rel="stylesheet" href="/assets/system.css">
+</head>
+<body>
+<div id="gate" role="dialog" aria-modal="true" aria-label="Password required">
+  <div id="gate-logo">E<span>C</span></div>
+  <div id="gate-sub">Private preview</div>
+  <div id="gate-form">
+    <label for="gate-input" class="vh">Password</label>
+    <input id="gate-input" type="password" placeholder="password" autocomplete="off">
+    <button id="gate-btn" type="button">Enter</button>
+    <div id="gate-err" role="alert">Incorrect</div>
+  </div>
+</div>
+<a class="skip" href="#crisis">Skip to the case</a>
+<div id="prog" aria-hidden="true"></div>
+<div id="cur" aria-hidden="true"></div><div id="curR" aria-hidden="true"></div>
+
+<nav id="nav" aria-label="Site">
+  <a href="/" class="nlogo">Elliot Crooks</a>
+  <span class="nch" id="nch" aria-hidden="true"></span>
+  <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
+  <ul class="nlinks">
+    <li><a href="/cases/" class="cur" aria-current="page">Cases</a></li>
+    <li><a href="/about.html">About</a></li>
+    <li><a href="/research.html">Research</a></li>
+    <li><a href="/writing.html">Writing</a></li>
+    <li><a href="/contact.html">Contact</a></li>
+    <li><a href="/reads.html">Reads</a></li>
+  </ul>
+</nav>
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Menu">
+  <a href="/cases/" aria-current="page">Cases</a><a href="/about.html">About</a><a href="/research.html">Research</a><a href="/writing.html">Writing</a><a href="/contact.html">Contact</a><a href="/reads.html">Reads</a>
+  </div>
+
+<div class="rail" id="rail" aria-label="Chapters" role="navigation">
+  <ol>
+    <li><a href="#crisis">Presentation</a></li>
+    <li><a href="#rewind">History</a></li>
+    <li><a href="#exam">Exam</a></li>
+    <li><a href="#pause">Differential</a></li>
+    <li><a href="#workup">Workup</a></li>
+    <li><a href="#reveal">Diagnosis</a></li>
+    <li><a href="#mechanism">Mechanism</a></li>
+    <li><a href="#outcome">Outcome</a></li>
+  </ol>
+</div>
+
+<main>
+<header class="hero" id="top">
+  <div>
+    <h1><span>Vision loss and nihilistic delusions</span><span>after a brain hemorrhage</span></h1>
+    <p class="hero-sub">Home from hospital after a ruptured aneurysm, a 39-year-old man trips over furniture and blames his wife for the mess.<sup class="f">F1 F8</sup> He says he can see. He also says he is dead.<sup class="f">F8 F9</sup></p>
+    <p class="by">Silent Lesion, case 03. Retold by <a href="/about.html">Elliot Crooks, MD, PhD</a>, psychiatry resident, from <a href="#source">an open-access case report</a>.</p>
+  </div>
+  <div class="cu" role="img" aria-label="Vision notation: NLP in both eyes, meaning no light perception">
+    <span class="z">OU</span><span class="s">NLP</span><span class="n">No light perception</span>
+  </div>
+</header>
+
+<section id="crisis" data-ch>
+  <div class="wrap">
+    <h2 class="rv">Presentation</h2>
+    <p>A 39-year-old man is home after a hospital stay for a brain hemorrhage.<sup class="f">F1 F7</sup> In his first week back he trips over furniture, falls over objects and gets lost inside his own house. He blames his wife for the mess. He acts as if he can see, and he says he is not blind.<sup class="f">F8</sup></p>
+    <p class="sec">He tells his family that his uncle is lying dead in the house, that the house is not his house, and that he himself is dead. It smells as if something dead is there, he says, and there is a dead body in his bed, so he will not sleep in it.<sup class="f">F9</sup></p>
+    <p class="sec">He points to marks on his face. They are gunshot scars, he explains: he was shot, he is already dead, and he is still walking.<sup class="f">F9</sup></p>
+    <p class="q">He cannot find his way around his own house, yet he insists he sees normally. What is wrong with his vision, and what is wrong with his knowledge of it?</p>
+  </div>
+</section>
+
+<section id="rewind" data-ch>
+  <div class="wrap">
+    <h2 class="rv">History</h2>
+    <p>He is left-handed. He has had high blood pressure for five years, untreated, and he drinks alcohol and smokes.<sup class="f">F1 F2</sup></p>
+    <ol class="beats">
+      <li class="turn"><span class="when">Onset</span><span class="what">A sudden, severe headache.<small>It is centered over both parietal regions. At the same time he loses his vision, his left side weakens, and he has generalized tonic-clonic seizures.<sup class="f">F3</sup></small></span></li>
+      <li class="turn"><span class="when">Imaging</span><span class="what">A ruptured aneurysm.<small>Blood lies around the brain, in the Sylvian fissure and around the midbrain, with hemorrhages in the frontal and parietal lobes. CT angiography shows an aneurysm of the right middle cerebral artery.<sup class="f">F4</sup></small></span></li>
+      <li><span class="when">Treatment</span><span class="what">The aneurysm is sealed from inside the vessel.<small>He has angiography and endovascular embolization.<sup class="f">F5</sup></small></span></li>
+      <li class="turn"><span class="when">The days after</span><span class="what">Vasospasm.<small>Despite early treatment, vasospasm and delayed cerebral ischemia cause hemorrhagic infarcts in both occipital lobes. A ventricular drain is placed.<sup class="f">F6</sup></small></span></li>
+      <li><span class="when">Before discharge</span><span class="what">Delirium, then a stable picture, but no vision.<small>His left leg weakens further and he has a hyperactive delirium. Over a few days, with treatment and rehabilitation, the deficits improve and settle. He leaves hospital completely blind.<sup class="f">F7</sup></small></span></li>
+    </ol>
+    <figure class="scanrow">
+      <div class="art"><a href="his-ct.jpg" class="zoom" title="Open full size"><img src="his-ct.jpg" alt="Three axial CT slices of his head. A bright white patch of blood sits in the front of the brain on the image's left, which is his right frontal lobe." width="683" height="248" loading="lazy" decoding="async"></a></div>
+      <figcaption>
+        <span class="t"><span class="fd ab read"><i class="mk ab"></i><span>His CT. Fresh blood is white on CT. The bright patch at the front, on the left of each image, is a hematoma in his right frontal lobe; there is also bleeding into the brain tissue and the spaces around it.<sup class="f">F26 F18</sup></span></span></span>
+        <span class="k"><b>His scan</b> · from the report, Fig. 1, CC BY 4.0, cropped · scans are viewed from below, so his right is on your left</span>
+      </figcaption>
+    </figure>
+    <figure class="scanrow small">
+      <div class="art"><a href="mca-aneurysm-example.jpg" class="zoom" title="Open full size"><img src="mca-aneurysm-example.jpg" alt="Three-dimensional CT angiogram of the arteries at the base of the brain in a different patient, with a rounded aneurysm on the left middle cerebral artery" width="720" height="715" loading="lazy" decoding="async"></a></div>
+      <figcaption>
+        <span class="t">The kind of lesion that bled: a middle cerebral artery aneurysm on 3D CT angiography. This one is on the left; his was on the right.<sup class="f">F4</sup></span>
+        <span class="k"><b>Example</b> · another patient, not him · image: Hellerhoff, via <a href="https://commons.wikimedia.org/wiki/File:Aneurysma_A_cerebri_media.jpg" rel="noopener">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener">CC BY-SA 3.0</a></span>
+      </figcaption>
+    </figure>
+    <p class="q">Both occipital lobes are damaged, which would explain the blindness. Does it explain why he denies it?</p>
+  </div>
+</section>
+
+<section id="exam" data-ch>
+  <div class="wrap">
+    <h2 class="rv">Examination</h2>
+    <p>He is first examined at an outpatient clinic visit. In the second week he becomes more active and says people are placing things around him to hurt him and to drive him crazy.<sup class="f">F11</sup> He cannot see, but he asks for the keys to his yellow truck because it is badly parked, and he keeps wanting to drive out to buy beer. When his family confronts him, he becomes verbally and physically aggressive.<sup class="f">F11 F12</sup></p>
+    <p class="sec">By the next hospital visit he is eating less and not taking his treatment, and his family is exhausted. He is admitted to the neuropsychiatry unit.<sup class="f">F14</sup> Everything the report states is here; anything it leaves out is marked, not filled in.</p>
+    <div class="exam-top">
+      <div class="legend" aria-label="Legend">
+        <span><i class="mk ab"></i>Abnormal</span>
+        <span><i class="mk ok"></i>Normal or denied</span>
+        <span><i class="mk nr"></i>Not reported</span>
+      </div>
+      <div class="lzp">
+        <button type="button" id="lzpBtn" aria-pressed="false" aria-describedby="lzpState"><span class="track" aria-hidden="true"></span>Show next hospital visit</button>
+        <span class="state" id="lzpState" aria-live="polite">Showing: first clinic visit</span>
+      </div>
+    </div>
+
+    <div class="exam" id="examBox">
+      <div class="tabs" role="tablist" aria-label="Examination sections">
+        <button role="tab" id="t-mse" aria-controls="p-mse" aria-selected="true">Mental status <span class="c" data-count="p-mse"></span></button>
+        <button role="tab" id="t-pe" aria-controls="p-pe" aria-selected="false" tabindex="-1">Physical exam <span class="c" data-count="p-pe"></span></button>
+        <button role="tab" id="t-ros" aria-controls="p-ros" aria-selected="false" tabindex="-1">Review of systems <span class="c" data-count="p-ros"></span></button>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-mse" aria-labelledby="t-mse" tabindex="0">
+        <ul class="rows">
+          <li><span class="sys">Appearance</span><div class="fx"><span class="fd nr"><i class="mk nr"></i><span>Not reported.</span></span></div></li>
+          <li><span class="sys">Level of consciousness</span><div class="fx"><span class="fd ok"><i class="mk ok"></i><span>Alert.<sup class="f">F10</sup></span></span></div></li>
+          <li><span class="sys">Attention</span><div class="fx"><span class="fd ok"><i class="mk ok"></i><span>Intact.<sup class="f">F10</sup></span></span></div></li>
+          <li><span class="sys">Behavior</span><div class="fx">
+            <span class="fd ab"><i class="mk ab"></i><span>Behaves and talks as if his vision were normal.<sup class="f">F10</sup></span></span>
+            <span class="fd nr up"><i class="mk nr"></i><span><span class="before">Agitation: not reported at this visit.</span><span class="after">Family report: more motor activity; asks to drive; aggressive when confronted.<sup class="f">F11 F12</sup><span class="chg">changed</span></span></span></span>
+          </div></li>
+          <li><span class="sys">Speech and language</span><div class="fx"><span class="fd ok up"><i class="mk ok"></i><span><span class="before">Intact.<sup class="f">F10</sup></span><span class="after">Faster, with a tendency to verbiage.<sup class="f">F13</sup><span class="chg">changed</span></span></span></span></div></li>
+          <li><span class="sys">Mood</span><div class="fx"><span class="fd ok up"><i class="mk ok"></i><span><span class="before">Intact.<sup class="f">F10</sup></span><span class="after">Pleasant and hyperthymic.<sup class="f">F13</sup><span class="chg">changed</span></span></span></span></div></li>
+          <li><span class="sys">Affect</span><div class="fx"><span class="fd ok"><i class="mk ok"></i><span>Intact.<sup class="f">F10</sup></span></span></div></li>
+          <li><span class="sys">Thought content</span><div class="fx">
+            <span class="fd ab"><i class="mk ab"></i><span>Confabulates.<sup class="f">F10</sup></span></span>
+            <span class="fd ab"><i class="mk ab"></i><span>Nihilistic delusions: he is dead, his uncle is dead, the house is not his.<sup class="f">F9 F10</sup><span class="after chg">still present</span><sup class="f after">F13</sup></span></span>
+            <span class="fd nr up"><i class="mk nr"></i><span><span class="before">Persecutory ideas: not reported at this visit.</span><span class="after">Persecutory: people are putting things around him to hurt him.<sup class="f">F11</sup><span class="chg">changed</span></span></span></span>
+          </div></li>
+          <li><span class="sys">Perception</span><div class="fx"><span class="fd nr"><i class="mk nr"></i><span>Hallucinations: not reported. His statements about smells and a body in his bed are reported as part of the delusions.<sup class="f">F9 N2</sup></span></span></div></li>
+          <li><span class="sys">Memory</span><div class="fx"><span class="fd ok"><i class="mk ok"></i><span>Intact on the clinic exam.<sup class="f">F10</sup></span></span></div></li>
+          <li><span class="sys">Insight</span><div class="fx"><span class="fd ab"><i class="mk ab"></i><span>Denies being blind.<sup class="f">F8 F10</sup></span></span></div></li>
+          <li><span class="sys">Judgment</span><div class="fx"><span class="fd ab"><i class="mk ab"></i><span>Severely impaired.<sup class="f">F10</sup></span></span></div></li>
+        </ul>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-pe" aria-labelledby="t-pe" tabindex="0" hidden>
+        <p class="panel-note">Recorded on the neuropsychiatry unit.</p>
+        <ul class="rows">
+          <li><span class="sys">Vital signs</span><div class="fx"><span class="fd nr"><i class="mk nr"></i><span>Not reported, including blood pressure.<sup class="f">N1</sup></span></span></div></li>
+          <li><span class="sys">Vision</span><div class="fx"><span class="fd ab"><i class="mk ab"></i><span>No perception of light or dark in either eye. No blink to a visual threat.<sup class="f">F16</sup></span></span></div></li>
+          <li><span class="sys">Pupils</span><div class="fx"><span class="fd ok"><i class="mk ok"></i><span>Light reflexes preserved.<sup class="f">F16</sup></span></span></div></li>
+          <li><span class="sys">Eye movements</span><div class="fx"><span class="fd ok"><i class="mk ok"></i><span>Preserved.<sup class="f">F16</sup></span></span></div></li>
+          <li><span class="sys">Fundi</span><div class="fx"><span class="fd ab"><i class="mk ab"></i><span>Severe bleeding into the vitreous of both eyes (Terson syndrome).<sup class="f">F15</sup></span></span></div></li>
+          <li><span class="sys">Rest of neurological exam</span><div class="fx"><span class="fd ok"><i class="mk ok"></i><span>Normal.<sup class="f">F17</sup></span></span></div></li>
+          <li><span class="sys">Everything else</span><div class="fx"><span class="fd nr"><i class="mk nr"></i><span>Heart, lungs, abdomen, skin: not reported.</span></span></div></li>
+        </ul>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-ros" aria-labelledby="t-ros" tabindex="0" hidden>
+        <ul class="rows">
+          <li><span class="sys">Source</span><div class="fx"><span class="fd ok"><i class="mk ok"></i><span>His family, and his own statements.<sup class="f">F8 F11</sup></span></span></div></li>
+          <li><span class="sys">Vision</span><div class="fx"><span class="fd ab"><i class="mk ab"></i><span>Denies being blind.<sup class="f">F8</sup></span></span></div></li>
+          <li><span class="sys">Sleep</span><div class="fx"><span class="fd ab"><i class="mk ab"></i><span>Will not sleep in his bed: there is a dead body in it.<sup class="f">F9</sup></span></span></div></li>
+          <li><span class="sys">Appetite, intake</span><div class="fx"><span class="fd nr up"><i class="mk nr"></i><span><span class="before">Not reported at this visit.</span><span class="after">Eating less.<sup class="f">F14</sup><span class="chg">changed</span></span></span></span></div></li>
+          <li><span class="sys">Medications</span><div class="fx"><span class="fd nr up"><i class="mk nr"></i><span><span class="before">Not reported at this visit.</span><span class="after">Not taking his treatment.<sup class="f">F14</sup><span class="chg">changed</span></span></span></span></div></li>
+          <li><span class="sys">Substances</span><div class="fx"><span class="fd ab"><i class="mk ab"></i><span>Alcohol and tobacco use.<sup class="f">F2</sup> Keeps asking to drive out for beer.<sup class="f">F11</sup></span></span></div></li>
+          <li><span class="sys">Everything else</span><div class="fx"><span class="fd nr"><i class="mk nr"></i><span>Headache, seizures since discharge, weakness, bladder, bowel: not reported.</span></span></div></li>
+        </ul>
+      </div>
+    </div>
+    <p class="q">Alertness, attention, memory and language are intact on the clinic exam, yet he denies being blind. What normally lets us notice that a sense has gone?</p>
+  </div>
+</section>
+
+<section id="pause" class="pause" data-ch>
+  <div class="wrap">
+    <h2 class="rv">Differential diagnosis</h2>
+    <p>Rank them before you open anything. Then test each one against what you know.</p>
+    <div class="ddx">
+      <div class="ddx-item">
+        <button type="button" aria-expanded="false" aria-controls="dx1"><span class="n">A</span><span class="t">Delirium after the hemorrhage</span><span class="pm" aria-hidden="true"></span></button>
+        <div class="ddx-body" id="dx1"><div><div class="ddx-cols">
+          <div><h3>Fits</h3><p>He had a hyperactive delirium after the procedure.<sup class="f">F7</sup> At two months he is disoriented to place and time.<sup class="f">F20</sup></p></div>
+          <div><h3>Does not fit</h3><p>At the clinic visit he is alert, with intact attention and memory.<sup class="f">F10</sup> Labs are normal and there is no new lesion.<sup class="f">F17</sup></p></div>
+        </div></div></div>
+      </div>
+      <div class="ddx-item">
+        <button type="button" aria-expanded="false" aria-controls="dx2"><span class="n">B</span><span class="t">A new primary psychotic or mood disorder</span><span class="pm" aria-hidden="true"></span></button>
+        <div class="ddx-body" id="dx2"><div><div class="ddx-cols">
+          <div><h3>Fits</h3><p>Nihilistic and persecutory delusions, faster speech, a hyperthymic mood.<sup class="f">F9 F11 F13</sup></p></div>
+          <div><h3>Does not fit</h3><p>All of it follows a hemorrhage that left lesions in both occipital lobes and the right frontal lobe.<sup class="f">F6 F18</sup></p></div>
+        </div></div></div>
+      </div>
+      <div class="ddx-item">
+        <button type="button" aria-expanded="false" aria-controls="dx3"><span class="n">C</span><span class="t">Blindness from the eyes, not the brain</span><span class="pm" aria-hidden="true"></span></button>
+        <div class="ddx-body" id="dx3"><div><div class="ddx-cols">
+          <div><h3>Fits</h3><p>Both eyes have severe vitreous hemorrhage.<sup class="f">F15</sup></p></div>
+          <div><h3>Open question</h3><p>The authors do not say whether the eye bleeding was treated or how much it contributed.<sup class="f">N6</sup> And it would not explain why he denies being blind.<sup class="f">F8</sup></p></div>
+        </div></div></div>
+      </div>
+      <div class="ddx-item">
+        <button type="button" aria-expanded="false" aria-controls="dx4"><span class="n">D</span><span class="t">Denial of blindness after occipital damage</span><span class="pm" aria-hidden="true"></span></button>
+        <div class="ddx-body" id="dx4"><div><div class="ddx-cols">
+          <div><h3>Fits</h3><p>Blind on testing, he acts as if he sees and confabulates.<sup class="f">F10 F16</sup> Both occipital lobes are infarcted.<sup class="f">F6</sup> In reviews, most such cases follow stroke and bilateral occipital lesions.<sup class="f">R2 R3</sup></p></div>
+          <div><h3>Still to explain</h3><p>He also says he is dead.<sup class="f">F9</sup></p></div>
+        </div></div></div>
+      </div>
+      <div class="ddx-item">
+        <button type="button" aria-expanded="false" aria-controls="dx5"><span class="n">E</span><span class="t">Nihilistic delusions as a neurological syndrome</span><span class="pm" aria-hidden="true"></span></button>
+        <div class="ddx-body" id="dx5"><div><div class="ddx-cols">
+          <div><h3>Fits</h3><p>He is dead, shot, and still walking.<sup class="f">F9</sup> Reviews describe this syndrome inside neurological as well as psychiatric disorders.<sup class="f">R9</sup></p></div>
+          <div><h3>How to weigh it</h3><p>It is not a separate diagnosis in DSM or ICD, so it needs an underlying cause.<sup class="f">R9</sup></p></div>
+        </div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="workup" data-ch>
+  <div class="wrap">
+    <h2 class="rv">Workup</h2>
+    <p>He has an eye exam, blood tests, imaging and a neuropsychological assessment.<sup class="f">F15 F17 F19 F20</sup></p>
+    <figure class="scanrow">
+      <div class="art"><a href="his-mri.jpg" class="zoom" title="Open full size"><img src="his-mri.jpg" alt="His brain MRI: two axial FLAIR slices and one coronal T2 slice. Bright damaged tissue lies in the outer right frontal lobe and at the back of the brain on both sides." width="683" height="244" loading="lazy" decoding="async"></a></div>
+      <figcaption>
+        <span class="t"><span class="fd ab read"><i class="mk ab"></i><span>His MRI. On the two FLAIR images (left and middle), damaged tissue is bright: the outer right frontal lobe, reaching the deep white matter and the front of the insula, and the back of the brain on both sides, where both occipital lobes have bled and died (hemorrhagic infarction). The coronal T2 image (right) shows the damage along the outer right hemisphere.<sup class="f">F27 F19</sup> No new lesions when he is readmitted.<sup class="f">F17</sup></span></span></span>
+        <span class="k"><b>His scan</b> · from the report, Fig. 1, CC BY 4.0, cropped · his right is on your left</span>
+      </figcaption>
+    </figure>
+
+    <div class="labs" role="table" aria-label="Eye examination, blood tests and neuropsychology">
+      <div class="lab text" role="row"><span class="nm" role="rowheader">Light perception</span><span class="txt ab" role="cell"><i class="mk ab"></i><span>None, in either eye. No blink to threat.<sup class="f">F16</sup></span></span></div>
+      <div class="lab text" role="row"><span class="nm" role="rowheader">Pupils, eye movements</span><span class="txt" role="cell"><i class="mk ok"></i><span>Preserved.<sup class="f">F16</sup></span></span></div>
+      <div class="lab text" role="row"><span class="nm" role="rowheader">Fundoscopy</span><span class="txt ab" role="cell"><i class="mk ab"></i><span>Severe vitreous hemorrhage in both eyes, consistent with Terson syndrome.<sup class="f">F15</sup></span></span></div>
+      <div class="lab text" role="row"><span class="nm" role="rowheader">Blood tests</span><span class="txt" role="cell"><i class="mk ok"></i><span>Within normal limits. The report gives no values.<sup class="f">F17 N1</sup></span></span></div>
+      <div class="lab text" role="row"><span class="nm" role="rowheader">Neuropsychology</span><span class="txt ab" role="cell"><i class="mk ab"></i><span>Formal tests were impossible: blind, agitated, impulsive, poorly cooperative. On qualitative assessment, marked deficits in orientation to place and time, working memory, episodic memory and executive function, and a marked loss of error recognition.<sup class="f">F20</sup></span></span></div>
+    </div>
+    <p class="q">Pupils that react, eyes that move, and no vision at all. A man who cannot recognize his own errors. Which finding ties the blindness to the denial?</p>
+  </div>
+</section>
+
+<section id="reveal" class="reveal" data-ch>
+  <div class="wrap">
+    <h2 id="revealH"><span><b>Diagnosis: Anton syndrome,</b></span><span><b>with Cotard delusions</b></span></h2>
+    <p>Anton syndrome is complete blindness with no awareness of it.<sup class="f">R1</sup> The authors find its classic triad, plus the nihilistic delusions that define Cotard syndrome.<sup class="f">F22</sup></p>
+    <ul class="criteria" aria-label="Features the authors identify">
+      <li><i class="mk ab"></i>Blindness<sup class="f">F16 F22</sup></li>
+      <li><i class="mk ab"></i>No awareness of it<sup class="f">F8 F22</sup></li>
+      <li><i class="mk ab"></i>Confabulation<sup class="f">F10 F22</sup></li>
+      <li><i class="mk ab"></i>Nihilistic delusions<sup class="f">F9 F22</sup></li>
+    </ul>
+    <div class="criteria-total"><b>72</b><span class="nocap">published cases of Anton syndrome in a 2024 systematic review; stroke was the leading cause<sup class="f">R7</sup></span></div>
+    <h3 class="synth-h">How the findings fit together</h3>
+    <table class="synth">
+      <thead><tr><th scope="col">Finding</th><th scope="col">What it points to</th></tr></thead>
+      <tbody>
+        <tr><td>No light perception and no blink to threat, with working pupils and eye movements.<sup class="f">F16</sup> Both occipital lobes infarcted on MRI.<sup class="f">F27</sup></td><td><b>Blindness.</b> The authors attribute it to the occipital infarcts.<sup class="f">F22</sup> Both eyes also had vitreous hemorrhage, which the report does not weigh.<sup class="f">F15 N6</sup></td></tr>
+        <tr><td>Walks into furniture and gets lost at home, yet insists he can see and confabulates.<sup class="f">F8 F10</sup></td><td><b>Unawareness of the blindness:</b> Anton syndrome.<sup class="f">F22 R1</sup></td></tr>
+        <tr><td>Right frontal and parietal damage on imaging.<sup class="f">F27</sup> A marked loss of error recognition on testing.<sup class="f">F20</sup></td><td><b>Failed self-monitoring,</b> the second factor the authors propose.<sup class="f">F23</sup></td></tr>
+        <tr><td>Says he is dead, his uncle is dead, and his house is not his.<sup class="f">F9</sup></td><td><b>Nihilistic delusions:</b> Cotard syndrome.<sup class="f">F22 R9</sup></td></tr>
+      </tbody>
+    </table>
+    <p class="synth-sum">One brain injury, two syndromes. In the authors' hypothesis, the occipital infarcts take away his sight, and the right-sided damage takes away his ability to notice the loss or to doubt that he is dead.<sup class="f">F23 F24</sup></p>
+    <figure class="portrait">
+      <img src="jules-cotard.jpg" alt="Nineteenth-century photograph of Jules Cotard, a bearded man in a dark coat" width="214" height="236" loading="lazy" decoding="async">
+      <figcaption>
+        <span class="t">Jules Cotard described the syndrome in 1880, in a 43-year-old woman who believed her organs, body and soul were ruined or did not exist, and that she could not die.<sup class="f">R8</sup> Today it is not a diagnosis in DSM or ICD; it occurs inside other neurological and psychiatric disorders.<sup class="f">R9</sup></span>
+        <span class="k">Portrait · photographer unknown · via <a href="https://commons.wikimedia.org/wiki/File:Jules_Cotard.jpg" rel="noopener">Wikimedia Commons</a> · public domain</span>
+      </figcaption>
+    </figure>
+    <p class="sec">Blindness without awareness is far older than either name. The earliest account the 2024 review cites is Seneca's, of Harpaste, a woman who went blind suddenly and did not know it.<sup class="f">R10</sup></p>
+  </div>
+</section>
+
+<section id="mechanism" data-ch>
+  <div class="wrap">
+    <h2 class="rv">Mechanism</h2>
+    <ol class="points steps-list">
+      <li><div><h3>The occipital cortex is where seeing happens.</h3><p>Vasospasm infarcted both occipital lobes.<sup class="f">F6</sup> His pupils still react and his eyes still move, but he perceives no light at all.<sup class="f">F16</sup> Bilateral occipital lesions are the usual cause of Anton syndrome.<sup class="f">R3</sup></p></div></li>
+      <li><div><h3>Noticing a loss takes three steps, in a proposed model.</h3><p>To notice that vision is missing, the brain has to expect normal vision, compare that expectation with what arrives, and judge the mismatch. A failure at any step can leave the loss unnoticed.<sup class="f">R6</sup> Blindness alone is not enough: most people with cortical blindness know they are blind.<sup class="f">F23</sup></p></div></li>
+      <li><div><h3>The judging step fails, in the authors' hypothesis.</h3><p>The authors propose that right frontoparietal damage impairs self-monitoring.<sup class="f">F23</sup> He showed a marked loss of error recognition.<sup class="f">F20</sup> The same failure, they suggest, may explain why he also believes he is dead.<sup class="f">F24</sup> This is a hypothesis; it was not tested in him.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="outcome" class="paper" data-ch>
+  <div class="wrap">
+    <h2 class="rv">Treatment and outcome</h2>
+    <p>Several antipsychotics and mood stabilizers are tried. On clozapine 200 mg and valproate 1200 mg, his symptoms respond, with two exceptions.<sup class="f">F21</sup></p>
+    <ul class="ledger">
+      <li><b class="n">Responded</b><span>The other symptoms, including the delusions, the mood and the behavior.<sup class="f">F21</sup></span></li>
+      <li><b>Persisted</b><span>He still denies that he is blind.<sup class="f">F21</sup></span></li>
+      <li><b>Persisted</b><span>He still confabulates.<sup class="f">F21</sup></span></li>
+    </ul>
+    <p class="sec">The report does not say whether his vision or his awareness of it ever came back.<sup class="f">N4</sup> In other cases, awareness usually returns slowly, over days, weeks or even years; in several, it came back together with partial recovery of vision.<sup class="f">R4</sup></p>
+    <p class="sec">The authors stress what unawareness of illness costs: risky behavior, strain on the family, and the need for care across specialties.<sup class="f">F25</sup></p>
+  </div>
+</section>
+
+<section class="paper teach" aria-labelledby="teachH">
+  <div class="wrap">
+    <h2 class="rv" id="teachH">Teaching points</h2>
+    <ol class="points">
+      <li><div><h3>Test vision; do not take the patient's word for it.</h3><p>He said he could see while tripping over furniture and getting lost at home.<sup class="f">F8</sup> On testing he had no light perception and no blink to threat, with normal pupils.<sup class="f">F16</sup> Some patients with Anton syndrome describe objects that are not there; others simply deny the deficit.<sup class="f">R2</sup></p></div></li>
+      <li><div><h3>Bilateral occipital damage is not enough to explain the denial.</h3><p>Most people with cortical blindness know they are blind.<sup class="f">F23</sup> The authors point to a second, right frontoparietal factor that impairs self-monitoring, as a hypothesis.<sup class="f">F23</sup></p></div></li>
+      <li><div><h3>Unawareness of partial loss is common.</h3><p>Anton syndrome is rare.<sup class="f">R1</sup> Unawareness of losing half the visual field (hemianopia) is reported in 19 to 88% of patients, depending on when they are tested.<sup class="f">R5</sup></p></div></li>
+      <li><div><h3>Nihilistic delusions need a cause.</h3><p>Cotard's syndrome is not a stand-alone diagnosis; it occurs inside neurological and psychiatric disorders.<sup class="f">R9</sup> The case authors cite links to right hemisphere lesions.<sup class="f">B7</sup></p></div></li>
+      <li><div><h3>Medication may treat the delusions and leave the anosognosia.</h3><p>Clozapine and valproate helped everything except his denial of blindness and his confabulation.<sup class="f">F21</sup> Unawareness drives risk: he wanted to drive, he became aggressive when confronted, and his family was exhausted.<sup class="f">F11 F12 F14</sup></p></div></li>
+    </ol>
+  </div>
+</section>
+<!-- Newsletter signup: hidden until a provider is connected. Remove the hidden attribute to show it. -->
+<section class="signup" aria-labelledby="signH" hidden>
+  <div class="wrap">
+    <h2 id="signH">Interictal.</h2>
+    <p>One published case a week, told as a story, with the reasoning shown. By email.</p>
+    <label for="email" class="flabel">Email address</label>
+    <form id="signForm" novalidate onsubmit="return false">
+      <input id="email" type="email" name="email" placeholder="you@example.com" autocomplete="email" inputmode="email" spellcheck="false" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer id="source">
+  <h2>Source</h2>
+  <p>Barojas-Alvarez M, Longoria-Ibarrola E, Sosa-Ortiz AL, Calleja-Castillo J, Ramirez-Bermudez J. Anton syndrome after subarachnoid hemorrhage and delayed cerebral ischemia: a case report. <cite>Cerebral Circulation - Cognition and Behavior</cite>. 2021;2:100023. <a href="https://doi.org/10.1016/j.cccb.2021.100023" rel="noopener">doi:10.1016/j.cccb.2021.100023</a>. Open access, CC BY 4.0. A correction notice covering this and five other articles was published in 2022 (<a href="https://doi.org/10.1016/j.cccb.2022.100130" rel="noopener">doi:10.1016/j.cccb.2022.100130</a>).</p>
+  <p>Background and teaching points draw on four reviews: Michel M, Gao Y, Mazor M, Kletenik I, Rahnev D. <cite>Trends Cogn Sci</cite>. 2024;28(12):1066-77, <a href="https://doi.org/10.1016/j.tics.2024.09.003" rel="noopener">doi:10.1016/j.tics.2024.09.003</a>. Atallah O, et al. <cite>J Clin Neurosci</cite>. 2024;120:181-90, <a href="https://doi.org/10.1016/j.jocn.2024.01.014" rel="noopener">doi:10.1016/j.jocn.2024.01.014</a>. Tomasetti C, et al. <cite>Int Rev Psychiatry</cite>. 2020;32(5-6):500-9, <a href="https://doi.org/10.1080/09540261.2020.1769881" rel="noopener">doi:10.1080/09540261.2020.1769881</a>. Debruyne H, et al. <cite>Curr Psychiatry Rep</cite>. 2009;11(3):197-202, <a href="https://doi.org/10.1007/s11920-009-0031-z" rel="noopener">doi:10.1007/s11920-009-0031-z</a>.</p>
+  <p>Facts are from the published report, retold in original words. No journal text or images are used. His CT and MRI are reproduced from the report under its CC BY 4.0 licence, cropped. The angiogram shows another patient and the portrait shows Jules Cotard; both are credited where they appear. Nothing was dramatized; the report calls the patient JC and this page does not name him.</p>
+  <details class="facts" id="facts">
+    <summary>Every fact on this page, traced <span data-factcount>42 lines</span></summary>
+    <div class="facts-body">
+      <!--FACTS-->
+      <h3>From the case report</h3>
+      <dl>
+              <div id="fact-F1"><dt>F1</dt><dd>JC, 39-year-old left-handed man.</dd></div>
+              <div id="fact-F2"><dt>F2</dt><dd>5-year history of untreated high blood pressure; alcohol and tobacco use.</dd></div>
+              <div id="fact-F3"><dt>F3</dt><dd>Began with a sudden, severe (&quot;thunderclap&quot;) headache over both parietal regions, plus sudden neurological deficits: loss of vision, left-sided weakness and generalized tonic-clonic seizures.</dd></div>
+              <div id="fact-F4"><dt>F4</dt><dd>Seen at Mexico&#x27;s National Institute of Neurology and Neurosurgery. Imaging: subarachnoid blood in the Sylvian fissure and around the midbrain, plus frontal and parietal hemorrhages. CT angiography: aneurysm of the right middle cerebral artery (M1 segment).</dd></div>
+              <div id="fact-F5"><dt>F5</dt><dd>Treated with digital subtraction angiography and endovascular aneurysm embolization.</dd></div>
+              <div id="fact-F6"><dt>F6</dt><dd>Despite early treatment: vasospasm and delayed cerebral ischemia, causing hemorrhagic infarcts in both occipital lobes. A ventricular drain was placed later.</dd></div>
+              <div id="fact-F7"><dt>F7</dt><dd>After surgery: worse left leg weakness and hyperactive delirium. Deficits improved and stabilized over a few days with treatment and rehabilitation, but he had complete vision loss before discharge.</dd></div>
+              <div id="fact-F8"><dt>F8</dt><dd>First week home: tripped over furniture, fell over objects, got lost in his own house; blamed his wife for the &quot;mess&quot;. Acted as if he could see and denied being blind.</dd></div>
+              <div id="fact-F9"><dt>F9</dt><dd>Said his uncle was dead in the house, that he himself was dead, that his house was not his house, that it smelled as though something dead was there, that a dead body was in his bed (so he would not sleep there). Pointed to supposed facial scars and said he was already dead but still walking, wounded by gunshots.</dd></div>
+              <div id="fact-F10"><dt>F10</dt><dd>Clinic MSE (first outpatient visit): alertness, attention, memory, speech, language, mood and affect intact. Confabulating; behaving and talking as if his vision were normal. Severe impairment of judgment. Nihilistic delusions (F9).</dd></div>
+              <div id="fact-F11"><dt>F11</dt><dd>Second week: more motor activity; said people were putting things around him to hurt him and wanted to drive him crazy. Family: he could not see but asked for the keys to his yellow truck because it was &quot;badly parked&quot;, and repeatedly wanted to drive to buy beer.</dd></div>
+              <div id="fact-F12"><dt>F12</dt><dd>When his family confronted him, he became verbally and physically aggressive.</dd></div>
+              <div id="fact-F13"><dt>F13</dt><dd>Next hospital visit: faster speech with a tendency to verbiage; pleasant, elevated (hyperthymic) mood; nihilistic delusions persisted (already dead; shot in the body).</dd></div>
+              <div id="fact-F14"><dt>F14</dt><dd>Family reported reduced eating, not taking his treatment, and caregiver exhaustion. Admitted to the institute&#x27;s Neuropsychiatry Unit.</dd></div>
+              <div id="fact-F15"><dt>F15</dt><dd>Neuro-ophthalmology: severe vitreous hemorrhage in both eyes on fundoscopy, consistent with Terson syndrome.</dd></div>
+              <div id="fact-F16"><dt>F16</dt><dd>Eye exam: no visual perception at all, including light and dark; no blink to visual threat; pupillary light reflexes preserved; eye movements preserved.</dd></div>
+              <div id="fact-F17"><dt>F17</dt><dd>Rest of the neurological exam normal. Laboratory tests within normal limits (no values given). Imaging: no new brain lesions.</dd></div>
+              <div id="fact-F18"><dt>F18</dt><dd>Pre-surgery CT: mixed intraparenchymal and subarachnoid blood with surrounding edema and a right frontal hematoma.</dd></div>
+              <div id="fact-F19"><dt>F19</dt><dd>MRI two months after the bleed (figure legend): lesion in the lateral right frontal lobe extending into deep white matter and the anterior insula, and the right occipito-temporo-parietal cortex; hemorrhagic infarction in both occipital lobes.</dd></div>
+              <div id="fact-F20"><dt>F20</dt><dd>Neuropsychology at two months, qualitative only (no formal tests possible because of blindness, agitation, impulsivity and poor cooperation): marked deficits in orientation to place and time, working memory, episodic memory and executive function (planning and monitoring), with a marked loss of error recognition.</dd></div>
+              <div id="fact-F21"><dt>F21</dt><dd>Several antipsychotics and mood stabilizers were tried. On clozapine 200 mg and valproate 1200 mg, all symptoms responded except the denial of blindness and the confabulation, which persisted.</dd></div>
+              <div id="fact-F22"><dt>F22</dt><dd>The case shows Anton syndrome&#x27;s classic triad (blindness, unawareness of it, confabulation) plus the nihilistic delusions that define Cotard syndrome.</dd></div>
+              <div id="fact-F23"><dt>F23</dt><dd>Most people with cortical blindness do not deny it, so bilateral occipital damage alone is probably not enough. Authors&#x27; hypothesis: a second factor, here right frontoparietal damage, impairs self-monitoring (metacognition). Hypothesis.</dd></div>
+              <div id="fact-F24"><dt>F24</dt><dd>The same disturbed metacognition from right frontoparietal damage may explain why he had both Anton and Cotard syndromes. Hypothesis.</dd></div>
+              <div id="fact-F25"><dt>F25</dt><dd>Lack of awareness of illness can lead to risky behavior and strained family dynamics, needing an interdisciplinary approach.</dd></div>
+              <div id="fact-F26"><dt>F26</dt><dd>Figure 1 legend, CT row: three axial CT sections show intraparenchymal and subarachnoid bleeding, with a hematoma in the right frontal lobe. (Date of the CT not stated.)</dd></div>
+              <div id="fact-F27"><dt>F27</dt><dd>Figure 1 legend, MRI row: two axial FLAIR sections show the extent of the lesion (lateral right frontal lobe, deep white matter, anterior insula) and hemorrhagic infarction in both occipital lobes; a coronal T2 section shows the lesion in the lateral right hemisphere.</dd></div>
+            </dl>
+      <h3>Background, as the case authors state it</h3>
+      <dl>
+              <div id="fact-B7"><dt>B7</dt><dd>Cotard delusions (being dead) have been linked to right hemisphere lesions and to metabolic changes on molecular imaging.</dd></div>
+            </dl>
+      <h3>From reviews the report cites</h3>
+      <dl>
+              <div id="fact-R1"><dt>R1</dt><dd>(Michel et al. 2024) Anton syndrome (also Anton-Babinski): complete blindness with unawareness of the loss; rare; prevalence hard to estimate.</dd></div>
+              <div id="fact-R2"><dt>R2</dt><dd>(Michel et al. 2024) Typical features: sudden onset (most modern cases from stroke), unawareness of complete blindness, and in some cases confabulation. Some patients describe objects that are not there; others simply deny the deficit.</dd></div>
+              <div id="fact-R3"><dt>R3</dt><dd>(Michel et al. 2024) Usually caused by bilateral occipital lesions; rarely by damage to pathways before the cortex (e.g. frontal tumors compressing the optic tract), often with prefrontal damage too.</dd></div>
+              <div id="fact-R4"><dt>R4</dt><dd>(Michel et al. 2024) Course: awareness usually returns slowly over days, weeks or even years; in several cases awareness of blindness came back at the same time as partial recovery of vision.</dd></div>
+              <div id="fact-R5"><dt>R5</dt><dd>(Michel et al. 2024) Anosognosia for partial loss (hemianopia) is far more common than Anton syndrome: reported in 19% to 88% of patients depending on when they are tested.</dd></div>
+              <div id="fact-R6"><dt>R6</dt><dd>(Michel et al. 2024) Framework: to notice a deficit, the brain must form expectations of normal vision, compare them with the input, and judge the mismatch metacognitively; failure at any step can produce unawareness. A proposed model.</dd></div>
+              <div id="fact-R7"><dt>R7</dt><dd>(Atallah et al. 2024, abstract) Systematic review of 72 Anton cases from 64 studies: median age 55 (range 6-96), no sex difference; hypertension in 34.7%; stroke the leading cause (40.3%); improvement in 45.8%, unchanged 22.2%, worse 11.1%.</dd></div>
+              <div id="fact-R8"><dt>R8</dt><dd>(Tomasetti et al. 2020, abstract) Jules Cotard described the syndrome in 1880 in a 43-year-old woman: melancholic anxiety, delusions of damnation or possession, ideas of non-existence or ruin of organs, body or soul, and of being unable to die.</dd></div>
+              <div id="fact-R9"><dt>R9</dt><dd>(Tomasetti et al. 2020, Debruyne et al. 2009 abstract) Cotard&#x27;s syndrome is not a separate diagnosis in DSM or ICD; it occurs within various neurological and psychiatric disorders. Nihilistic delusions about one&#x27;s own body are the central feature.</dd></div>
+              <div id="fact-R10"><dt>R10</dt><dd>(Michel et al. 2024) The earliest description it cites is by Seneca: Harpaste, a woman who suddenly went blind and did not know she was blind.</dd></div>
+            </dl>
+      <h3>What the report does not say</h3>
+      <dl>
+              <div id="fact-N1"><dt>N1</dt><dd>Lab values (only &quot;within normal limits&quot;, F17); blood alcohol, drug screen; blood pressure readings.</dd></div>
+              <div id="fact-N2"><dt>N2</dt><dd>Visual hallucinations.</dd></div>
+              <div id="fact-N4"><dt>N4</dt><dd>Whether vision or awareness ever recovered; follow-up duration.</dd></div>
+              <div id="fact-N6"><dt>N6</dt><dd>Whether the Terson vitreous hemorrhage was treated (vitrectomy) or contributed to blindness; the authors do not say.</dd></div>
+            </dl>
+    </div>
+  </details>
+  <div class="disc">Educational only. Not medical advice. This page does not diagnose or treat any condition. If you are worried about your health or someone else's, see a clinician.</div>
+  <div class="row">
+    <button id="traceBtn" type="button" aria-pressed="false">Show fact trace</button>
+    <a href="/cases/">All case files</a>
+    <span>Elliot Crooks · elliotcrooks.com · © 2026</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+'use strict';
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
+const smooth=t=>{t=clamp(t);return t*t*(3-2*t)};
+const NS='http://www.w3.org/2000/svg';
+const el=(n,a,p)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);p&&p.appendChild(e);return e};
+
+/* temporary gate, same key and storage as the rest of the site */
+(function(){const PASS='elliot',g=$('#gate'),i=$('#gate-input'),b=$('#gate-btn'),er=$('#gate-err');const bg=[...document.body.children].filter(e=>e!==g&&e.tagName!=='SCRIPT');const enter=()=>requestAnimationFrame(()=>requestAnimationFrame(()=>document.body.classList.add('in')));let ok=false;try{ok=sessionStorage.getItem('ec_auth')==='1'}catch(e){}if(ok){g.classList.add('gone');enter();return;}bg.forEach(e=>e.inert=true);function go(){if(i.value===PASS){try{sessionStorage.setItem('ec_auth','1')}catch(e){}g.classList.add('gone');bg.forEach(e=>e.inert=false);enter();}else{er.classList.add('show');i.value='';i.focus();setTimeout(()=>er.classList.remove('show'),2000);}}b.addEventListener('click',go);i.addEventListener('keydown',e=>{if(e.key==='Enter')go();});i.focus();})();
+
+/* cursor */
+if(matchMedia('(pointer:fine)').matches&&!RM){const cur=$('#cur'),ring=$('#curR');let mx=-99,my=-99,rx=-99,ry=-99;document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cur.style.left=mx+'px';cur.style.top=my+'px'},{passive:true});(function aR(){rx+=(mx-rx)*.14;ry+=(my-ry)*.14;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(aR)})();document.addEventListener('mouseover',e=>{ring.classList.toggle('h',!!e.target.closest('a,button,input'))});}
+
+/* menu */
+const hb=$('#hamburger'),dr=$('#drawer');function menu(o){hb.classList.toggle('open',o);dr.classList.toggle('open',o);hb.setAttribute('aria-expanded',o);hb.setAttribute('aria-label',o?'Close menu':'Open menu');document.body.style.overflow=o?'hidden':'';[$('main'),$('footer'),$('.rail')].forEach(e=>e.inert=o);if(o)dr.querySelector('a').focus();}
+hb.addEventListener('click',()=>menu(!dr.classList.contains('open')));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dr.classList.contains('open')){menu(false);hb.focus();}});
+
+/* headline reveal */
+const io=new IntersectionObserver(es=>{es.forEach(x=>{if(!x.isIntersecting)return;x.target.classList.add('on');io.unobserve(x.target);})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+$$('h2.rv').forEach(h=>{const l=document.createElement('span');l.className='ln';while(h.firstChild)l.appendChild(h.firstChild);h.appendChild(l);});
+$$('h2.rv,#revealH').forEach(e=>io.observe(e));
+
+/* exam tabs (ARIA tabs pattern) */
+const tabs=$$('[role=tab]'),panels=$$('[role=tabpanel]');
+function sel(t,focus){tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;$('#'+x.getAttribute('aria-controls')).hidden=!on;});if(focus)t.focus();}
+tabs.forEach((t,i)=>{t.addEventListener('click',()=>sel(t));t.addEventListener('keydown',e=>{let j=null;if(e.key==='ArrowRight')j=(i+1)%tabs.length;if(e.key==='ArrowLeft')j=(i-1+tabs.length)%tabs.length;if(e.key==='Home')j=0;if(e.key==='End')j=tabs.length-1;if(j!==null){e.preventDefault();sel(tabs[j],true);}});});
+function counts(on){$$('[data-count]').forEach(c=>{const p=$('#'+c.dataset.count);const n=$$('.fd.ab',p).filter(f=>!(on&&f.classList.contains('flip'))).length+(on?$$('.fd.up',p).length:0);c.textContent=n+' abnormal';});}counts(false);
+
+/* visit switch: shows what the report records at the next hospital visit; rows it did not re-describe stay as they were */
+const lb=$('#lzpBtn'),ls=$('#lzpState'),box=$('#examBox');
+lb.addEventListener('click',()=>{const on=lb.getAttribute('aria-pressed')!=='true';lb.setAttribute('aria-pressed',on);box.classList.toggle('post',on);ls.textContent=on?'Showing: next hospital visit':'Showing: first clinic visit';counts(on);});
+
+/* differential accordions */
+$$('.ddx-item button').forEach(b=>b.addEventListener('click',()=>{const it=b.parentElement,o=!it.classList.contains('open');it.classList.toggle('open',o);b.setAttribute('aria-expanded',o);}));
+
+/* scroll loop */
+const prog=$('#prog'),chs=$$('[data-ch]'),links=$$('.rail a'),nch=$('#nch'),rail=$('#rail');let tick=false;
+function onScroll(){tick=false;const vh=innerHeight,max=document.documentElement.scrollHeight-vh;prog.style.transform='scaleX('+clamp(scrollY/max)+')';
+  let cur=-1;chs.forEach((c,i)=>{if(c.getBoundingClientRect().top<vh*.5)cur=i});const nt=cur<0?'':links[cur].textContent;if(nch.textContent!==nt)nch.textContent=nt;
+  links.forEach((l,i)=>{l.classList.toggle('on',i===cur);if(i===cur)l.setAttribute('aria-current','true');else l.removeAttribute('aria-current')});
+  rail.classList.toggle('paper',cur>=0&&chs[cur].classList.contains('paper'));}
+addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});addEventListener('resize',()=>{onScroll();if(innerWidth>1024&&dr.classList.contains('open'))menu(false)},{passive:true});onScroll();
+
+/* fact trace */
+const tb=$('#traceBtn');function setTrace(o){document.body.classList.toggle('trace',o);tb.setAttribute('aria-pressed',o);tb.textContent=o?'Hide fact trace':'Show fact trace';}
+$$('sup.f').forEach(sp=>{sp.innerHTML=sp.textContent.trim().split(/\s+/).map(c=>'<a href="#fact-'+c+'">'+c+'</a>').join(' ')});
+document.addEventListener('click',e=>{const a=e.target.closest('sup.f a');if(a)$('#facts').open=true;});
+if(/^#fact-/.test(location.hash))$('#facts').open=true;
+tb.addEventListener('click',()=>setTrace(!document.body.classList.contains('trace')));if(/[?&]trace=1/.test(location.search))setTrace(true);
+})();
+</script>
+</body>
+</html>

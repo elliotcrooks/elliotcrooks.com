@@ -54,6 +54,8 @@ for p in pages():
     s0 = s = p.read_text()
     cur = current(p)
     cls = "cur" if p.relative_to(ROOT).as_posix().startswith("cases/") else "active-link"
+    if '/assets/theme.js' not in s and '/assets/system.css' in s:
+        s = s.replace('<link rel="stylesheet" href="/assets/system.css">', '<script src="/assets/theme.js"></script>\n<link rel="stylesheet" href="/assets/system.css">', 1)
     s = re.sub(r'<ul class="nlinks">.*?</ul>', lambda m: nav_html(cur, cls), s, count=1, flags=re.S)
     s = re.sub(r'(<div class="drawer"[^>]*>\s*)(?:<a [^>]*>[^<]*</a>\s*)+',
                lambda m: m.group(1) + drawer_html(cur) + "\n  ", s, count=1)

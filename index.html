@@ -17,7 +17,7 @@
   --fd:'Libre Baskerville',serif;--fb:'Cormorant Garamond',serif;--fm:'DM Mono',monospace;
 }
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{background:var(--iv);color:var(--pr);font-family:var(--fb);overflow-x:hidden}
+body{background:var(--paper);color:var(--pr);font-family:var(--fb);overflow-x:hidden}
 
 /* PASSWORD GATE */
 #gate{position:fixed;inset:0;background:var(--space);z-index:10000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2rem;transition:opacity .6s,visibility .6s}
@@ -54,7 +54,7 @@ nav.sc{background:rgba(0,13,26,.96);backdrop-filter:blur(14px)}
 .nlinks a:hover{opacity:1}.nlinks a:hover::after{width:100%}
 .nlinks .reads-link{opacity:.7;color:var(--st)}
 .hamburger{display:none;flex-direction:column;justify-content:center;gap:5px;background:none;border:none;padding:.5rem;z-index:400;width:44px;height:44px;align-items:center}
-.hamburger span{display:block;width:22px;height:1.5px;background:var(--iv);transition:transform .3s,opacity .3s;transform-origin:center}
+.hamburger span{display:block;width:22px;height:1.5px;background:var(--paper);transition:transform .3s,opacity .3s;transform-origin:center}
 .hamburger.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
 .hamburger.open span:nth-child(2){opacity:0;transform:scaleX(0)}
 .hamburger.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
@@ -90,7 +90,7 @@ nav.sc{background:rgba(0,13,26,.96);backdrop-filter:blur(14px)}
 .nodes-layer{position:absolute;inset:0;pointer-events:none;z-index:5}
 .node{position:absolute;border-radius:50%;background:var(--st)}
 .hscroll{position:absolute;bottom:5rem;right:clamp(1.5rem,4vw,4rem);font-family:var(--fm);font-size:clamp(0.75rem,0.75vw,0.72rem);letter-spacing:.2em;text-transform:uppercase;color:var(--iv);opacity:.32;writing-mode:vertical-rl;display:flex;align-items:center;gap:1rem;z-index:10}
-.hscroll::after{content:'';width:1px;height:4rem;background:var(--iv);opacity:.32;animation:sPulse 2s ease-in-out infinite}
+.hscroll::after{content:'';width:1px;height:4rem;background:var(--paper);opacity:.32;animation:sPulse 2s ease-in-out infinite}
 @keyframes sPulse{0%,100%{height:3rem;opacity:.28}50%{height:5rem;opacity:.52}}
 .hcontent{position:relative;z-index:10;max-width:1000px}
 .heyebrow{font-family:var(--fm);font-size:clamp(0.75rem,0.65vw,0.7rem);letter-spacing:.24em;text-transform:uppercase;color:var(--st);margin-bottom:2.4rem;display:flex;align-items:center;gap:1.3rem;opacity:0;animation:fadeUp .8s .4s forwards;flex-wrap:wrap}
@@ -134,14 +134,14 @@ nav.sc{background:rgba(0,13,26,.96);backdrop-filter:blur(14px)}
 .stag{font-family:var(--fm);font-size:clamp(0.75rem,0.65vw,0.7rem);letter-spacing:.2em;text-transform:uppercase;display:flex;align-items:center;gap:.9rem;margin-bottom:1.5rem}
 .stag::before{content:'';width:1.6rem;height:1px;display:inline-block;flex-shrink:0}
 
-.about{padding:clamp(5rem,9vw,10rem) clamp(1.5rem,4vw,4rem);background:var(--iv);position:relative;overflow:hidden;overflow:clip}
+.about{padding:clamp(5rem,9vw,10rem) clamp(1.5rem,4vw,4rem);background:var(--paper);position:relative;overflow:hidden;overflow:clip}
 .about-wm{position:absolute;right:-3rem;top:50%;transform:translateY(-52%) rotate(8deg);font-family:var(--fd);font-size:clamp(10rem,20vw,18rem);font-weight:700;color:transparent;-webkit-text-stroke:1px rgba(0,48,73,.04);pointer-events:none;user-select:none;line-height:1;letter-spacing:-.03em;white-space:nowrap}
 .about-grid{display:grid;grid-template-columns:340px 1fr;gap:7rem;align-items:start;position:relative;z-index:2;max-width:1200px;margin:0 auto}
 .about .stag{color:var(--pr)}.about .stag::before{background:var(--cr)}
 .about-num{font-family:var(--fd);font-size:clamp(3.5rem,8vw,7.5rem);font-weight:700;color:var(--sa);opacity:.2;line-height:1;letter-spacing:-.05em;margin-bottom:1.5rem}
 .about-pull{font-family:var(--fd);font-size:clamp(1.05rem,1.7vw,1.42rem);font-style:italic;color:var(--pr);line-height:1.58;border-left:3px solid var(--cr);padding-left:1.4rem}
 .stat-row{display:grid;grid-template-columns:1fr 1fr;gap:1px;margin-top:2.5rem;background:rgba(0,48,73,.1)}
-.stat{background:var(--iv);padding:1.2rem;text-align:center;display:block;text-decoration:none;color:inherit}
+.stat{background:var(--paper);padding:1.2rem;text-align:center;display:block;text-decoration:none;color:inherit}
 .stat-link .stat-n{transition:color .25s}@media(hover:hover){.stat-link:hover .stat-n{color:var(--cr)}}
 .stat-n{font-family:var(--fd);font-size:clamp(1.3rem,2.2vw,2rem);font-weight:700;color:var(--pr);line-height:1}
 .stat-n span{color:var(--cr)}
@@ -180,7 +180,7 @@ nav.sc{background:rgba(0,13,26,.96);backdrop-filter:blur(14px)}
 .rcard-link{font-family:var(--fm);font-size:clamp(0.75rem,0.52vw,0.7rem);letter-spacing:.12em;text-transform:uppercase;color:var(--st);margin-top:1.4rem;display:inline-flex;align-items:center;min-height:44px;opacity:.85;transition:opacity .25s}
 .rcard:hover .rcard-link{opacity:1}
 
-.writing{padding:clamp(5rem,9vw,10rem) clamp(1.5rem,4vw,4rem);background:var(--iv);position:relative;overflow-x:hidden;overflow-x:clip}
+.writing{padding:clamp(5rem,9vw,10rem) clamp(1.5rem,4vw,4rem);background:var(--paper);position:relative;overflow-x:hidden;overflow-x:clip}
 .writing-inner{max-width:1200px;margin:0 auto;position:relative;z-index:2}
 .writing .stag{color:var(--pr)}.writing .stag::before{background:var(--cr)}
 .wtitle{font-family:var(--fd);font-size:clamp(2.4rem,4.8vw,4.4rem);font-weight:700;color:var(--pr);line-height:.93;letter-spacing:-.03em;margin-bottom:.8rem}
@@ -299,6 +299,7 @@ h1 em{color:var(--st)!important}.cr{color:var(--signal)!important}
 html:not(.js) .rv{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1!important;transform:none!important;transition:none!important}body,a,button{cursor:auto!important}#cur,#curR{display:none!important}}
 </style>
+<script src="/assets/theme.js"></script>
 <link rel="stylesheet" href="/assets/system.css">
 </head>
 <body>
@@ -353,9 +354,9 @@ html:not(.js) .rv{opacity:1;transform:none}
       <span class="htag-rule"></span>
     </div>
 <!-- cases:latest -->
-    <a class="hcase" href="/cases/02-wilson-catatonia/">
-      <span class="hcase-k">Latest case · 02</span>
-      <span class="hcase-t">Psychosis, catatonia and abnormal liver tests</span>
+    <a class="hcase" href="/cases/03-anton-cotard/">
+      <span class="hcase-k">Latest case · 03</span>
+      <span class="hcase-t">Vision loss and nihilistic delusions after a brain hemorrhage</span>
       <span class="hcase-go">Read the case<i aria-hidden="true"></i></span>
     </a>
 <!-- /cases:latest -->
@@ -368,6 +369,7 @@ html:not(.js) .rv{opacity:1;transform:none}
     <h2 class="cftitle rv" id="cfH">Case Files</h2>
     <p class="cflede rv">Published neuropsychiatry case reports, retold as stories. Each one stops for your differential, shows the workup, and links every fact to its source.</p>
 <!-- cases:home -->
+    <a class="cfrow rv" href="/cases/03-anton-cotard/"><span class="cfn">03</span><span class="cft">Vision loss and nihilistic delusions after a brain hemorrhage</span><span class="cfd">Cerebral Circulation: Cognition and Behavior, 2021 · open access</span></a>
     <a class="cfrow rv" href="/cases/02-wilson-catatonia/"><span class="cfn">02</span><span class="cft">Psychosis, catatonia and abnormal liver tests</span><span class="cfd">Reports, 2025 · open access</span></a>
     <a class="cfrow rv" href="/cases/01-anti-nmdar-teratoma/"><span class="cfn">01</span><span class="cft">Psychosis and seizures in a 21-year-old student</span><span class="cfd">Annals of Medicine and Surgery, 2026 · open access</span></a>
 <!-- /cases:home -->

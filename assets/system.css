@@ -32,6 +32,8 @@
   --crt:var(--text);       /* case 01 legacy token: crimson text -> plain text */
   --crl:var(--text);
 
+  --paper:#F5F0E8;          /* ivory section ground (stays ivory in both themes) */
+
   /* rhythm */
   --sec-y:clamp(2.75rem,5vw,4.5rem);
 }
@@ -155,3 +157,24 @@ p+p{margin-top:.9rem!important}
 .cthumb{display:block;width:clamp(5rem,9vw,7.5rem);aspect-ratio:4/3;object-fit:cover;border:1px solid var(--rule);flex:none}
 .case a:has(.cthumb){grid-template-columns:clamp(3rem,6vw,5rem) auto minmax(0,1fr) auto!important;align-items:start!important}
 @media(max-width:768px){.case a:has(.cthumb){grid-template-columns:auto minmax(0,1fr)!important}.case a:has(.cthumb)>div{grid-column:1/-1}}
+
+/* ---------- 8. light theme (toggle in the nav; case pages stay dark for now) ---------- */
+html[data-theme=light]{
+  --space:#FBF9F5;          /* night ground -> warm white */
+  --iv:#0B2A3D;             /* "light ink on night" -> dark ink */
+  --text:#0B2A3D;--ink-2:#3A5566;
+  --rule:rgba(0,48,73,.16);
+  --st:#2B5F82;             /* steel darkened for text on white, 6.4:1 */
+  color-scheme:light;
+}
+html[data-theme=light] body{background:var(--space)}
+.theme-tog{font:600 var(--t-label)/1 var(--fb);letter-spacing:.06em;text-transform:uppercase;background:none;border:1px solid var(--rule);color:var(--ink-2);padding:.45rem .7rem;cursor:pointer}
+.theme-tog:hover{color:var(--text);border-color:currentColor}
+.theme-tog:focus-visible{outline:2px solid var(--st);outline-offset:2px}
+.theme-tog.in-drawer{font-size:var(--t-small);margin-top:.5rem}
+html[data-theme=light] nav,html[data-theme=light] nav.sc{background:rgba(251,249,245,.94)!important;border-bottom:1px solid var(--rule)}
+html[data-theme=light] .disc,html[data-theme=light] footer .row,html[data-theme=light] .fl,html[data-theme=light] .hscroll,html[data-theme=light] .wtag,html[data-theme=light] .clink-s,html[data-theme=light] .case .go{color:var(--ink-2)!important;opacity:1!important}
+html[data-theme=light] .nlinks a,html[data-theme=light] .nlogo{color:var(--text)!important;opacity:.85}
+html[data-theme=light] .nlinks a[aria-current]{opacity:1}
+html[data-theme=light] footer{background:#EFEAE1!important;border-top:1px solid var(--rule)}
+html[data-theme=light] .pfeat-badge{color:#fff!important}

@@ -77,3 +77,10 @@ Section titles are what a clinician-scientist would write on a case presentation
 ## Nav and listings
 - `python3 tools/sync_site.py` rewrites nav and drawer on every page, the cases index list and the landing Case Files rows from `NAV` in the script and `cases/cases.json`.
 - Publishing a case = add its entry to `cases/cases.json`, run the script, commit. Nav and listing updates are pushed without a separate ask (Elliot, 2026-12-20).
+
+
+## Light mode (2026-12-20)
+- Dark is the default. A "Light mode" button (added by `/assets/theme.js`) sits at the end of the nav and in the mobile drawer; the choice is kept in localStorage `ec_theme`.
+- Light mode remaps tokens in `system.css` section 8: `--space` becomes warm white #FBF9F5, `--iv` and `--text` become ink #0B2A3D, steel darkens to #2B5F82. Ivory section grounds use `var(--paper)`, never `var(--iv)`, so they stay ivory in both themes.
+- Case pages stay dark for now (`theme.js` skips /cases/NN-...): their figures are drawn for a dark ground. A case page joins light mode only once its figures pass a light-mode contrast check.
+- Every new page gets `theme.js` from `tools/sync_site.py`.

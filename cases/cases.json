@@ -15,5 +15,15 @@
     "image": "/cases/02-wilson-catatonia/kayser-fleischer-ring.jpg",
     "alt": "Close-up of an eye with a brownish ring at the edge of the cornea, a Kayser-Fleischer ring (another patient)",
     "credit": "Photo: Herbert L. Fred, MD, and Hendrik A. van Dijk, CC BY 3.0, via Wikimedia Commons"
+  },
+  {
+    "n": "03",
+    "slug": "03-anton-cotard",
+    "title": "Vision loss and nihilistic delusions after a brain hemorrhage",
+    "blurb": "Home after a ruptured aneurysm, he walks into furniture. He says he can see. He also says he is dead.",
+    "meta": "Cerebral Circulation: Cognition and Behavior, 2021 · open access",
+    "image": "/cases/03-anton-cotard/his-mri.jpg",
+    "alt": "His brain MRI: damage in the right frontal lobe and at the back of the brain on both sides",
+    "credit": "MRI from the case report, Barojas-Alvarez et al. 2021, CC BY 4.0"
   }
 ]
