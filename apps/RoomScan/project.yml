@@ -1,0 +1,23 @@
+# Fallback: `brew install xcodegen && xcodegen` regenerates RoomScan.xcodeproj
+name: RoomScan
+options:
+  bundleIdPrefix: com.elliotcrooks
+  deploymentTarget: { iOS: "17.0" }
+targets:
+  RoomScan:
+    type: application
+    platform: iOS
+    sources: [RoomScan]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.elliotcrooks.RoomScan
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: RoomScan
+        INFOPLIST_KEY_NSCameraUsageDescription: RoomScan uses the camera and LiDAR scanner to capture 3D models of your space.
+        INFOPLIST_KEY_UIFileSharingEnabled: YES
+        INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
