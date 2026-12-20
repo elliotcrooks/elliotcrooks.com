@@ -84,3 +84,9 @@ Section titles are what a clinician-scientist would write on a case presentation
 - Light mode remaps tokens in `system.css` section 8: `--space` becomes warm white #FBF9F5, `--iv` and `--text` become ink #0B2A3D, steel darkens to #2B5F82. Ivory section grounds use `var(--paper)`, never `var(--iv)`, so they stay ivory in both themes.
 - Case pages stay dark for now (`theme.js` skips /cases/NN-...): their figures are drawn for a dark ground. A case page joins light mode only once its figures pass a light-mode contrast check.
 - Every new page gets `theme.js` from `tools/sync_site.py`.
+
+## Images (Elliot, 2026-12-20)
+- Real images over drawn diagrams. Radiology first on case pages (neuroradiology especially), each with a plain reading of the findings.
+- Allowed: CC BY, CC BY-SA and public-domain files, including the case report's own figures when the article is CC BY. Credit authors, source and licence under the image (or in the page's sources list), with a link. Label clinical photos of anyone other than the case patient "another patient".
+- Not allowed: NC/ND-licensed or closed-licence journal figures (NEJM especially). Radiopaedia is CC BY-NC-SA: flag before any monetized use.
+- Store images locally next to the page (no hotlinking), sized for the slot, with alt text that describes what is visible.

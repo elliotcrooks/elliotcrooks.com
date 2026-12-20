@@ -15,3 +15,4 @@ Elliot's standing instruction (2026-12-20): site changes are pushed automaticall
 | 2026-12-20 | 81c2d23 | Theme script tag on cases 01 and 02 |
 | 2026-12-20 | (next commit) | Change log tidy |
 | 2026-12-20 | (this) | Theme script tag on case 03 |
+| 2026-12-20 | (see git log) | Bio order confirmed by Elliot (PhD Stony Brook, then MD Case Western) on landing and About; DESIGN.md image rule: CC BY/BY-SA/PD figures with credit allowed |
