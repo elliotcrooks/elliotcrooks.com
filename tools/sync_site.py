@@ -41,8 +41,14 @@ def block(s, name, body):
     if not pat.search(s): sys.exit(f"marker {name} missing")
     return pat.sub(lambda m: m.group(1) + "\n" + body + "\n" + m.group(2), s)
 
-cases = json.loads((ROOT / "cases/cases.json").read_text())
+def thumb(c):
+    return f'<img class="cthumb" src="{c["image"]}" alt="{e(c.get("alt",""))}" loading="lazy">' if c.get("image") else ""
+
+def credit(c):
+    return f'<div class="thumbc">{e(c["credit"])}</div>' if c.get("credit") else ""
+
 e = html.escape
+cases = json.loads((ROOT / "cases/cases.json").read_text())
 changed = []
 for p in pages():
     s0 = s = p.read_text()
@@ -61,11 +67,11 @@ for p in pages():
     if p.relative_to(ROOT).as_posix() == "cases/index.html":
         items = "\n".join(f'''      <li class="case">
         <a href="/cases/{c["slug"]}/">
-          <span class="n">{c["n"]}</span>
+          <span class="n">{c["n"]}</span>{thumb(c)}
           <div>
             <h2>{e(c["title"])}</h2>
             <p>{e(c["blurb"])}</p>
-            <div class="meta">{e(c["meta"])}</div>
+            <div class="meta">{e(c["meta"])}</div>{credit(c)}
           </div>
           <span class="go">Read</span>
         </a>

@@ -146,3 +146,12 @@ p+p{margin-top:.9rem!important}
 
 /* the one pinned moment, shorter (only where it is pinned) */
 @media (min-width:900px) and (prefers-reduced-motion:no-preference){.mech{height:230svh!important}}
+
+/* ---------- 7. pictures ---------- */
+.pfig{margin-top:1.5rem;max-width:22rem}
+.pfig img{display:block;width:100%;height:auto;border:1px solid var(--rule)}
+.pfig figcaption,.thumbc{font-size:var(--t-label);line-height:1.5;color:var(--ink-2);margin-top:.5rem}
+.pfig figcaption a{color:inherit}
+.cthumb{display:block;width:clamp(5rem,9vw,7.5rem);aspect-ratio:4/3;object-fit:cover;border:1px solid var(--rule);flex:none}
+.case a:has(.cthumb){grid-template-columns:clamp(3rem,6vw,5rem) auto minmax(0,1fr) auto!important;align-items:start!important}
+@media(max-width:768px){.case a:has(.cthumb){grid-template-columns:auto minmax(0,1fr)!important}.case a:has(.cthumb)>div{grid-column:1/-1}}
