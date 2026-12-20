@@ -36,6 +36,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:300;display:flex;justify-content
 .nlinks a{font-family:var(--fm);font-size:clamp(.68rem,.85vw,.76rem);letter-spacing:.14em;text-transform:uppercase;color:var(--iv);text-decoration:none;opacity:.6;transition:opacity .2s;position:relative;padding:.3rem 0}
 .nlinks a::after{content:'';position:absolute;bottom:-2px;left:0;width:0;height:1px;background:var(--crt);transition:width .3s}
 .nlinks a:hover,.nlinks a.cur{opacity:1}.nlinks a.cur::after{width:100%}.nlinks a:hover::after{width:100%}
+.nch{display:none;font-family:var(--fm);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--st);margin-left:auto;margin-right:.6rem;transition:opacity .3s}
 .hamburger{display:none;flex-direction:column;justify-content:center;align-items:center;gap:5px;background:none;border:none;z-index:400;width:44px;height:44px}
 .hamburger span{display:block;width:22px;height:1.5px;background:var(--iv);transition:transform .3s,opacity .3s}
 .hamburger.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}.hamburger.open span:nth-child(2){opacity:0}.hamburger.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
@@ -90,6 +91,9 @@ h1 span{display:block}
 .js .hero-sub,.js .cue{opacity:0;transition:opacity 1s ease .7s}
 .js .in .hero-sub,.js .in .cue{opacity:1}
 .hero-sub{font-family:var(--fd);font-style:italic;font-size:clamp(1.05rem,1.9vw,1.6rem);line-height:1.5;color:var(--iv);max-width:26em}
+.by{font-family:var(--fm);font-size:.78rem;letter-spacing:.03em;line-height:1.7;color:rgba(245,240,232,.78);margin-top:1.4rem;max-width:34rem}
+.by a{color:var(--iv)}
+.js .by{opacity:0;transition:opacity 1s ease .9s}.js .in .by{opacity:1}
 .hero-sub b{font-weight:400;color:var(--st)}
 .cue{margin-top:clamp(2rem,4vw,3.5rem);font-family:var(--fm);font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--st);display:flex;align-items:center;gap:.9rem}
 .cue i{display:block;width:1px;height:2.6rem;background:var(--crt);transform-origin:top;animation:cue 2.2s cubic-bezier(.6,0,.2,1) infinite}
@@ -161,6 +165,7 @@ h1 span{display:block}
 .lab dd{font-family:var(--fd);font-weight:700;font-size:clamp(2.4rem,5.2vw,4.4rem);letter-spacing:-.03em;line-height:.95;font-variant-numeric:tabular-nums lining-nums}
 .lab dd small{display:block;font-family:var(--fm);font-weight:400;font-size:.82rem;letter-spacing:.02em;color:var(--iv);opacity:.82;margin-top:.8rem;line-height:1.5}
 .lab.wide{grid-column:span 3;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(1rem,3vw,3rem);align-items:center}
+.lab.txt dd small{display:block;font-family:var(--fm);font-size:.82rem;letter-spacing:.02em;opacity:.82;margin-top:.8rem;line-height:1.5}
 .lab.txt dd{font-size:clamp(1.3rem,2.4vw,2rem);font-weight:400;letter-spacing:-.02em;line-height:1.3}
 .lab.wide dd{font-size:clamp(1.4rem,2.6vw,2.1rem);font-weight:400;letter-spacing:-.02em;line-height:1.3}
 #eegIll{width:100%;height:clamp(110px,16vw,170px);display:block}
@@ -235,9 +240,25 @@ footer .disc{font-family:var(--fm);font-size:.82rem;letter-spacing:.02em;line-he
 footer .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;align-items:center;margin-top:2.5rem;font-family:var(--fm);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--iv)}
 footer .row span{opacity:.7}
 footer a{transition:color .2s}footer a:hover{color:var(--crl)}
+/* fact list */
+.facts{margin:2rem 0 0;max-width:48rem;border-top:1px solid rgba(245,240,232,.2);border-bottom:1px solid rgba(245,240,232,.2)}
+.facts summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:44px;padding:.9rem 0;font-family:var(--fm);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--iv)}
+.facts summary::-webkit-details-marker{display:none}
+.facts summary span{color:var(--st);letter-spacing:.04em;text-transform:none}
+.facts summary::after{content:'+';font-size:1.1rem;color:var(--sa);transition:transform .3s var(--ease)}
+.facts[open] summary::after{transform:rotate(45deg)}
+.facts-body{padding:0 0 1.6rem}
+.facts-body>p{font-size:1.02rem;margin-bottom:1rem}
+.facts h3{font-family:var(--fm);font-weight:400;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sa);margin:1.6rem 0 .6rem;line-height:1.4}
+.facts dl div{display:grid;grid-template-columns:3.2rem minmax(0,1fr);gap:.8rem;padding:.55rem 0;border-top:1px solid rgba(245,240,232,.1);scroll-margin-top:5rem}
+.facts dl div:target{background:rgba(224,38,58,.12)}
+.facts dt{font-family:var(--fm);font-size:.78rem;color:var(--st);padding-top:.15rem}
+.facts dd{font-size:1.02rem;line-height:1.5}
+sup.f a{color:inherit;text-decoration:none}sup.f a:hover{text-decoration:underline}
 #traceBtn{background:none;border:1px solid rgba(245,240,232,.3);color:var(--iv);font-family:var(--fm);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;padding:.8rem 1.1rem;min-height:44px;transition:border-color .2s,color .2s}
 #traceBtn:hover,#traceBtn[aria-pressed=true]{border-color:var(--crl);color:var(--crl)}#traceBtn:active{transform:translateY(1px)}
 
+@media(max-width:1099px){.nch{display:block}}
 @media(max-width:1024px){.nlinks{display:none}.hamburger{display:flex}
   .mech-stick{grid-template-columns:1fr;grid-template-rows:auto 1fr;align-items:start;padding-top:4.8rem;gap:1.2rem}
   .mech svg{max-height:50svh}
@@ -267,7 +288,7 @@ footer a{transition:color .2s}footer a:hover{color:var(--crl)}
 @media(prefers-reduced-motion:reduce){
   .rv>.ln,.js h1 span{clip-path:none;transform:none;transition:none}
   .js .course.live .beats li,.beats li span,.tape-track em{transition:none}
-  .js .hero-sub,.js .cue{opacity:1;transition:none}
+  .js .hero-sub,.js .cue,.js .by{opacity:1;transition:none}
   .ddx-item button .t,.ddx-item button .pm,.signup button{transition:none}
   .cue i,.glu{animation:none}
   .reveal h2 span b{transform:none;transition:none}
@@ -303,6 +324,7 @@ footer a{transition:color .2s}footer a:hover{color:var(--crl)}
 
 <nav id="nav" aria-label="Site">
   <a href="/" class="nlogo">Elliot Crooks</a>
+  <span class="nch" id="nch" aria-hidden="true"></span>
   <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
   <ul class="nlinks">
     <li><a href="/cases/" class="cur">Cases</a></li>
@@ -337,6 +359,7 @@ footer a{transition:color .2s}footer a:hover{color:var(--crl)}
     <div class="label">Case File 01 · Neuropsychiatry</div>
     <h1><span>They called it</span><span><em>psychosis.</em></span></h1>
     <p class="hero-sub">A 21-year-old student<sup class="f">F1 F2</sup> with hallucinations, aggression<sup class="f">F7</sup> and <b>two seizures.</b><sup class="f">F9</sup> First treated as acute psychosis.<sup class="f">F10 F11</sup></p>
+    <p class="by">Retold by <a href="/about.html">Elliot Crooks, MD, PhD</a>, psychiatry resident, from <a href="#source">an open-access case report</a>.</p>
     <div class="cue"><i></i>Scroll</div>
   </div>
 </header>
@@ -429,14 +452,14 @@ footer a{transition:color .2s}footer a:hover{color:var(--crl)}
     <div class="label rv">04 · Workup</div>
     <h2 class="rv">Blood first. <em>Then the CSF.</em></h2>
     <dl class="labs rv">
-      <div class="lab"><dt>White cells</dt><dd><span>29.8</span><small>× 10⁹/L · 87% neutrophils<sup class="f">F15</sup></small></dd></div>
+      <div class="lab"><dt>White cells</dt><dd><span>29.8</span><small>× 10⁹/L · high · 87% neutrophils<sup class="f">F15</sup></small></dd></div>
       <div class="lab"><dt>CRP</dt><dd><span>7.8</span><small>mg/dL · elevated<sup class="f">F17</sup></small></dd></div>
       <div class="lab"><dt>Potassium</dt><dd><span>2.7</span><small>mmol/L · low<sup class="f">F16</sup></small></dd></div>
-      <div class="lab"><dt>CSF cells</dt><dd><span>12</span><small>per µL · mild lymphocytic pleocytosis<sup class="f">F18</sup></small></dd></div>
+      <div class="lab"><dt>CSF cells</dt><dd><span>12</span><small>per µL · mild lymphocytic pleocytosis: more white cells than normal in the spinal fluid<sup class="f">F18</sup></small></dd></div>
       <div class="lab"><dt>CSF protein</dt><dd><span>68</span><small>mg/dL · elevated<sup class="f">F19</sup></small></dd></div>
-      <div class="lab txt"><dt>Brain MRI</dt><dd>T2-FLAIR hyperintensity, temporal lobe<sup class="f">F21</sup></dd></div>
+      <div class="lab txt"><dt>Brain MRI</dt><dd>T2-FLAIR hyperintensity, temporal lobe<sup class="f">F21</sup><small>A bright area on one type of MRI image</small></dd></div>
       <div class="lab wide">
-        <div><dt>EEG</dt><dd>Diffuse slowing with intermittent rhythmic delta activity.<sup class="f">F22</sup><small>Illustration of the pattern described. Not the patient's recording.</small></dd></div>
+        <div><dt>EEG</dt><dd>Diffuse slowing with intermittent rhythmic delta activity.<sup class="f">F22</sup><small>Brain waves slower than normal throughout, with runs of very slow, regular waves. Illustration of the pattern described. Not the patient's recording.</small></dd></div>
         <canvas id="eegIll" role="img" aria-label="Original illustration of a slow EEG trace with intermittent runs of rhythmic delta waves"></canvas>
       </div>
     </dl>
@@ -575,7 +598,8 @@ footer a{transition:color .2s}footer a:hover{color:var(--crl)}
   </div>
 </section>
 
-<section class="signup" aria-labelledby="signH">
+<!-- Newsletter signup: hidden until a provider is connected. Remove the hidden attribute to show it. -->
+<section class="signup" aria-labelledby="signH" hidden>
   <div class="wrap">
     <div class="label">Case Files</div>
     <h2 id="signH" style="font-size:clamp(2rem,4.6vw,4rem)">One case a week.</h2>
@@ -590,11 +614,82 @@ footer a{transition:color .2s}footer a:hover{color:var(--crl)}
 </section>
 </main>
 
-<footer>
+<footer id="source">
   <h2>Source</h2>
   <p>Moin-Ud-Din-Arshad M, Akram MB, Darwesh R, et al. Anti-NMDA receptor encephalitis from ovarian teratoma and mimicking psychosis: a report of a patient from a tertiary center in Pakistan. <i>Annals of Medicine and Surgery</i>. 2026;88(5):2897-2900. <a href="https://doi.org/10.1097/MS9.0000000000004441" rel="noopener">doi:10.1097/MS9.0000000000004441</a>. Open access, CC BY 4.0.</p>
   <p style="margin-top:1rem">Teaching points also draw on two papers the report cites: Dalmau J, et al. <i>Lancet Neurology</i>. 2011;10(1):63-74. <a href="https://doi.org/10.1016/S1474-4422(10)70253-2" rel="noopener">doi:10.1016/S1474-4422(10)70253-2</a>. Herken J, Prüss H. <i>Frontiers in Psychiatry</i>. 2017;8:25. <a href="https://doi.org/10.3389/fpsyt.2017.00025" rel="noopener">doi:10.3389/fpsyt.2017.00025</a>.</p>
   <p style="margin-top:1rem">Facts are from the published report and retold in original words. No journal text or images are used. Every illustration here is an original schematic, not patient data. No names or details were added or changed; the patient is not named in the source.</p>
+  <details class="facts" id="facts">
+    <summary>Every fact on this page, traced <span>53 lines</span></summary>
+    <div class="facts-body">
+      <p>Each code in the fact trace points to one line of our fact sheet for this case. Case facts come from the report; background lines are framed as the report frames them; nothing listed under "does not say" is asserted anywhere on the page.</p>
+      <h3>From the case report</h3>
+      <dl>
+        <div id="fact-F1"><dt>F1</dt><dd>21-year-old woman.</dd></div>
+        <div id="fact-F2"><dt>F2</dt><dd>Undergraduate student.</dd></div>
+        <div id="fact-F3"><dt>F3</dt><dd>Previously healthy.</dd></div>
+        <div id="fact-F4"><dt>F4</dt><dd>No personal or family history of psychiatric illness.</dd></div>
+        <div id="fact-F5"><dt>F5</dt><dd>Treated at a tertiary center in Pakistan.</dd></div>
+        <div id="fact-F6"><dt>F6</dt><dd>Illness began with severe headache.</dd></div>
+        <div id="fact-F7"><dt>F7</dt><dd>Headache was followed by progressive confusion, hallucinations and aggressive behavior.</dd></div>
+        <div id="fact-F9"><dt>F9</dt><dd>Two generalized tonic-clonic seizures occurred before referral to the tertiary center.</dd></div>
+        <div id="fact-F10"><dt>F10</dt><dd>Before referral she was given antipsychotics for a presumed acute psychosis.</dd></div>
+        <div id="fact-F11"><dt>F11</dt><dd>The authors characterize this as an initial misdiagnosis of primary psychiatric illness that delayed definitive therapy.</dd></div>
+        <div id="fact-F12"><dt>F12</dt><dd>On arrival: disoriented and agitated.</dd></div>
+        <div id="fact-F13"><dt>F13</dt><dd>On arrival: Glasgow Coma Scale 10/15.</dd></div>
+        <div id="fact-F14"><dt>F14</dt><dd>On arrival: no focal neurological deficits.</dd></div>
+        <div id="fact-F15"><dt>F15</dt><dd>White cell count 29.8 × 10⁹/L, 87% neutrophils, reported as leukocytosis.</dd></div>
+        <div id="fact-F16"><dt>F16</dt><dd>Potassium 2.7 mmol/L, reported as hypokalemia.</dd></div>
+        <div id="fact-F17"><dt>F17</dt><dd>CRP 7.8 mg/dL, reported as elevated.</dd></div>
+        <div id="fact-F18"><dt>F18</dt><dd>CSF: 12 cells/µL, described as mild lymphocytic pleocytosis.</dd></div>
+        <div id="fact-F19"><dt>F19</dt><dd>CSF protein 68 mg/dL, reported as elevated.</dd></div>
+        <div id="fact-F20"><dt>F20</dt><dd>CSF positive for anti-NMDAR IgG antibodies; this established the diagnosis.</dd></div>
+        <div id="fact-F21"><dt>F21</dt><dd>Brain MRI: temporal lobe T2-FLAIR hyperintensity.</dd></div>
+        <div id="fact-F22"><dt>F22</dt><dd>EEG: diffuse slowing with intermittent rhythmic delta activity.</dd></div>
+        <div id="fact-F23"><dt>F23</dt><dd>Pelvic MRI: a left cystic adnexal mass consistent with teratoma.</dd></div>
+        <div id="fact-F24"><dt>F24</dt><dd>IV methylprednisolone 1 g/day for 5 days.</dd></div>
+        <div id="fact-F25"><dt>F25</dt><dd>Ceftriaxone and acyclovir were given empirically.</dd></div>
+        <div id="fact-F26"><dt>F26</dt><dd>Mild clinical improvement after one week; elsewhere the authors call the response to first immunotherapy partial.</dd></div>
+        <div id="fact-F27"><dt>F27</dt><dd>Plasmapheresis was started and stopped after three sessions because of a catheter-related infection.</dd></div>
+        <div id="fact-F28"><dt>F28</dt><dd>The teratoma was surgically excised.</dd></div>
+        <div id="fact-F29"><dt>F29</dt><dd>After surgery: a second 5-day corticosteroid pulse, then an oral prednisolone taper.</dd></div>
+        <div id="fact-F31"><dt>F31</dt><dd>Consciousness and speech improved gradually; hallucinations resolved.</dd></div>
+        <div id="fact-F32"><dt>F32</dt><dd>The authors attribute the marked improvement to tumor removal after a partial response to immunotherapy. That is their interpretation of one patient.</dd></div>
+        <div id="fact-F33"><dt>F33</dt><dd>Discharged in stable condition after 28 days in hospital.</dd></div>
+        <div id="fact-F34"><dt>F34</dt><dd>At 1-month follow-up: complete neurological and psychiatric recovery, with normal affect, memory and gait.</dd></div>
+        <div id="fact-F35"><dt>F35</dt><dd>At follow-up she had resumed her studies and had not relapsed. Follow-up is one month only.</dd></div>
+        <div id="fact-F36"><dt>F36</dt><dd>The authors: autoimmune encephalitis belongs in the differential for new-onset psychosis and seizures in young women.</dd></div>
+        <div id="fact-F37"><dt>F37</dt><dd>The authors argue for pelvic imaging in women of reproductive age with new-onset psychosis or seizures, even without pelvic symptoms.</dd></div>
+        <div id="fact-F38"><dt>F38</dt><dd>The authors: CSF antibody testing is more sensitive than serum.</dd></div>
+        <div id="fact-F39"><dt>F39</dt><dd>The authors stress the limited availability of antibody testing in resource-limited settings as a cause of delay.</dd></div>
+        <div id="fact-F40"><dt>F40</dt><dd>Care involved psychiatry, neurology and gynecology.</dd></div>
+      </dl>
+      <h3>Background stated in the report</h3>
+      <dl>
+        <div id="fact-B0"><dt>B0</dt><dd>NMDA receptors are key modulators of synaptic plasticity, memory and behavior.</dd></div>
+        <div id="fact-B1"><dt>B1</dt><dd>The antibodies target the NR1 (GluN1) subunit of the NMDA receptor. The leading model: antibody-driven internalization of the receptor, reducing NMDA-receptor signalling.</dd></div>
+        <div id="fact-B5"><dt>B5</dt><dd>Teratomas can contain neural tissue that expresses NMDA receptors. The leading model: this tissue triggers the immune response. Not established for this patient.</dd></div>
+        <div id="fact-B6"><dt>B6</dt><dd>A staged course: prodrome, psychiatric phase, neurological phase (seizures, dyskinesias, autonomic instability, altered consciousness), recovery. A general description, not this patient's course.</dd></div>
+      </dl>
+      <h3>From papers the report cites</h3>
+      <dl>
+        <div id="fact-R1"><dt>R1</dt><dd>Herken and Prüss 2017, 100-patient cohort. Red flags in new psychosis that should prompt antibody testing include seizures; lymphocytic CSF or CSF-specific oligoclonal bands without evidence of infection; mesiotemporal MRI hyperintensities; EEG slowing or epileptic activity. Yellow flags include reduced consciousness and headache.</dd></div>
+        <div id="fact-R2"><dt>R2</dt><dd>Herken and Prüss 2017. NMDA-receptor antibodies can be present in CSF only; the authors argue for a low threshold for CSF testing in new-onset psychosis.</dd></div>
+        <div id="fact-R3"><dt>R3</dt><dd>Herken and Prüss 2017. 21 of 53 patients with NMDA-receptor antibodies (40%) were seen by a psychiatrist at first evaluation.</dd></div>
+        <div id="fact-R4"><dt>R4</dt><dd>Dalmau et al. 2011. About 80% of patients are women. Many are first seen by psychiatrists and given antipsychotics; those who then develop rigidity or autonomic instability may be suspected of neuroleptic malignant syndrome.</dd></div>
+        <div id="fact-R5"><dt>R5</dt><dd>Dalmau et al. 2011. Substantial improvement after first-line treatment in 80% of patients whose tumor was removed, against 48% of patients with no tumor.</dd></div>
+        <div id="fact-R6"><dt>R6</dt><dd>Dalmau et al. 2011. Teratomas from 25 patients were examined and all expressed NMDA receptors. In laboratory work the antibodies cause a reversible loss of surface receptors.</dd></div>
+      </dl>
+      <h3>What the report does not say</h3>
+      <dl>
+        <div id="fact-N1"><dt>N1</dt><dd>Not reported: the kind or content of the hallucinations, delusions, catatonia or movement abnormalities.</dd></div>
+        <div id="fact-N2"><dt>N2</dt><dd>Not reported: vital signs, autonomic findings or ICU care.</dd></div>
+        <div id="fact-N3"><dt>N3</dt><dd>Not reported: tumor pathology. The teratoma label rests on imaging.</dd></div>
+        <div id="fact-N4"><dt>N4</dt><dd>Not reported: serum antibodies, titres, oligoclonal bands or infectious test results.</dd></div>
+        <div id="fact-N7"><dt>N7</dt><dd>Not reported: which antipsychotic was given, or any reaction to it.</dd></div>
+      </dl>
+    </div>
+  </details>
   <div class="disc">Educational only. Not medical advice. This page does not diagnose or treat any condition. If you are worried about your health or someone else's, see a clinician.</div>
   <div class="row">
     <button id="traceBtn" type="button" aria-pressed="false">Show fact trace</button>
@@ -689,10 +784,10 @@ courseSet(f,false);}
 if(!RM)course.classList.add('live');addEventListener('resize',()=>{tW=track.clientWidth;lastP=-1;courseDraw()},{passive:true});
 
 /* scroll loop */
-const prog=$('#prog'),chs=$$('[data-ch]'),links=$$('.rail a');let tick=false;
+const prog=$('#prog'),chs=$$('[data-ch]'),links=$$('.rail a'),nch=$('#nch');let tick=false;
 function onScroll(){tick=false;const vh=innerHeight,max=document.documentElement.scrollHeight-vh;prog.style.transform='scaleX('+clamp(scrollY/max)+')';
 const r=mech.getBoundingClientRect(),span=r.height-vh;mechDraw(span>40?clamp(-r.top/span):clamp((vh*.7-r.top)/(r.height*.6)));twistDraw();courseDraw();
-let cur=-1;chs.forEach((c,i)=>{if(c.getBoundingClientRect().top<vh*.5)cur=i});links.forEach((l,i)=>{l.classList.toggle('on',i===cur);if(i===cur)l.setAttribute('aria-current','true');else l.removeAttribute('aria-current')});}
+let cur=-1;chs.forEach((c,i)=>{if(c.getBoundingClientRect().top<vh*.5)cur=i});const nt=cur<0?'':String(cur+1).padStart(2,'0')+' · '+links[cur].textContent;if(nch.textContent!==nt)nch.textContent=nt;links.forEach((l,i)=>{l.classList.toggle('on',i===cur);if(i===cur)l.setAttribute('aria-current','true');else l.removeAttribute('aria-current')});}
 addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});addEventListener('resize',()=>{onScroll();if(innerWidth>1024&&dr.classList.contains('open'))menu(false)},{passive:true});onScroll();
 
 /* signup: not connected in this draft */
@@ -700,6 +795,9 @@ $('#signForm').addEventListener('submit',e=>{e.preventDefault();const m=$('#form
 
 /* fact trace */
 const tb=$('#traceBtn');function setTrace(o){document.body.classList.toggle('trace',o);tb.setAttribute('aria-pressed',o);tb.textContent=o?'Hide fact trace':'Show fact trace';}
+$$('sup.f').forEach(sp=>{sp.innerHTML=sp.textContent.trim().split(/\s+/).map(c=>'<a href="#fact-'+c+'">'+c+'</a>').join(' ')});
+document.addEventListener('click',e=>{const a=e.target.closest('sup.f a');if(a)$('#facts').open=true;});
+if(/^#fact-/.test(location.hash))$('#facts').open=true;
 tb.addEventListener('click',()=>setTrace(!document.body.classList.contains('trace')));if(/[?&]trace=1/.test(location.search))setTrace(true);
 })();
 </script>

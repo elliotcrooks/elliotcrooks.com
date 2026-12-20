@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>document.documentElement.classList.add('js')</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="About Elliot Crooks — MD/PhD, psychiatry resident at MGH–McLean, physician-scientist in neuromodulation.">
@@ -17,19 +18,19 @@ body{background:var(--iv);color:var(--pr);font-family:var(--fb);overflow-x:hidde
 #gate{position:fixed;inset:0;background:var(--space);z-index:10000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2rem;transition:opacity .6s,visibility .6s}
 #gate.gone{opacity:0;visibility:hidden;pointer-events:none}
 #gate-logo{font-family:var(--fd);font-size:clamp(2.4rem,6vw,4rem);font-weight:700;color:var(--iv);letter-spacing:-.04em}#gate-logo span{color:var(--cr)}
-#gate-sub{font-family:var(--fm);font-size:clamp(0.625rem,0.6vw,0.7rem);letter-spacing:.22em;text-transform:uppercase;color:var(--st);opacity:.6}
+#gate-sub{font-family:var(--fm);font-size:clamp(0.75rem,0.6vw,0.7rem);letter-spacing:.22em;text-transform:uppercase;color:var(--st);opacity:.6}
 #gate-form{display:flex;flex-direction:column;align-items:center;gap:1rem;margin-top:1rem}
 #gate-input{background:transparent;border:none;border-bottom:1px solid rgba(245,240,232,.2);padding:.6rem 0;font-family:var(--fm);font-size:clamp(0.7rem,1vw,0.9rem);letter-spacing:.14em;color:var(--iv);text-align:center;width:200px;outline:none;transition:border-color .2s}#gate-input:focus{border-color:var(--cr)}
 #gate-input::placeholder{color:rgba(245,240,232,.25);letter-spacing:.2em}
-#gate-btn{font-family:var(--fm);font-size:clamp(0.625rem,0.6vw,0.7rem);letter-spacing:.2em;text-transform:uppercase;color:var(--iv);background:none;border:1px solid rgba(245,240,232,.2);padding:.55rem 1.6rem;cursor:pointer;transition:border-color .2s,color .2s}#gate-btn:hover{border-color:var(--cr);color:var(--cr)}
-#gate-err{font-family:var(--fm);font-size:clamp(0.625rem,0.5vw,0.7rem);letter-spacing:.12em;color:var(--cr);opacity:0;transition:opacity .3s}#gate-err.show{opacity:1}
+#gate-btn{font-family:var(--fm);font-size:clamp(0.75rem,0.6vw,0.7rem);letter-spacing:.2em;text-transform:uppercase;color:var(--iv);background:none;border:1px solid rgba(245,240,232,.2);padding:.55rem 1.6rem;cursor:pointer;transition:border-color .2s,color .2s}#gate-btn:hover{border-color:var(--cr);color:var(--cr)}
+#gate-err{font-family:var(--fm);font-size:clamp(0.75rem,0.5vw,0.7rem);letter-spacing:.12em;color:var(--cr);opacity:0;transition:opacity .3s}#gate-err.show{opacity:1}
 #gate-rule{width:1px;height:3rem;background:linear-gradient(to bottom,transparent,var(--cr),transparent);margin-bottom:.5rem}
 #cur,#curR{display:none}
 @media(pointer:fine){body{cursor:none}a,button{cursor:none}#cur{display:block;position:fixed;width:7px;height:7px;background:var(--cr);border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%)}#curR{display:block;position:fixed;width:30px;height:30px;border:1px solid rgba(0,48,73,.45);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:width .25s,height .25s,border-color .25s}#curR.h{width:52px;height:52px;border-color:var(--cr)}}
 nav{position:fixed;top:0;left:0;right:0;z-index:300;display:flex;justify-content:space-between;align-items:center;padding:1.4rem clamp(1.5rem,4vw,3.5rem);background:rgba(0,13,26,.96);backdrop-filter:blur(14px)}
 .nlogo{font-family:var(--fm);font-size:clamp(0.68rem,0.95vw,0.84rem);letter-spacing:.2em;text-transform:uppercase;color:var(--iv);text-decoration:none;opacity:.82}
 .nlinks{display:flex;gap:2.5rem;list-style:none;align-items:center}
-.nlinks a{font-family:var(--fm);font-size:clamp(0.625rem,0.85vw,0.75rem);letter-spacing:.14em;text-transform:uppercase;color:var(--iv);text-decoration:none;opacity:.45;transition:opacity .2s;position:relative;padding:.2rem 0}
+.nlinks a{font-family:var(--fm);font-size:clamp(0.75rem,0.85vw,0.75rem);letter-spacing:.14em;text-transform:uppercase;color:var(--iv);text-decoration:none;opacity:.45;transition:opacity .2s;position:relative;padding:.2rem 0}
 .nlinks a::after{content:'';position:absolute;bottom:-2px;left:0;width:0;height:1px;background:var(--cr);transition:width .3s}
 .nlinks a:hover{opacity:1}.nlinks a:hover::after{width:100%}
 .nlinks .active-link{opacity:.9;color:var(--st)}
@@ -40,19 +41,19 @@ nav{position:fixed;top:0;left:0;right:0;z-index:300;display:flex;justify-content
 .drawer.open{opacity:1;pointer-events:all}
 .drawer a{font-family:var(--fd);font-size:clamp(2.2rem,7vw,3.5rem);color:var(--iv);text-decoration:none;font-style:italic;opacity:.6;transition:opacity .2s,color .2s}
 .drawer a:hover,.drawer a:active{opacity:1;color:var(--st)}
-.drawer-foot{position:absolute;bottom:2rem;font-family:var(--fm);font-size:clamp(0.625rem,0.5vw,0.7rem);letter-spacing:.18em;text-transform:uppercase;color:var(--iv);opacity:.2}
+.drawer-foot{position:absolute;bottom:2rem;font-family:var(--fm);font-size:clamp(0.75rem,0.5vw,0.7rem);letter-spacing:.18em;text-transform:uppercase;color:var(--iv);opacity:.2}
 .hero{height:auto;min-height:clamp(420px,52svh,600px);background:var(--space);position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(5rem,8vw,8rem) clamp(1.5rem,4vw,4rem) clamp(2.5rem,5vw,4rem)}
 #eegCanvas{position:absolute;inset:0;width:100%;height:100%;z-index:3;opacity:.55}
 .hgrid{position:absolute;inset:0;background-image:linear-gradient(rgba(102,155,188,.022) 1px,transparent 1px),linear-gradient(90deg,rgba(102,155,188,.022) 1px,transparent 1px);background-size:80px 80px;pointer-events:none}
 .vrule{position:absolute;top:0;left:clamp(1.5rem,4vw,4rem);width:1px;height:100%;background:linear-gradient(to bottom,transparent,var(--cr) 25%,var(--cr) 75%,transparent);opacity:.4}
 .hcontent{position:relative;z-index:10;max-width:1200px}
-.heyebrow{font-family:var(--fm);font-size:clamp(0.625rem,0.6vw,0.7rem);letter-spacing:.24em;text-transform:uppercase;color:var(--st);margin-bottom:1.2rem;display:flex;align-items:center;gap:1.3rem;flex-wrap:wrap}
+.heyebrow{font-family:var(--fm);font-size:clamp(0.75rem,0.6vw,0.7rem);letter-spacing:.24em;text-transform:uppercase;color:var(--st);margin-bottom:1.2rem;display:flex;align-items:center;gap:1.3rem;flex-wrap:wrap}
 .heyebrow::before{content:'';display:inline-block;width:2.8rem;height:1px;background:var(--cr);flex-shrink:0}
 .hpagetitle{font-family:var(--fd);font-weight:700;color:var(--iv);font-size:clamp(3rem,7vw,6.5rem);line-height:.9;letter-spacing:-.04em}
 .hpagetitle em{color:var(--cr);font-style:italic}
 .hsubtitle{font-family:var(--fd);font-size:clamp(0.92rem,1.5vw,1.25rem);font-style:italic;color:var(--st);opacity:.7;margin-top:1.2rem}
 .page-wrap{max-width:1200px;margin:0 auto;padding:clamp(4rem,8vw,8rem) clamp(1.5rem,4vw,4rem)}
-.stag{font-family:var(--fm);font-size:clamp(0.625rem,0.65vw,0.7rem);letter-spacing:.2em;text-transform:uppercase;display:flex;align-items:center;gap:.9rem;margin-bottom:1.5rem;color:var(--cr)}
+.stag{font-family:var(--fm);font-size:clamp(0.75rem,0.65vw,0.7rem);letter-spacing:.2em;text-transform:uppercase;display:flex;align-items:center;gap:.9rem;margin-bottom:1.5rem;color:var(--cr)}
 .stag::before{content:'';width:1.6rem;height:1px;display:inline-block;flex-shrink:0;background:var(--cr)}
 .section-title{font-family:var(--fd);font-size:clamp(2.2rem,4.5vw,4rem);font-weight:700;color:var(--pr);line-height:.93;letter-spacing:-.03em;margin-bottom:2.5rem}
 .section-title em{font-style:italic;color:var(--cr)}
@@ -61,10 +62,10 @@ nav{position:fixed;top:0;left:0;right:0;z-index:300;display:flex;justify-content
 .bio-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(3rem,6vw,8rem);align-items:start;margin-bottom:clamp(4rem,8vw,8rem)}
 .pull-quote{font-family:var(--fd);font-size:clamp(1.1rem,1.8vw,1.5rem);font-style:italic;color:var(--pr);line-height:1.55;border-left:3px solid var(--cr);padding-left:1.4rem;margin-bottom:2.5rem}
 .cv-section{margin-bottom:clamp(3rem,5vw,5rem)}
-.cv-section-label{font-family:var(--fm);font-size:clamp(0.625rem,0.65vw,0.7rem);letter-spacing:.22em;text-transform:uppercase;color:var(--st);margin-bottom:1.8rem;display:flex;align-items:center;gap:1rem}
+.cv-section-label{font-family:var(--fm);font-size:clamp(0.75rem,0.65vw,0.7rem);letter-spacing:.22em;text-transform:uppercase;color:var(--st);margin-bottom:1.8rem;display:flex;align-items:center;gap:1rem}
 .cv-section-label::after{content:'';flex:1;height:1px;background:rgba(0,48,73,.12)}
 .cv-item{display:grid;grid-template-columns:clamp(100px,14vw,160px) 1fr;gap:1.5rem;padding:1.4rem 0;border-bottom:1px solid rgba(0,48,73,.08);align-items:start}
-.cv-year{font-family:var(--fm);font-size:clamp(0.625rem,0.55vw,0.7rem);letter-spacing:.12em;color:var(--st);opacity:.6;padding-top:.22rem}
+.cv-year{font-family:var(--fm);font-size:clamp(0.75rem,0.55vw,0.7rem);letter-spacing:.12em;color:var(--st);opacity:.6;padding-top:.22rem}
 .cv-title{font-family:var(--fd);font-size:clamp(0.98rem,1.4vw,1.15rem);color:var(--pr);line-height:1.28;font-weight:400}
 .cv-inst{font-family:var(--fb);font-size:clamp(0.88rem,1.1vw,1rem);color:var(--pr);opacity:.48;font-style:italic;margin-top:.25rem}
 .interests-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1px;background:rgba(0,48,73,.08);margin-top:2rem}
@@ -75,7 +76,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:300;display:flex;justify-content
 .interest-body{font-family:var(--fb);font-size:clamp(0.85rem,1.05vw,0.95rem);color:var(--pr);opacity:.45;line-height:1.65;font-weight:300}
 .rv{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s ease}.rv.on{opacity:1;transform:none}.rv.d1{transition-delay:.12s}.rv.d2{transition-delay:.24s}.rv.d3{transition-delay:.36s}
 footer{background:#00060d;padding:2rem clamp(1.5rem,4vw,4rem);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.8rem}
-.fl{font-family:var(--fm);font-size:clamp(0.625rem,0.52vw,0.7rem);letter-spacing:.14em;color:var(--iv);opacity:.17;text-transform:uppercase}
+.fl{font-family:var(--fm);font-size:clamp(0.75rem,0.52vw,0.7rem);letter-spacing:.14em;color:var(--iv);opacity:.17;text-transform:uppercase}
 .fl-mark{color:var(--cr);opacity:.4;margin-right:.4rem}
 @media(max-width:768px){
   nav{padding:1rem 1.5rem}.nlinks{display:none}.hamburger{display:flex}
@@ -108,14 +109,34 @@ footer{background:#00060d;padding:2rem clamp(1.5rem,4vw,4rem);display:flex;justi
   .url-fetch-btn{height:44px}
   #gate-input,.admin-login input,.form-input,.form-textarea,.form-select{font-size:16px}
 }
+
+/* A11Y + CONTRAST LAYER (impeccable critique, 2026-12-20): readable text on every ground, 12px label floor, visible focus */
+:focus-visible{outline:2px solid var(--st);outline-offset:3px}
+.nlinks a{opacity:.78}.nlinks .reads-link{opacity:.78;color:var(--iv)}
+h1 em,.cr{color:#E0263A!important}
+.rfeat-link{color:#F2596B!important}
+.hsubtitle{opacity:1}
+.hscroll{opacity:.7}
+.rfeat-num,.rcard-num,.pfeat-num,.pcard-num,.pfeat-status{color:var(--st);opacity:1}
+.rfeat-body,.rcard-body,.pfeat-body,.pcard-body,.cright p,.hblurb{color:rgba(245,240,232,.82);opacity:1}
+.clink-l{opacity:.86}
+.stat-l,.cv-section-label,.cv-year,.cv-inst,.interest-body,.wdesc,.wdate{color:var(--pr);opacity:.82}
+.wtag{color:var(--pr);opacity:.7}
+.interest-icon{display:none}
+.fl{color:rgba(245,240,232,.66);opacity:1}.fl-mark{display:none}
+.drawer-foot{opacity:.55}
+#gate-sub{color:var(--st);opacity:1}#gate-input::placeholder{color:rgba(245,240,232,.6)}
+.reads-count,.feed-empty{color:var(--pr);opacity:.75}
+html:not(.js) .rv{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1!important;transform:none!important;transition:none!important}body,a,button{cursor:auto!important}#cur,#curR{display:none!important}}
 </style>
 </head>
 <body>
-<div id="gate"><div id="gate-rule"></div><div id="gate-logo">EC<span>.</span></div><div id="gate-sub">elliotcrooks.com</div><div id="gate-form"><input id="gate-input" type="password" placeholder="ENTER PASSWORD" autocomplete="off" spellcheck="false"><div id="gate-err">Incorrect password</div><button id="gate-btn">Enter</button></div></div>
+<div id="gate"><div id="gate-rule"></div><div id="gate-logo">EC<span>.</span></div><div id="gate-sub">elliotcrooks.com</div><div id="gate-form"><input id="gate-input" type="password" aria-label="Password" placeholder="ENTER PASSWORD" autocomplete="off" spellcheck="false"><div id="gate-err">Incorrect password</div><button id="gate-btn">Enter</button></div></div>
 <div id="cur"></div><div id="curR"></div>
-<div class="drawer" id="drawer" role="dialog" aria-modal="true">
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Menu">
   <a href="cases/">Cases</a>
-  <a href="about.html">About</a><a href="research.html">Research</a><a href="writing.html">Writing</a><a href="contact.html">Contact</a><a href="reads.html">Recent Reads</a>
+  <a href="about.html">About</a><a href="research.html">Research</a><a href="writing.html">Writing</a><a href="contact.html">Contact</a><a href="reads.html">Reads</a>
   <span class="drawer-foot">elliotcrooks.com</span>
 </div>
 <nav id="nav">
