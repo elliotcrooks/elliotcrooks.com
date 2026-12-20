@@ -35,7 +35,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:300;display:flex;justify-content
 .nlinks{display:flex;gap:2.2rem;list-style:none;align-items:center}
 .nlinks a{font-family:var(--fm);font-size:clamp(.68rem,.85vw,.76rem);letter-spacing:.14em;text-transform:uppercase;color:var(--iv);text-decoration:none;opacity:.6;transition:opacity .2s;position:relative;padding:.3rem 0}
 .nlinks a::after{content:'';position:absolute;bottom:-2px;left:0;width:0;height:1px;background:var(--crt);transition:width .3s}
-.nlinks a:hover{opacity:1}.nlinks a:hover::after{width:100%}
+.nlinks a:hover,.nlinks a.cur{opacity:1}.nlinks a.cur::after{width:100%}.nlinks a:hover::after{width:100%}
 .hamburger{display:none;flex-direction:column;justify-content:center;align-items:center;gap:5px;background:none;border:none;z-index:400;width:44px;height:44px}
 .hamburger span{display:block;width:22px;height:1.5px;background:var(--iv);transition:transform .3s,opacity .3s}
 .hamburger.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}.hamburger.open span:nth-child(2){opacity:0}.hamburger.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
@@ -76,9 +76,6 @@ section{position:relative;padding:clamp(5rem,11vw,9.5rem) var(--gut) clamp(5rem,
 /* motion: content is visible by default. Only headline openers and the rewind beats animate in, and only with JS. */
 .rv>.ln{display:block;clip-path:inset(0 -5% 100% -5%);transform:translateY(.28em);transition:clip-path 1.1s var(--ease),transform 1.1s var(--ease)}
 .rv.on>.ln{clip-path:inset(-12% -5% -30% -5%);transform:none}
-.js .beats li.rv{opacity:0;transform:translateX(-18px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
-.js .beats li.rv.on{opacity:1;transform:none}
-.beats li:nth-child(2){transition-delay:.14s}.beats li:nth-child(3){transition-delay:.28s}
 
 /* hero */
 .hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:7rem var(--gut) clamp(4rem,9vw,7rem) calc(var(--gut) + var(--rail));overflow:hidden}
@@ -102,7 +99,7 @@ h1 span{display:block}
 .gcs{margin-top:clamp(2.5rem,5vw,4rem);display:grid;grid-template-columns:auto 1fr;gap:clamp(1.2rem,3vw,2.5rem);align-items:end;max-width:44rem}
 .gcs-num{font-family:var(--fd);font-weight:700;font-size:clamp(4.5rem,11vw,9rem);line-height:.8;letter-spacing:-.04em;font-variant-numeric:lining-nums}
 .gcs-num small{font-size:.32em;color:var(--st);letter-spacing:0;font-weight:400}
-.ticks{display:grid;grid-template-columns:repeat(15,1fr);gap:clamp(3px,.6vw,7px);height:clamp(2.6rem,6vw,4.2rem)}
+.ticks{display:grid;grid-template-columns:repeat(13,1fr);gap:clamp(3px,.6vw,7px);height:clamp(2.6rem,6vw,4.2rem)}
 .ticks i{background:rgba(245,240,232,.13);transform:scaleY(.25);transform-origin:bottom;transition:transform .5s cubic-bezier(.2,.8,.2,1),background .5s}
 .on .ticks i{transform:scaleY(1)}
 .on .ticks i.lit{background:var(--crt)}
@@ -113,6 +110,24 @@ h1 span{display:block}
 .beats li{display:grid;grid-template-columns:clamp(4.5rem,10vw,9rem) 1fr;gap:1rem;align-items:baseline;padding:clamp(1.3rem,2.6vw,2.2rem) 0;border-bottom:1px solid rgba(245,240,232,.16)}
 .beats span{font-family:var(--fm);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--st)}
 .beats strong{font-family:var(--fd);font-weight:400;font-size:clamp(1.5rem,3.6vw,3rem);line-height:1.2;letter-spacing:-.02em}
+
+/* course tape: scroll scrubs time. Rewinds to onset, then replays the course beat by beat. */
+.course{margin:clamp(2rem,4vw,3.5rem) 0}
+.course .beats{margin:0}
+.tape{max-width:44rem;margin-bottom:clamp(1rem,2vw,1.6rem)}
+.tape-read{display:flex;justify-content:space-between;align-items:flex-start;min-height:3.1em;gap:1rem;font-family:var(--fm);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--st);min-height:1.5em}
+.tape-now{color:var(--iv);text-align:right}
+.tape-track{position:relative;height:24px;margin-top:.7rem}
+.tape-track::before{content:'';position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(245,240,232,.24)}
+.tape-fill{position:absolute;left:0;right:0;top:50%;height:2px;margin-top:-1px;background:var(--crt);transform-origin:0 50%;transform:scaleX(1)}
+.tape-track em{position:absolute;top:50%;width:11px;height:11px;margin:-5.5px 0 0 -5.5px;border-radius:50%;background:var(--space);border:1.5px solid rgba(245,240,232,.5);transition:background .3s,border-color .3s,transform .3s var(--ease)}
+.tape-track em:last-of-type{margin-left:-11px}.tape-track em:first-of-type{margin-left:0}
+.tape-track em.hit{background:var(--crt);border-color:var(--crt);transform:scale(1.15)}
+.tape-head{position:absolute;top:0;bottom:0;left:0;width:2px;margin-left:-1px;background:var(--iv);will-change:transform}
+.js .course.live .beats li{opacity:.55;transition:opacity .5s var(--ease)}
+.js .course.live .beats li.hit{opacity:1}
+.beats li span{transition:color .4s}
+.beats li.hit span{color:var(--crl)}
 
 /* pause */
 .pause{background:var(--pr)}
@@ -127,7 +142,7 @@ h1 span{display:block}
 .ddx-item button .pm::before,.ddx-item button .pm::after{content:'';position:absolute;left:0;right:0;top:50%;height:1.5px;margin-top:-.75px;background:currentColor}
 .ddx-item button .pm::after{transform:rotate(90deg)}
 .ddx-item button[aria-expanded=true] .pm{transform:rotate(45deg)}
-.ddx-item button:hover{color:#fff}.ddx-item button:hover .t{transform:translateX(.35rem)}.ddx-item button:hover .pm{color:#fff}
+@media(hover:hover){.ddx-item button:hover{color:#fff}.ddx-item button:hover .t{transform:translateX(.35rem)}.ddx-item button:hover .pm{color:#fff}}
 .ddx-item button:active .t{transform:translateX(.15rem)}
 .ddx-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.2,.7,.2,1)}
 .ddx-body>div{overflow:hidden;visibility:hidden;transition:visibility .45s}
@@ -237,6 +252,7 @@ footer a{transition:color .2s}footer a:hover{color:var(--crl)}
   .gcs{grid-template-columns:1fr}
   .twist-block{min-height:44svh}
   .twist-grid{grid-template-columns:3.2rem minmax(0,1fr);gap:1rem}
+  .mech svg{width:calc(100% + 2*var(--gut));max-width:none;max-height:none;margin-inline:calc(-1*var(--gut))}
   .svgt{font-size:24px;letter-spacing:.06em}
   .axis .svgt{font-size:22px!important}
 }
@@ -250,7 +266,7 @@ footer a{transition:color .2s}footer a:hover{color:var(--crl)}
 }
 @media(prefers-reduced-motion:reduce){
   .rv>.ln,.js h1 span{clip-path:none;transform:none;transition:none}
-  .js .beats li.rv{opacity:1;transform:none;transition:none}
+  .js .course.live .beats li,.beats li span,.tape-track em{transition:none}
   .js .hero-sub,.js .cue{opacity:1;transition:none}
   .ddx-item button .t,.ddx-item button .pm,.signup button{transition:none}
   .cue i,.glu{animation:none}
@@ -289,6 +305,7 @@ footer a{transition:color .2s}footer a:hover{color:var(--crl)}
   <a href="/" class="nlogo">Elliot Crooks</a>
   <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
   <ul class="nlinks">
+    <li><a href="/cases/" class="cur">Cases</a></li>
     <li><a href="/about.html">About</a></li>
     <li><a href="/research.html">Research</a></li>
     <li><a href="/writing.html">Writing</a></li>
@@ -297,7 +314,7 @@ footer a{transition:color .2s}footer a:hover{color:var(--crl)}
   </ul>
 </nav>
 <div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Menu">
-  <a href="/about.html">About</a><a href="/research.html">Research</a><a href="/writing.html">Writing</a><a href="/contact.html">Contact</a><a href="/reads.html">Reads</a>
+  <a href="/cases/">Cases</a><a href="/about.html">About</a><a href="/research.html">Research</a><a href="/writing.html">Writing</a><a href="/contact.html">Contact</a><a href="/reads.html">Reads</a>
 </div>
 
 <div class="rail" aria-label="Chapters" role="navigation">
@@ -334,7 +351,7 @@ footer a{transition:color .2s}footer a:hover{color:var(--crl)}
       <div class="gcs-num">10<small>/15</small></div>
       <div>
         <div class="ticks" aria-hidden="true"></div>
-        <div class="cap">Glasgow Coma Scale on arrival<sup class="f">F13</sup></div>
+        <div class="cap">Glasgow Coma Scale on arrival · scale 3 to 15<sup class="f">F13</sup></div>
       </div>
     </div>
     <p class="q rv">Seizures. A reduced level of consciousness. In new psychosis, both are warning signs that something else is driving it.<sup class="f">R1</sup> What?</p>
@@ -346,11 +363,17 @@ footer a{transition:color .2s}footer a:hover{color:var(--crl)}
     <div class="label rv">02 · Rewind</div>
     <h2 class="rv">Go back to <em>the start.</em></h2>
     <p class="rv">She is 21, an undergraduate, previously healthy. No psychiatric history, in her or in her family.<sup class="f">F1 F2 F3 F4</sup></p>
-    <ol class="beats">
-      <li class="rv"><span>First</span><strong>A severe headache.<sup class="f">F6</sup></strong></li>
-      <li class="rv"><span>Then</span><strong>Progressive confusion. Hallucinations. Aggressive behavior.<sup class="f">F7</sup></strong></li>
-      <li class="rv"><span>Then</span><strong>Two generalized seizures.<sup class="f">F9</sup></strong></li>
-    </ol>
+    <div class="course" id="course">
+      <div class="tape" aria-hidden="true">
+        <div class="tape-read"><span class="tape-mode">Course</span><span class="tape-now">Arrival · GCS 10</span></div>
+        <div class="tape-track"><i class="tape-fill"></i><em style="left:0" class="hit"></em><em style="left:40%" class="hit"></em><em style="left:75%" class="hit"></em><em style="left:100%" class="hit"></em><b class="tape-head"></b></div>
+      </div>
+      <ol class="beats">
+        <li class="hit"><span>First</span><strong>A severe headache.<sup class="f">F6</sup></strong></li>
+        <li class="hit"><span>Then</span><strong>Progressive confusion. Hallucinations. Aggressive behavior.<sup class="f">F7</sup></strong></li>
+        <li class="hit"><span>Then</span><strong>Two generalized seizures.<sup class="f">F9</sup></strong></li>
+      </ol>
+    </div>
     <p class="rv dim">The report does not say what kind of hallucinations she had.<sup class="f">N1</sup> This page will not guess.</p>
     <p class="q rv">Somewhere in that sequence she was treated as a psychiatric patient.<sup class="f">F10 F11</sup> What would you have called it?</p>
   </div>
@@ -406,11 +429,11 @@ footer a{transition:color .2s}footer a:hover{color:var(--crl)}
     <div class="label rv">04 · Workup</div>
     <h2 class="rv">Blood first. <em>Then the CSF.</em></h2>
     <dl class="labs rv">
-      <div class="lab"><dt>White cells</dt><dd><span data-count="29.8" data-dec="1">29.8</span><small>× 10⁹/L · 87% neutrophils<sup class="f">F15</sup></small></dd></div>
-      <div class="lab"><dt>CRP</dt><dd><span data-count="7.8" data-dec="1">7.8</span><small>mg/dL · elevated<sup class="f">F17</sup></small></dd></div>
-      <div class="lab"><dt>Potassium</dt><dd><span data-count="2.7" data-dec="1">2.7</span><small>mmol/L · low<sup class="f">F16</sup></small></dd></div>
-      <div class="lab"><dt>CSF cells</dt><dd><span data-count="12" data-dec="0">12</span><small>per µL · mild lymphocytic pleocytosis<sup class="f">F18</sup></small></dd></div>
-      <div class="lab"><dt>CSF protein</dt><dd><span data-count="68" data-dec="0">68</span><small>mg/dL · elevated<sup class="f">F19</sup></small></dd></div>
+      <div class="lab"><dt>White cells</dt><dd><span>29.8</span><small>× 10⁹/L · 87% neutrophils<sup class="f">F15</sup></small></dd></div>
+      <div class="lab"><dt>CRP</dt><dd><span>7.8</span><small>mg/dL · elevated<sup class="f">F17</sup></small></dd></div>
+      <div class="lab"><dt>Potassium</dt><dd><span>2.7</span><small>mmol/L · low<sup class="f">F16</sup></small></dd></div>
+      <div class="lab"><dt>CSF cells</dt><dd><span>12</span><small>per µL · mild lymphocytic pleocytosis<sup class="f">F18</sup></small></dd></div>
+      <div class="lab"><dt>CSF protein</dt><dd><span>68</span><small>mg/dL · elevated<sup class="f">F19</sup></small></dd></div>
       <div class="lab txt"><dt>Brain MRI</dt><dd>T2-FLAIR hyperintensity, temporal lobe<sup class="f">F21</sup></dd></div>
       <div class="lab wide">
         <div><dt>EEG</dt><dd>Diffuse slowing with intermittent rhythmic delta activity.<sup class="f">F22</sup><small>Illustration of the pattern described. Not the patient's recording.</small></dd></div>
@@ -531,7 +554,7 @@ footer a{transition:color .2s}footer a:hover{color:var(--crl)}
     <p class="rv">The teratoma is surgically excised.<sup class="f">F28</sup> A second 5-day steroid pulse follows, then an oral prednisolone taper.<sup class="f">F29</sup></p>
     <p class="rv">Her consciousness and speech improve gradually. The hallucinations resolve.<sup class="f">F31</sup></p>
     <div class="stats">
-      <div class="stat rv"><b data-count="28" data-dec="0">28</b><span>Days in hospital before discharge<sup class="f">F33</sup></span></div>
+      <div class="stat rv"><b>28</b><span>Days in hospital before discharge<sup class="f">F33</sup></span></div>
       <div class="stat rv d1"><b>1</b><span>Month to follow-up: complete neurological and psychiatric recovery<sup class="f">F34</sup></span></div>
       <div class="stat rv d2"><b>0</b><span>Relapses at that visit. She was back at university<sup class="f">F35</sup></span></div>
     </div>
@@ -575,6 +598,7 @@ footer a{transition:color .2s}footer a:hover{color:var(--crl)}
   <div class="disc">Educational only. Not medical advice. This page does not diagnose or treat any condition. If you are worried about your health or someone else's, see a clinician.</div>
   <div class="row">
     <button id="traceBtn" type="button" aria-pressed="false">Show fact trace</button>
+    <a href="/cases/">All case files</a>
     <span>Elliot Crooks · elliotcrooks.com · © 2026</span>
   </div>
 </footer>
@@ -600,7 +624,7 @@ const hb=$('#hamburger'),dr=$('#drawer');function menu(o){hb.classList.toggle('o
 hb.addEventListener('click',()=>menu(!dr.classList.contains('open')));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dr.classList.contains('open')){menu(false);hb.focus();}});
 
 /* GCS ticks */
-const tk=$('.ticks');for(let i=0;i<15;i++){const t=document.createElement('i');if(i<10)t.className='lit';t.style.transitionDelay=(i*55)+'ms';tk.appendChild(t);}
+const tk=$('.ticks');for(let i=0;i<13;i++){const t=document.createElement('i');if(i<8)t.className='lit';/* 13 steps = scores 3..15; 8 lit = 3..10 */t.style.transitionDelay=(i*55)+'ms';tk.appendChild(t);}
 
 /* reveal on scroll + count-up */
 function count(n){const to=parseFloat(n.dataset.count),dec=+n.dataset.dec||0;if(RM){n.textContent=to.toFixed(dec);return;}const t0=performance.now(),D=1100;(function f(t){const p=clamp((t-t0)/D),e=1-Math.pow(1-p,3);n.textContent=(to*e).toFixed(dec);if(p<1)requestAnimationFrame(f)})(t0);}
@@ -652,10 +676,22 @@ const s=p<.28?0:p<.64?1:2;steps.forEach((e,i)=>e.classList.toggle('on',i===s));}
 const axisPath=$('#axisPath'),twist=$('#twist'),ovR=$('#ovRing'),ovD=$('#ovDot'),ovT=$('#ovTxt');
 function twistDraw(){const r=twist.getBoundingClientRect(),vh=innerHeight;const p=clamp((vh*.55-r.top)/(r.height*.62));axisPath.setAttribute('stroke-dashoffset',(1-p).toFixed(3));const k=smooth((p-.93)/.07);ovD.setAttribute('opacity',k);ovT.setAttribute('opacity',k);ovR.setAttribute('opacity',k*.7);ovR.setAttribute('r',9+k*7);}
 
+/* course tape */
+const course=$('#course'),fill=$('.tape-fill',course),head=$('.tape-head',course),track=$('.tape-track',course),tks=$$('.tape-track em',course),bl=$$('.beats li',course),tMode=$('.tape-mode',course),tNow=$('.tape-now',course);
+const TK=[0,.4,.75,1],NOW=['Severe headache','Confusion · hallucinations · aggression','Two seizures','Arrival · GCS 10'];
+let tW=track.clientWidth,lastP=-1;
+function courseSet(p,rew){if(Math.abs(p-lastP)<.0005&&!rew===!courseSet.r)return;lastP=p;courseSet.r=rew;fill.style.transform='scaleX('+p.toFixed(4)+')';head.style.transform='translateX('+(p*tW).toFixed(1)+'px)';let top=0;TK.forEach((k,i)=>{const h=p>=k-.001;tks[i].classList.toggle('hit',h);if(bl[i])bl[i].classList.toggle('hit',h);if(h)top=i;});const m=rew?'Rewinding':'Course',n=NOW[top];if(tMode.textContent!==m)tMode.textContent=m;if(tNow.textContent!==n)tNow.textContent=n;}
+function courseDraw(){if(RM)return;const vh=innerHeight,r=course.getBoundingClientRect();
+const u=clamp((vh*.95-r.top)/(vh*.35));if(u<1){courseSet(1-smooth(u),u>0);return;}
+const ys=bl.map(li=>{const b=li.getBoundingClientRect();return b.top+b.height*.5});const last=bl[bl.length-1].getBoundingClientRect();ys.push(last.bottom+vh*.06);
+const L=vh*.58;let f=0;for(let i=0;i<TK.length-1;i++){if(L<=ys[i])break;f=TK[i]+(TK[i+1]-TK[i])*clamp((L-ys[i])/(ys[i+1]-ys[i]));}
+courseSet(f,false);}
+if(!RM)course.classList.add('live');addEventListener('resize',()=>{tW=track.clientWidth;lastP=-1;courseDraw()},{passive:true});
+
 /* scroll loop */
 const prog=$('#prog'),chs=$$('[data-ch]'),links=$$('.rail a');let tick=false;
 function onScroll(){tick=false;const vh=innerHeight,max=document.documentElement.scrollHeight-vh;prog.style.transform='scaleX('+clamp(scrollY/max)+')';
-const r=mech.getBoundingClientRect(),span=r.height-vh;mechDraw(span>40?clamp(-r.top/span):clamp((vh*.7-r.top)/(r.height*.6)));twistDraw();
+const r=mech.getBoundingClientRect(),span=r.height-vh;mechDraw(span>40?clamp(-r.top/span):clamp((vh*.7-r.top)/(r.height*.6)));twistDraw();courseDraw();
 let cur=-1;chs.forEach((c,i)=>{if(c.getBoundingClientRect().top<vh*.5)cur=i});links.forEach((l,i)=>{l.classList.toggle('on',i===cur);if(i===cur)l.setAttribute('aria-current','true');else l.removeAttribute('aria-current')});}
 addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});addEventListener('resize',()=>{onScroll();if(innerWidth>1024&&dr.classList.contains('open'))menu(false)},{passive:true});onScroll();
 
