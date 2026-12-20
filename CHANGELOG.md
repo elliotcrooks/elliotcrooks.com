@@ -17,3 +17,4 @@ Elliot's standing instruction (2026-12-20): site changes are pushed automaticall
 | 2026-12-20 | (this) | Theme script tag on case 03 |
 | 2026-12-20 | (see git log) | Bio order confirmed by Elliot (PhD Stony Brook, then MD Case Western) on landing and About; DESIGN.md image rule: CC BY/BY-SA/PD figures with credit allowed |
 | 2026-12-20 | (this) | Case 03 footer: credits the reused CC BY scans instead of saying no journal images are used (Elliot approved CC BY figures with credit) |
+| 2026-12-20 | (this) | Cases 01 and 02: real MRIs replace drawings. Case 01 shows her own brain and pelvic MRI (CC BY 4.0) in a blind-then-reveal scan viewer with a neuroradiology reading; case 02 compares two other patients' CC BY MRIs (Wilson T2/FLAIR vs cirrhosis T1). New "Clinical syndrome" section on both pages (findings grouped, 2016 autoimmune encephalitis criteria on 01, hepatolenticular syndrome on 02). Shared .scan/.syn components in system.css section 9, assets/rad.js |

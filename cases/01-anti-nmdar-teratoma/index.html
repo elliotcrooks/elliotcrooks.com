@@ -347,6 +347,8 @@ sup.f a{color:inherit;text-decoration:none}sup.f a:hover{text-decoration:underli
     <li><a href="#rewind">History</a></li>
     <li><a href="#pause">Differential</a></li>
     <li><a href="#workup">Workup</a></li>
+    <li><a href="#imaging">Imaging</a></li>
+    <li><a href="#syndrome">Syndrome</a></li>
     <li><a href="#reveal">Diagnosis</a></li>
     <li><a href="#mechanism">Mechanism</a></li>
     <li><a href="#twist">The tumor</a></li>
@@ -455,7 +457,7 @@ sup.f a{color:inherit;text-decoration:none}sup.f a:hover{text-decoration:underli
       <div class="lab"><dt>Potassium</dt><dd><span class="flag" role="img" aria-label="low">L</span><span>2.7</span><small>mmol/L<sup class="f">F16</sup></small></dd></div>
       <div class="lab"><dt>CSF cells</dt><dd><span class="flag" role="img" aria-label="high">H</span><span>12</span><small>per µL · mild lymphocytic pleocytosis: more white cells than normal in the spinal fluid<sup class="f">F18</sup></small></dd></div>
       <div class="lab"><dt>CSF protein</dt><dd><span class="flag" role="img" aria-label="high">H</span><span>68</span><small>mg/dL<sup class="f">F19</sup></small></dd></div>
-      <div class="lab txt"><dt>Brain MRI</dt><dd>T2-FLAIR hyperintensity, temporal lobe<sup class="f">F21</sup><small>A bright area on one type of MRI image</small></dd></div>
+      <div class="lab txt"><dt>Brain MRI</dt><dd>T2-FLAIR hyperintensity, temporal lobe<sup class="f">F21</sup><small>Her scan is in the next section</small></dd></div>
       <div class="lab wide">
         <div><dt>EEG</dt><dd>Diffuse slowing with intermittent rhythmic delta activity.<sup class="f">F22</sup><small>Brain waves slower than normal throughout, with runs of very slow, regular waves. Illustration of the pattern described. Not the patient's recording.</small></dd></div>
         <canvas id="eegIll" role="img" aria-label="Original illustration of a slow EEG trace with intermittent runs of rhythmic delta waves"></canvas>
@@ -466,11 +468,73 @@ sup.f a{color:inherit;text-decoration:none}sup.f a:hover{text-decoration:underli
   </div>
 </section>
 
+
+<section id="imaging" data-ch>
+  <div class="wrap">
+    <h2 class="rv">Neuroimaging</h2>
+    <p>Her brain MRI, as the authors published it.<sup class="f">I1</sup> Look before you read the marks: where is the abnormal signal, and what kind of image is this?</p>
+    <div class="scans">
+      <figure class="scan">
+        <div class="scan-img">
+          <img src="mri-brain-dwi.jpg" width="800" height="773" alt="Her axial brain MRI at the level of the temporal lobes and midbrain, from the published case report" loading="lazy" decoding="async">
+          <svg viewBox="0 0 800 773" aria-hidden="true">
+            <text class="side" x="14" y="392">R</text><text class="side" x="772" y="392">L</text>
+            <g class="ann">
+              <ellipse class="mk-l" cx="196" cy="338" rx="48" ry="82"/>
+              <g class="mk-n"><circle cx="122" cy="252" r="15"/><text x="122" y="252">1</text></g>
+              <ellipse class="mk-l" cx="374" cy="338" rx="62" ry="60"/>
+              <g class="mk-n"><circle cx="374" cy="262" r="15"/><text x="374" y="262">2</text></g>
+            </g>
+          </svg>
+        </div>
+        <div class="scan-bar"><span class="scan-seq">Her scan · axial · published as T2-FLAIR</span><button class="scan-tog" type="button">Show findings</button></div>
+        <figcaption>
+          <ol class="scan-key">
+            <li><span class="n">1</span><span>A band of bright signal along the cortex of one temporal lobe.<sup class="f">F21 I1</sup></span></li>
+            <li><span class="n">2</span><span>The midbrain, for orientation. Compare its grey with mark 1.<sup class="f">I1</sup></span></li>
+          </ol>
+          <p class="scan-cred">Image: Moin-Ud-Din-Arshad M, et al. <cite>Annals of Medicine and Surgery</cite> 2026, figure 1, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>. Cropped to remove scanner text. R and L letters and the numbered marks are ours.</p>
+        </figcaption>
+      </figure>
+    </div>
+    <div class="read">
+      <div><h3>How to read it</h3><p>Radiologists view axial slices as if standing at the patient's feet, so her right is on your left. The published image carries its R on the left edge.<sup class="f">G1 I1</sup> On T2-FLAIR, the fluid around the brain is made dark, and tissue holding extra water, from swelling, inflammation or scarring, shows bright.<sup class="f">G2</sup> Mark 1 sits in the temporal lobe, the part of the limbic system that supports memory and emotion.<sup class="f">F21</sup></p></div>
+      <div><h3>Two problems with the label</h3><p>The scanner text printed on the published image names a diffusion sequence (ep2d_diff, a diffusion trace), not FLAIR.<sup class="f">I1</sup> On diffusion images, bright can mean water that cannot move freely, as in a stroke or a prolonged seizure, or strong T2 signal shining through. Only the matching ADC map separates the two, and the report does not show one.<sup class="f">G3</sup> The report also names the side differently in its text and its figure legend, so we do not state one.<sup class="f">F21</sup></p></div>
+      <div><h3>Why it matters here</h3><p>Medial temporal signal is on a published list of red flags that should prompt antibody testing in new psychosis.<sup class="f">R1</sup></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="syndrome" data-ch>
+  <div class="wrap">
+    <h2 class="rv">Clinical syndrome</h2>
+    <p>Before the antibody result, put the objective findings together. One process has to explain a psychiatric onset, seizures, a GCS of 10, an inflammatory spinal fluid, a slow EEG and a bright temporal lobe.</p>
+    <ul class="syn" aria-label="Her objective findings, grouped">
+      <li><span class="c">Clinical course</span><span class="sv ab"><i class="y"></i><span>Headache, then confusion, hallucinations and aggression, then two generalized seizures. GCS 10/15 on arrival.<sup class="f">F6 F7 F9 F13</sup></span></span></li>
+      <li><span class="c">Spinal fluid</span><span class="sv ab"><i class="y"></i><span>12 cells/µL, lymphocytic, protein 68 mg/dL: inflammation inside the central nervous system.<sup class="f">F18 F19</sup></span></span></li>
+      <li><span class="c">EEG</span><span class="sv ab"><i class="y"></i><span>Diffuse slowing with rhythmic delta: the whole brain is working poorly, not one focus.<sup class="f">F22</sup></span></span></li>
+      <li><span class="c">MRI</span><span class="sv ab"><i class="y"></i><span>Temporal lobe signal, where the process is most visible.<sup class="f">F21</sup></span></span></li>
+      <li><span class="c">Focal deficits</span><span class="sv"><i class="n"></i><span>None on arrival.<sup class="f">F14</sup></span></span></li>
+      <li><span class="c">Infection excluded</span><span class="sv"><i class="u"></i><span>Not reported. Ceftriaxone and acyclovir were given while waiting.<sup class="f">N4 F25</sup></span></span></li>
+    </ul>
+    <h3 class="syn-h">Against published criteria</h3>
+    <p>The 2016 consensus criteria for possible autoimmune encephalitis ask for three things: rapid onset, under three months, of memory deficits, altered mental status or psychiatric symptoms; at least one of new focal signs, unexplained seizures, more than five white cells per mm³ of CSF, or MRI features of encephalitis; and reasonable exclusion of other causes.<sup class="f">R7</sup> She meets the first two within weeks of the headache, on three of the four supporting findings.<sup class="f">D1 F9 F18 F21</sup> The third is not documented in the report.<sup class="f">N4</sup></p>
+    <div class="verdict"><b>Syndrome: an acute encephalitis, limbic-predominant, with features of an immune cause.</b> It accounts for the psychiatric phase, the seizures, the drop in consciousness, the CSF, the EEG and the MRI. It does not account for the white count of 29.8, the CRP or the potassium of 2.7, and the report offers no explanation for them.<sup class="f">F15 F16 F17 N9</sup></div>
+    <p class="q rv">An encephalitis, then. Against what is her immune system reacting?</p>
+  </div>
+</section>
+
 <section id="reveal" class="reveal" data-ch>
   <div class="wrap">
     <h2 id="revealH"><span><b>Diagnosis: anti-NMDA receptor encephalitis</b></span></h2>
     <p class="rv">Found in her cerebrospinal fluid.<sup class="f">F20</sup> The diagnosis is anti-NMDA receptor encephalitis: her immune system is making antibodies against a receptor her own neurons depend on.<sup class="f">B1</sup></p>
     <p class="rv">The hallucinations were real symptoms of a real brain disease. The label was wrong.<sup class="f">F11</sup></p>
+    <ul class="syn" aria-label="The 2016 criteria applied to her">
+      <li><span class="c">Possible autoimmune encephalitis</span><span class="sv ab"><i class="y"></i><span>Met on clinical grounds, before any antibody result.<sup class="f">R7 D1</sup></span></span></li>
+      <li><span class="c">Probable anti-NMDA receptor encephalitis</span><span class="sv ab"><i class="y"></i><span>Needs four of six symptom groups, or three plus a teratoma, with an abnormal EEG or CSF.<sup class="f">R8</sup> She shows three: abnormal behaviour, seizures, reduced consciousness. Speech, movement and autonomic findings are not reported.<sup class="f">F7 F9 F13 N1 N2</sup> The teratoma, found later, completes it.<sup class="f">F23 F30</sup></span></span></li>
+      <li><span class="c">Definite</span><span class="sv ab"><i class="y"></i><span>IgG antibodies to the GluN1 subunit in CSF, plus at least one symptom group.<sup class="f">R8 F20 B1</sup></span></span></li>
+    </ul>
+    <p class="rv">Her MRI was abnormal. In the review the report cites, the brain MRI is unremarkable in half of patients, so a normal scan would not have ruled this out.<sup class="f">R10</sup></p>
   </div>
 </section>
 
@@ -556,6 +620,29 @@ sup.f a{color:inherit;text-decoration:none}sup.f a:hover{text-decoration:underli
       <div class="twist-block">
         <p class="big rv">A pelvic MRI finds an ovarian mass.</p>
         <p class="rv">A pelvic MRI shows a cystic mass on the left ovary, consistent with a teratoma.<sup class="f">F23</sup></p>
+        <figure class="scan rv" style="margin-top:1.5rem">
+          <div class="scan-img">
+            <img src="mri-pelvis-t2.jpg" width="800" height="722" alt="Her coronal pelvic MRI, T2-weighted, from the published case report" loading="lazy" decoding="async">
+            <svg viewBox="0 0 800 722" aria-hidden="true">
+              <text class="side" x="14" y="300">R</text><text class="side" x="772" y="300">L</text>
+              <g class="ann">
+                <ellipse class="mk-l" cx="516" cy="210" rx="66" ry="60"/>
+                <g class="mk-n"><circle cx="610" cy="150" r="15"/><text x="610" y="150">1</text></g>
+                <circle class="mk-l" cx="140" cy="512" r="72"/>
+                <g class="mk-n"><circle cx="140" cy="420" r="15"/><text x="140" y="420">2</text></g>
+              </g>
+            </svg>
+          </div>
+          <div class="scan-bar"><span class="scan-seq">Her scan · coronal · T2</span><button class="scan-tog" type="button">Show findings</button></div>
+          <figcaption>
+            <ol class="scan-key">
+              <li><span class="n">1</span><span>Our reading of the mass: a rounded structure on her left with fluid-bright and mixed contents. The report does not mark it on the image; this mark is ours.<sup class="f">F23 I2</sup></span></li>
+              <li><span class="n">2</span><span>Her right femoral head, for orientation.<sup class="f">G1</sup></span></li>
+            </ol>
+            <p>On T2, fluid is bright. Teratomas usually contain fat, which is proven on fat-suppressed or T1 images; the report shows this one image only.<sup class="f">G4 I2</sup></p>
+            <p class="scan-cred">Image: Moin-Ud-Din-Arshad M, et al. <cite>Annals of Medicine and Surgery</cite> 2026, figure 2, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>. Cropped to remove scanner text. Letters and marks are ours.</p>
+          </figcaption>
+        </figure>
       </div>
       <div class="twist-block">
         <h3 class="rv">Why a teratoma matters</h3>
@@ -613,9 +700,9 @@ sup.f a{color:inherit;text-decoration:none}sup.f a:hover{text-decoration:underli
   <h2>Source</h2>
   <p>Moin-Ud-Din-Arshad M, Akram MB, Darwesh R, et al. Anti-NMDA receptor encephalitis from ovarian teratoma and mimicking psychosis: a report of a patient from a tertiary center in Pakistan. <i>Annals of Medicine and Surgery</i>. 2026;88(5):2897-2900. <a href="https://doi.org/10.1097/MS9.0000000000004441" rel="noopener">doi:10.1097/MS9.0000000000004441</a>. Open access, CC BY 4.0.</p>
   <p style="margin-top:1rem">Teaching points also draw on two papers the report cites: Dalmau J, et al. <i>Lancet Neurology</i>. 2011;10(1):63-74. <a href="https://doi.org/10.1016/S1474-4422(10)70253-2" rel="noopener">doi:10.1016/S1474-4422(10)70253-2</a>. Herken J, Prüss H. <i>Frontiers in Psychiatry</i>. 2017;8:25. <a href="https://doi.org/10.3389/fpsyt.2017.00025" rel="noopener">doi:10.3389/fpsyt.2017.00025</a>.</p>
-  <p style="margin-top:1rem">Facts are from the published report and retold in original words. No journal text or images are used. Every illustration here is an original schematic, not patient data. No names or details were added or changed; the patient is not named in the source.</p>
+  <p style="margin-top:1rem">Facts are from the published report and retold in original words. The two MRI images are the authors' own figures, reused under CC BY 4.0, cropped, with marks added by us. The EEG trace and the mechanism drawing are original schematics, not patient data. Diagnostic criteria: Graus F, et al. <cite>Lancet Neurology</cite>. 2016;15(4):391-404. <a href="https://doi.org/10.1016/S1474-4422(15)00401-9" rel="noopener">doi:10.1016/S1474-4422(15)00401-9</a>. No names or details were added or changed; the patient is not named in the source.</p>
   <details class="facts" id="facts">
-    <summary>Every fact on this page, traced <span>53 lines</span></summary>
+    <summary>Every fact on this page, traced <span>65 lines</span></summary>
     <div class="facts-body">
       <p>Each code in the fact trace points to one line of our fact sheet for this case. Case facts come from the report; background lines are framed as the report frames them; nothing listed under "does not say" is asserted anywhere on the page.</p>
       <h3>From the case report</h3>
@@ -648,6 +735,7 @@ sup.f a{color:inherit;text-decoration:none}sup.f a:hover{text-decoration:underli
         <div id="fact-F27"><dt>F27</dt><dd>Plasmapheresis was started and stopped after three sessions because of a catheter-related infection.</dd></div>
         <div id="fact-F28"><dt>F28</dt><dd>The teratoma was surgically excised.</dd></div>
         <div id="fact-F29"><dt>F29</dt><dd>After surgery: a second 5-day corticosteroid pulse, then an oral prednisolone taper.</dd></div>
+        <div id="fact-F30"><dt>F30</dt><dd>Sequence consistent across the report: antibody result and first immunotherapy, then pelvic MRI, then surgery, then marked improvement.</dd></div>
         <div id="fact-F31"><dt>F31</dt><dd>Consciousness and speech improved gradually; hallucinations resolved.</dd></div>
         <div id="fact-F32"><dt>F32</dt><dd>The authors attribute the marked improvement to tumor removal after a partial response to immunotherapy. That is their interpretation of one patient.</dd></div>
         <div id="fact-F33"><dt>F33</dt><dd>Discharged in stable condition after 28 days in hospital.</dd></div>
@@ -673,7 +761,23 @@ sup.f a{color:inherit;text-decoration:none}sup.f a:hover{text-decoration:underli
         <div id="fact-R3"><dt>R3</dt><dd>Herken and Prüss 2017. 21 of 53 patients with NMDA-receptor antibodies (40%) were seen by a psychiatrist at first evaluation.</dd></div>
         <div id="fact-R4"><dt>R4</dt><dd>Dalmau et al. 2011. About 80% of patients are women. Many are first seen by psychiatrists and given antipsychotics; those who then develop rigidity or autonomic instability may be suspected of neuroleptic malignant syndrome.</dd></div>
         <div id="fact-R5"><dt>R5</dt><dd>Dalmau et al. 2011. Substantial improvement after first-line treatment in 80% of patients whose tumor was removed, against 48% of patients with no tumor.</dd></div>
+        <div id="fact-R7"><dt>R7</dt><dd>Graus et al. 2016. Possible autoimmune encephalitis: rapid onset (under 3 months) of working-memory deficits, altered mental status or psychiatric symptoms; at least one of new focal CNS findings, seizures not explained by a known seizure disorder, CSF pleocytosis over 5 cells/mm³, or MRI features suggestive of encephalitis; reasonable exclusion of alternative causes.</dd></div>
+        <div id="fact-R8"><dt>R8</dt><dd>Graus et al. 2016. Probable anti-NMDA receptor encephalitis: rapid onset of at least four of six groups (abnormal behaviour or cognition; speech dysfunction; seizures; movement disorder, dyskinesia or rigidity; decreased consciousness; autonomic dysfunction or central hypoventilation), with an abnormal EEG or CSF pleocytosis or oligoclonal bands, or three groups with a systemic teratoma. Definite: one or more groups plus IgG anti-GluN1 antibodies, CSF testing advised, after exclusion of other disorders.</dd></div>
+        <div id="fact-R10"><dt>R10</dt><dd>Dalmau et al. 2011. Brain MRI is unremarkable in 50% of patients; in the rest, T2 or FLAIR hyperintensity may be seen in the hippocampi, cerebral or cerebellar cortex, and other regions.</dd></div>
         <div id="fact-R6"><dt>R6</dt><dd>Dalmau et al. 2011. Teratomas from 25 patients were examined and all expressed NMDA receptors. In laboratory work the antibodies cause a reversible loss of surface receptors.</dd></div>
+      </dl>
+      <h3>Images and our readings</h3>
+      <dl>
+        <div id="fact-I1"><dt>I1</dt><dd>The report's figure 1: an axial brain image at the level of the temporal lobes and midbrain, captioned as T2-FLAIR. The scanner text printed on the image names a diffusion trace sequence (ep2d_diff). The image marks R on the viewer's left.</dd></div>
+        <div id="fact-I2"><dt>I2</dt><dd>The report's figure 2: a coronal T2-weighted pelvic image (scanner text: t2_tse_cor), captioned as a left cystic adnexal mass consistent with teratoma. The marked structure is our reading; the authors did not mark it.</dd></div>
+        <div id="fact-D1"><dt>D1</dt><dd>Our inference: the report's two day counts for the illness before referral differ, but both are within weeks, so the under-three-month criterion is met either way.</dd></div>
+      </dl>
+      <h3>General radiology, not from the report</h3>
+      <dl>
+        <div id="fact-G1"><dt>G1</dt><dd>Radiological convention: axial and coronal images are displayed with the patient's right on the viewer's left.</dd></div>
+        <div id="fact-G2"><dt>G2</dt><dd>FLAIR is a T2-weighted sequence with the signal of free fluid suppressed; tissue with increased water (oedema, inflammation, gliosis) appears bright.</dd></div>
+        <div id="fact-G3"><dt>G3</dt><dd>On diffusion-weighted images, high signal may reflect restricted diffusion or T2 shine-through; the apparent diffusion coefficient (ADC) map distinguishes them.</dd></div>
+        <div id="fact-G4"><dt>G4</dt><dd>On T2-weighted images, fluid is bright. Mature cystic teratomas usually contain fat, which is confirmed with fat-suppressed or T1-weighted images.</dd></div>
       </dl>
       <h3>What the report does not say</h3>
       <dl>
@@ -681,6 +785,7 @@ sup.f a{color:inherit;text-decoration:none}sup.f a:hover{text-decoration:underli
         <div id="fact-N2"><dt>N2</dt><dd>Not reported: vital signs, autonomic findings or ICU care.</dd></div>
         <div id="fact-N3"><dt>N3</dt><dd>Not reported: tumor pathology. The teratoma label rests on imaging.</dd></div>
         <div id="fact-N4"><dt>N4</dt><dd>Not reported: serum antibodies, titres, oligoclonal bands or infectious test results.</dd></div>
+        <div id="fact-N9"><dt>N9</dt><dd>Not reported: the cause of the high white count, the CRP or the low potassium.</dd></div>
         <div id="fact-N7"><dt>N7</dt><dd>Not reported: which antipsychotic was given, or any reaction to it.</dd></div>
       </dl>
     </div>
@@ -796,5 +901,6 @@ if(/^#fact-/.test(location.hash))$('#facts').open=true;
 tb.addEventListener('click',()=>setTrace(!document.body.classList.contains('trace')));if(/[?&]trace=1/.test(location.search))setTrace(true);
 })();
 </script>
+<script src="/assets/rad.js" defer></script>
 </body>
 </html>

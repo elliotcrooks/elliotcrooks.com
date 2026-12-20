@@ -178,3 +178,53 @@ html[data-theme=light] .nlinks a,html[data-theme=light] .nlogo{color:var(--text)
 html[data-theme=light] .nlinks a[aria-current]{opacity:1}
 html[data-theme=light] footer{background:#EFEAE1!important;border-top:1px solid var(--rule)}
 html[data-theme=light] .pfeat-badge{color:#fff!important}
+
+/* ---------- 9. scans (real radiology) and clinical syndrome ---------- */
+/* .scan: a real image, shown blind first; "Show findings" draws numbered marks that match the key below it.
+   Marks are an SVG laid over the image in the image's own pixel space (viewBox = image width x height). */
+.scans{display:grid;gap:clamp(1.5rem,3vw,2.5rem);margin-top:clamp(1.25rem,2.5vw,2rem)}
+@media(min-width:900px){.scans.two{grid-template-columns:1fr 1fr}}
+.scan{max-width:38rem;margin:0;border:1px solid var(--rule);background:#000;display:flex;flex-direction:column;min-width:0}
+.scan-img{position:relative;line-height:0;background:#000}
+.scan-img img{display:block;width:100%;height:auto}
+.scan-img svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.scan-img .mk-l{fill:none;stroke:#fff;stroke-width:3;vector-effect:non-scaling-stroke}
+.scan-img .mk-n circle{fill:var(--signal)}
+.scan-img .mk-n text{fill:#fff;font:700 15px var(--fb);text-anchor:middle;dominant-baseline:central}
+.scan-img .side{fill:#fff;font:600 15px var(--fb);opacity:.9}
+.js .scan:not(.shown) .ann{opacity:0}
+.scan .ann{transition:opacity .3s}
+.scan-bar{display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:center;justify-content:space-between;padding:.7rem 1rem;border-top:1px solid var(--rule);background:#00070f}
+.scan-seq{font:600 var(--t-label)/1.4 var(--fb);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
+.scan-tog{font:600 var(--t-label)/1 var(--fb);letter-spacing:.06em;text-transform:uppercase;background:none;border:1px solid var(--rule);color:var(--text);padding:.6rem .9rem;min-height:44px;cursor:pointer}
+.scan-tog:hover{border-color:currentColor}
+.scan-tog:focus-visible{outline:2px solid #669bbc;outline-offset:2px}
+html:not(.js) .scan-tog{display:none}
+.scan figcaption{padding:1rem;display:grid;gap:.75rem;background:var(--space,#000d1a)}
+.scan figcaption p,.scan-key li{font-size:var(--t-small);line-height:1.55;color:var(--text)}
+.scan-key{list-style:none;display:grid;gap:.6rem}
+.scan-key li{display:grid;grid-template-columns:1.6rem 1fr;gap:.6rem;align-items:start}
+.scan-key .n{display:inline-grid;place-items:center;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--signal);color:#fff;font:700 .8rem/1 var(--fb)}
+.scan-who{font:600 var(--t-label)/1.5 var(--fb);letter-spacing:.06em;text-transform:uppercase;color:var(--text)}
+.scan-cred{font-size:var(--t-label)!important;color:var(--ink-2)!important;line-height:1.5!important}
+.scan-cred a{color:#669bbc}
+.read{margin-top:clamp(1.25rem,2.5vw,2rem);display:grid;gap:1rem;max-width:44rem}
+.read h3{margin-bottom:.25rem}
+.read p{font-size:var(--t-body);line-height:1.6}
+
+/* .syn: clinical syndrome. Each row: criterion | this patient's finding | marker (filled = present, ring = absent, dashed = not reported) */
+.syn{list-style:none;margin-top:clamp(1.25rem,2.5vw,2rem);border-top:1px solid var(--rule)}
+.syn li{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr);gap:.4rem 1.5rem;padding:.8rem 0;border-bottom:1px solid var(--rule)}
+.syn .c{font-size:var(--t-small);font-weight:600;color:var(--text)}
+.syn .sv{font-size:var(--t-small);color:var(--text);display:flex;gap:.65rem;align-items:baseline}
+.syn .sv i{flex:none;width:.7rem;height:.7rem;border-radius:50%;transform:translateY(.05em)}
+.syn .sv i.y{background:var(--signal)}
+.syn .sv i.n{border:1.5px solid var(--ink-2)}
+.syn .sv i.u{border:1.5px dashed var(--ink-2)}
+.syn .sv.ab{font-weight:600}
+.syn-h{margin-top:clamp(1.5rem,3vw,2.25rem)}
+.verdict{margin-top:1rem;padding:1rem 1.1rem;border-left:3px solid var(--signal);background:rgba(245,240,232,.04);font-size:var(--t-body);line-height:1.6;max-width:44rem}
+.verdict b{font-weight:600}
+@media(max-width:640px){.syn li{grid-template-columns:1fr}}
+.paper .scan figcaption,.light .scan figcaption{background:#00070f;--text:#EEE9E1;--ink-2:#BCC6CE}
+.reveal .syn{border-color:rgba(255,255,255,.35)}.reveal .syn li{border-color:rgba(255,255,255,.35)}.reveal .syn .sv i.y{background:#fff}

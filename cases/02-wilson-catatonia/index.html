@@ -218,6 +218,7 @@ h1 span{display:block}
 
 /* ---------- figures (one component for every image) ---------- */
 .figs{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.5rem);margin:clamp(2.4rem,5vw,4rem) 0}
+.figs.one{grid-template-columns:minmax(0,26rem)}
 figure{border:1px solid var(--line-2);display:flex;flex-direction:column;min-width:0}
 figure .art{aspect-ratio:4/3;display:grid;place-items:center;background:#00070f;overflow:hidden}
 figure .art svg,figure .art img{width:100%;height:100%;object-fit:contain;display:block}
@@ -403,7 +404,9 @@ footer a{transition:color .2s}footer a:hover{color:var(--signal-hover)}
     <li><a href="#exam">Exam</a></li>
     <li><a href="#pause">Differential</a></li>
     <li><a href="#workup">Workup</a></li>
+    <li><a href="#syndrome">Syndrome</a></li>
     <li><a href="#reveal">Diagnosis</a></li>
+    <li><a href="#imaging">Imaging</a></li>
     <li><a href="#mechanism">Mechanism</a></li>
     <li><a href="#twist">Family history</a></li>
     <li><a href="#outcome">Outcome</a></li>
@@ -617,32 +620,7 @@ footer a{transition:color .2s}footer a:hover{color:var(--signal-hover)}
     </div>
     <p class="sec">Two of these move the other way from the rest. Ceruloplasmin, the blood's main copper-carrying protein, is low. Copper pouring out in the urine is four times the upper limit.<sup class="f">F36 F37</sup> Where is the copper going?</p>
 
-    <div class="figs">
-      <figure>
-        <div class="art">
-          <svg viewBox="0 0 400 300" role="img" aria-labelledby="mriT mriD">
-            <title id="mriT">Schematic of the reported brain MRI pattern</title>
-            <desc id="mriD">Original schematic of an axial brain slice. The caudate, putamen and the lower outer part of each thalamus are bright on both sides. The globus pallidus is not.</desc>
-            <ellipse cx="200" cy="150" rx="128" ry="134" fill="#0b1622" stroke="#334a5c" stroke-width="2"/>
-            <path d="M184 92 q-12 18 -4 40 l10 0 q-4 -22 4 -40z M216 92 q12 18 4 40 l-10 0 q4 -22 -4 -40z" fill="#000" opacity=".9"/>
-            <ellipse cx="168" cy="110" rx="11" ry="20" fill="#F5F0E8"/><ellipse cx="232" cy="110" rx="11" ry="20" fill="#F5F0E8"/>
-            <path d="M128 128 q-14 30 0 62 q12 6 18 -4 q6 -27 0 -54 q-8 -10 -18 -4z" fill="#F5F0E8"/>
-            <path d="M272 128 q14 30 0 62 q-12 6 -18 -4 q-6 -27 0 -54 q8 -10 18 -4z" fill="#F5F0E8"/>
-            <path d="M150 136 q-6 23 0 46 q8 2 12 -6 q2 -17 0 -34 q-4 -8 -12 -6z" fill="#3a4a58"/>
-            <path d="M250 136 q6 23 0 46 q-8 2 -12 -6 q-2 -17 0 -34 q4 -8 12 -6z" fill="#3a4a58"/>
-            <ellipse cx="183" cy="186" rx="16" ry="24" fill="#3a4a58"/><ellipse cx="217" cy="186" rx="16" ry="24" fill="#3a4a58"/>
-            <path d="M168 190 q2 14 14 18 q4 -10 -2 -22z" fill="#F5F0E8"/><path d="M232 190 q-2 14 -14 18 q-4 -10 2 -22z" fill="#F5F0E8"/>
-            <line x1="200" y1="164" x2="200" y2="208" stroke="#000" stroke-width="3"/>
-            <g stroke="#669bbc" stroke-width="1" fill="none"><path d="M160 104 L92 70"/><path d="M122 160 L80 160"/><path d="M152 158 L120 236"/><path d="M174 202 L176 262"/></g>
-            <text class="svgt" x="22" y="64">Caudate</text><text class="svgt" x="16" y="156">Putamen</text>
-            <text class="svgt" x="84" y="252">Pallidum: spared</text><text class="svgt" x="138" y="280">Thalamus, ventrolateral</text>
-          </svg>
-        </div>
-        <figcaption>
-          <span class="t"><span class="fd ab"><i class="mk ab"></i><span>Brain MRI: bright on T1 in the basal ganglia and ventrolateral thalami, both sides. The globus pallidus is spared.<sup class="f">F38</sup></span></span></span>
-          <span class="k"><b>Schematic</b> · original drawing of the pattern described · not his scan</span>
-        </figcaption>
-      </figure>
+    <div class="figs one">
       <figure>
         <div class="art"><img src="kayser-fleischer-ring.jpg" alt="Close-up of an eye with a brownish ring at the outer edge of the cornea, a Kayser-Fleischer ring, in a different patient" width="288" height="191" loading="lazy" decoding="async"></div>
         <figcaption>
@@ -653,12 +631,32 @@ footer a{transition:color .2s}footer a:hover{color:var(--signal-hover)}
     </div>
 
     <div class="labs" role="table" aria-label="Liver imaging and biopsy">
+      <div class="lab text" role="row"><span class="nm" role="rowheader">Brain MRI</span><span class="txt ab" role="cell"><i class="mk ab"></i><span>Bright on T1 in the basal ganglia and the ventrolateral thalami, both sides. The globus pallidus is spared. What that means is in the Neuroimaging section.<sup class="f">F38</sup></span></span></div>
       <div class="lab text" role="row"><span class="nm" role="rowheader">Abdominal ultrasound</span><span class="txt ab" role="cell"><i class="mk ab"></i><span>Cirrhotic liver with multiple bright (hyperechoic) lesions.<sup class="f">F40</sup></span></span></div>
       <div class="lab text" role="row"><span class="nm" role="rowheader">Liver biopsy</span><span class="txt ab" role="cell"><i class="mk ab"></i><span>Nodules with collapsed tissue, cholestasis, bile plugs, inflammation. Centrilobular necrosis and mild fatty change, which the authors read as pointing to Wilson disease.<sup class="f">F41</sup></span></span></div>
       <div class="lab text" role="row"><span class="nm" role="rowheader">Iron stain</span><span class="txt" role="cell"><i class="mk ok"></i><span>Negative. Not hemochromatosis.<sup class="f">F42</sup></span></span></div>
       <div class="lab text" role="row"><span class="nm" role="rowheader">Copper stain</span><span class="txt ab" role="cell"><i class="mk ab"></i><span>Positive.<sup class="f">F42</sup></span></span></div>
     </div>
     <p class="q">Low ceruloplasmin. Copper in the urine, copper in the liver. One result left to read.</p>
+  </div>
+</section>
+
+<section id="syndrome" data-ch>
+  <div class="wrap">
+    <h2 class="rv">Clinical syndrome</h2>
+    <p>Brain, liver and copper are all abnormal. Before naming a disease, name the pattern that joins them.</p>
+    <ul class="syn" aria-label="His objective findings, grouped">
+      <li><span class="c">Brain: psychiatric</span><span class="sv ab"><i class="y"></i><span>At 45, slowing, cognitive difficulty and vague paranoia. Then fixed persecutory delusions. Then catatonia, confirmed by a lorazepam challenge.<sup class="f">F10 F11 F17 F32 F33</sup></span></span></li>
+      <li><span class="c">Brain: motor</span><span class="sv ab"><i class="y"></i><span>Laryngeal spasm, limb dystonia and rigidity on 5 mg of olanzapine: a basal ganglia system that fails at a small dose of a dopamine blocker.<sup class="f">F21 B4</sup></span></span></li>
+      <li><span class="c">Brain MRI</span><span class="sv ab"><i class="y"></i><span>Deep grey matter on both sides, bright on T1.<sup class="f">F38</sup></span></span></li>
+      <li><span class="c">Liver</span><span class="sv ab"><i class="y"></i><span>Enzymes abnormal for months, then jaundice. Cirrhosis on ultrasound. Cholestasis and inflammation on biopsy.<sup class="f">F19 F23 F35 F40 F41</sup></span></span></li>
+      <li><span class="c">Copper</span><span class="sv ab"><i class="y"></i><span>Ceruloplasmin low. Urine copper four times the upper limit. Copper stain positive in the liver.<sup class="f">F36 F37 F42</sup></span></span></li>
+      <li><span class="c">Iron</span><span class="sv"><i class="y"></i><span>High once, at 45. HFE gene test negative; iron stain negative. A lead that ends.<sup class="f">F12 F13 F42</sup></span></span></li>
+      <li><span class="c">Kayser-Fleischer ring</span><span class="sv"><i class="n"></i><span>Not seen.<sup class="f">F39</sup></span></span></li>
+    </ul>
+    <div class="verdict"><b>Syndrome: hepatolenticular.</b> Liver disease plus a basal ganglia neuropsychiatric syndrome, linked by disordered copper handling. The word means liver plus lenticular nucleus, the putamen and pallidum. It accounts for the psychosis, the catatonia, the reaction to olanzapine, the MRI, the jaundice and the copper results. It does not account for the liver hemangiomas or the early high iron, and the report does not connect them.<sup class="f">B1 B4 F12 F14</sup></div>
+    <p class="rv" style="margin-top:1rem">Two diseases produce this picture. One is inherited and is a disease of copper. The other is acquired: any failing liver, especially one bypassed by shunting vessels, can damage the basal ganglia in a similar way.<sup class="f">R14</sup></p>
+    <p class="q rv">Inherited or acquired? The copper results decide.</p>
   </div>
 </section>
 
@@ -674,6 +672,39 @@ footer a{transition:color .2s}footer a:hover{color:var(--signal-hover)}
     </ul>
     <div class="criteria-total"><b>6 points</b><span class="mono nocap">Leipzig score, the authors' tally · 4 or more means Wilson disease is highly likely<sup class="f">F44 R12</sup></span></div>
     <p class="sec" style="margin-top:1.6rem">No genetic test was done, and liver copper was never measured.<sup class="f">F43</sup> The diagnosis rests on the pattern.</p>
+  </div>
+</section>
+
+<section id="imaging" data-ch>
+  <div class="wrap">
+    <h2 class="rv">Neuroimaging</h2>
+    <p>The report describes his MRI but publishes no images.<sup class="f">I0</sup> On T1, his basal ganglia and ventrolateral thalami were bright on both sides, and the globus pallidus was spared.<sup class="f">F38</sup> To see what that means, compare two other patients.</p>
+    <div class="scans two">
+      <figure class="scan">
+        <div class="scan-img"><img src="mri-flair-t2-wilson.jpg" width="714" height="427" alt="Two axial brain MRI slices from another patient with Wilson disease: on FLAIR (left) and T2 (right), the basal ganglia and thalami are bright on both sides; arrows and labels are the authors'" loading="lazy" decoding="async"></div>
+        <div class="scan-bar"><span class="scan-seq">A · Another patient, Wilson disease · axial FLAIR and T2</span></div>
+        <figcaption>
+          <p class="scan-who">The copper pattern</p>
+          <p>A 21-year-old man with Wilson disease, Kayser-Fleischer rings and a ceruloplasmin of 8 mg/dL. The basal ganglia and thalami are bright on both sides on FLAIR and T2.<sup class="f">R13</sup> This is the typical Wilson lesion: bright on T2 and FLAIR, the signal of injured tissue, which the authors attribute to demyelination and gliosis from copper.<sup class="f">R7 R13</sup></p>
+          <p class="scan-cred">Image: Srinidhi S, et al. <cite>Radiology Case Reports</cite> 2026, figure 4, <a href="https://doi.org/10.1016/j.radcr.2026.06.055" rel="noopener">doi:10.1016/j.radcr.2026.06.055</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>. Arrows and labels are the authors'.</p>
+        </figcaption>
+      </figure>
+      <figure class="scan">
+        <div class="scan-img"><img src="mri-t1-pallidum-cirrhosis.jpg" width="1000" height="699" alt="Coronal T1 brain MRI from another patient with cirrhosis and no Wilson disease: both globi pallidi are bright, marked by the authors' orange arrows" loading="lazy" decoding="async"></div>
+        <div class="scan-bar"><span class="scan-seq">B · Another patient, cirrhosis, no Wilson disease · coronal T1</span></div>
+        <figcaption>
+          <p class="scan-who">The liver pattern</p>
+          <p>A 64-year-old man with cirrhosis from fatty liver disease, parkinsonism and cognitive decline. Wilson disease was excluded. Both globi pallidi are bright on T1.<sup class="f">R14</sup> The authors attribute it to manganese, which the liver normally clears.<sup class="f">R14</sup></p>
+          <p class="scan-cred">Image: Tithi F, et al. <cite>Cureus</cite> 2026, figure 3, <a href="https://doi.org/10.7759/cureus.114216" rel="noopener">doi:10.7759/cureus.114216</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>. Arrows are the authors'.</p>
+        </figcaption>
+      </figure>
+    </div>
+    <div class="read">
+      <div><h3>Read the sequence before the finding</h3><p>T2 and FLAIR show water: bright means swollen, inflamed or scarred tissue.<sup class="f">G2</sup> T1 works differently. Deep grey matter turns bright on T1 when a paramagnetic substance is deposited in it. In liver disease the leading explanation is manganese, which a failing or bypassed liver no longer removes.<sup class="f">G5 R14</sup></p></div>
+      <div><h3>What his scan says</h3><p>His abnormality was on T1, like image B, not on T2 like image A.<sup class="f">F38</sup> The review the authors cite describes symmetric T1-bright basal ganglia in cirrhosis as a sign of the liver disease, not of Wilson disease itself.<sup class="f">R7</sup> So his MRI shows his liver as much as his copper. The copper results and the biopsy make the diagnosis, not the scan.<sup class="f">F36 F37 F42 F44</sup></p></div>
+      <div><h3>One oddity</h3><p>The manganese signal is classically in the globus pallidus, as in image B.<sup class="f">R13 R14</sup> His pallidum was spared.<sup class="f">F38</sup> The report does not discuss this, and without published images it cannot be checked.<sup class="f">I0</sup></p></div>
+    </div>
+    <p class="q rv">Copper in the liver, copper in the urine, a scan that points back at the liver. How does one gene do all this?</p>
   </div>
 </section>
 
@@ -807,9 +838,9 @@ footer a{transition:color .2s}footer a:hover{color:var(--signal-hover)}
   <h2>Source</h2>
   <p>Buciuc AG, Padilla V, Durand D, Zelde E. Wilson disease hiding in plain sight: a case report of psychosis and catatonia revealing underlying liver dysfunction. <i>Reports</i>. 2025;8(4):261. <a href="https://doi.org/10.3390/reports8040261" rel="noopener">doi:10.3390/reports8040261</a>. Open access, CC BY 4.0.</p>
   <p>Background and teaching points draw on three reviews the report cites: Nia S. <i>J Neurol</i>. 2014;261(Suppl 2):S559-68, <a href="https://doi.org/10.1007/s00415-014-7396-6" rel="noopener">doi:10.1007/s00415-014-7396-6</a>. Gromadzka G, et al. <i>Int J Mol Sci</i>. 2024;25(14):7545, <a href="https://doi.org/10.3390/ijms25147545" rel="noopener">doi:10.3390/ijms25147545</a>. Saroli Palumbo C, Schilsky ML. <i>Ann Transl Med</i>. 2019;7(Suppl 2):S65, <a href="https://doi.org/10.21037/atm.2018.12.53" rel="noopener">doi:10.21037/atm.2018.12.53</a>.</p>
-  <p>Facts are from the published report, retold in original words. No journal text or images are used. The MRI drawing, mechanism and pedigree are original schematics, not patient data. The eye photograph shows a different patient and is credited where it appears. Nothing was dramatized; the patient is not named in the source.</p>
+  <p>Facts are from the published report, retold in original words. No journal text is used. The report has no images. The two MRI images show other patients, come from open-access case reports under CC BY 4.0, and are credited where they appear; so is the eye photograph. The mechanism and pedigree are original schematics, not patient data. Nothing was dramatized; the patient is not named in the source.</p>
   <details class="facts" id="facts">
-    <summary>Every fact on this page, traced <span data-factcount>72 lines</span></summary>
+    <summary>Every fact on this page, traced <span data-factcount>77 lines</span></summary>
     <div class="facts-body">
       <!--FACTS-->
       <h3>From the case report</h3>
@@ -887,6 +918,17 @@ footer a{transition:color .2s}footer a:hover{color:var(--signal-hover)}
               <div id="fact-R11"><dt>R11</dt><dd>All guidelines recommend screening first-degree relatives of an affected patient.</dd></div>
               <div id="fact-R12"><dt>R12</dt><dd>EASL and ESPGHAN use the Leipzig score (Kayser-Fleischer rings, neurological symptoms, ceruloplasmin, Coombs-negative hemolytic anemia, liver copper, urinary copper, ATP7B mutations). 4 points marks high likelihood. The score is expert-derived.</dd></div>
             </dl>
+      <h3>Other patients' reports, used for the images</h3>
+      <dl>
+              <div id="fact-R13"><dt>R13</dt><dd>Srinidhi S, et al. Radiol Case Rep 2026;21(10):4414-8. doi:10.1016/j.radcr.2026.06.055. CC BY 4.0. A 21-year-old man with Wilson disease: Kayser-Fleischer rings, ceruloplasmin 8 mg/dL, symmetric T2/FLAIR hyperintensity in the caudate, putamina, globi pallidi and thalami. The authors attribute the typical T2 changes to copper-related demyelination and gliosis, and note that manganese toxicity instead causes T1-bright pallidi.</dd></div>
+              <div id="fact-R14"><dt>R14</dt><dd>Tithi F, et al. Cureus 2026;18(8):e114216. doi:10.7759/cureus.114216. CC BY 4.0. Acquired hepatocerebral degeneration: a chronic neuropsychiatric and extrapyramidal syndrome of advanced liver disease and portosystemic shunting that resembles Wilson disease. A 64-year-old man with cirrhosis, Wilson disease excluded, had bilateral T1-bright globi pallidi, attributed to manganese the liver fails to clear.</dd></div>
+      </dl>
+      <h3>Images and general radiology, not from the report</h3>
+      <dl>
+              <div id="fact-I0"><dt>I0</dt><dd>The case report contains no figures or images.</dd></div>
+              <div id="fact-G2"><dt>G2</dt><dd>On T2-weighted and FLAIR images, tissue with increased water (oedema, demyelination, gliosis) appears bright.</dd></div>
+              <div id="fact-G5"><dt>G5</dt><dd>T1 hyperintensity in deep grey matter reflects T1 shortening by paramagnetic substances (manganese, some blood products) or by calcium or fat.</dd></div>
+      </dl>
       <h3>What the report does not say</h3>
       <dl>
               <div id="fact-N2"><dt>N2</dt><dd>Vital-sign values (heart rate, blood pressure, temperature), and any lab not listed (INR, albumin, ammonia, CBC, thyroid tests, toxicology, iron values).</dd></div>
@@ -992,5 +1034,6 @@ if(/^#fact-/.test(location.hash))$('#facts').open=true;
 tb.addEventListener('click',()=>setTrace(!document.body.classList.contains('trace')));if(/[?&]trace=1/.test(location.search))setTrace(true);
 })();
 </script>
+<script src="/assets/rad.js" defer></script>
 </body>
 </html>
