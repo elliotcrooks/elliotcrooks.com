@@ -1,0 +1,148 @@
+/* =====================================================================
+   elliotcrooks.com SYSTEM LAYER v2 (2026-12-20)
+   Loaded LAST on every page: <link rel="stylesheet" href="/assets/system.css">
+   Rules live in DESIGN.md. Change the system here, not page by page.
+   Priorities: legibility > narrative > accuracy > brand.
+   ===================================================================== */
+
+/* ---------- 1. tokens ---------- */
+:root{
+  /* faces: serif for titles only, sans for reading, mono for numbers only */
+  --fd:'Libre Baskerville',Georgia,serif;
+  --fb:'Source Sans 3','Source Sans Pro',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --fm:'DM Mono',ui-monospace,monospace;
+
+  /* six sizes */
+  --t-label:.8125rem;                                  /* 13px labels, nav, metadata */
+  --t-small:1rem;                                      /* 16px captions, table rows, notes */
+  --t-body:1.125rem;                                   /* 18px reading text */
+  --t-h3:1.25rem;                                      /* 20px item titles (sans 600) */
+  --t-h2:clamp(1.75rem,1.15rem + 2vw,2.5rem);          /* 28-40px section titles (serif) */
+  --t-h1:clamp(2.25rem,1.35rem + 3.6vw,4rem);          /* 36-64px page titles (serif) */
+  --t-data:1rem;                                       /* mono values */
+
+  /* colour roles on night (#000d1a) */
+  --text:#EEE9E1;          /* primary text, 15.6:1 */
+  --ink-2:#BCC6CE;         /* secondary text, 10.7:1 */
+  --rule:rgba(245,240,232,.16);
+  /* crimson is a FILL on night (dots, chips, bars), never text. Abnormal text stays --text, marked by a chip. */
+  --signal:#C8102E;        /* fill on night; white text on it = 6.6:1 */
+  --signal-paper:#940000;  /* text or fill on ivory, 8.4:1 */
+  --signal-hover:var(--text);
+  --crt:var(--text);       /* case 01 legacy token: crimson text -> plain text */
+  --crl:var(--text);
+
+  /* rhythm */
+  --sec-y:clamp(2.75rem,5vw,4.5rem);
+}
+
+/* ---------- 2. base ---------- */
+html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+body{font-family:var(--fb)!important;font-weight:400!important;font-size:var(--t-body);line-height:1.6}
+/* ivory paper scopes: the same roles, dark ink */
+.on-paper,.about,.writing,.interest-card,.read-card,.paper,.light{--text:#0B2A3D;--ink-2:#3A5566}
+/* one style: no italics anywhere (journal titles excepted) */
+body *:not(cite):not(.it){font-style:normal!important}
+p em,li em{font-weight:600}
+button,input,select,textarea{font-family:var(--fb)}
+h1,h2{font-family:var(--fd)!important;font-weight:700!important;letter-spacing:-.015em!important;line-height:1.15!important;text-wrap:balance}
+h1{font-size:var(--t-h1)!important}
+h2{font-size:var(--t-h2)!important;max-width:28ch!important}
+h3{font-family:var(--fb)!important;font-weight:600!important;font-size:var(--t-h3)!important;letter-spacing:0!important;line-height:1.3!important}
+h1 em,h2 em,h3 em,.big em,h1 span,h2 span b{color:inherit!important}
+p{text-wrap:pretty}
+a{text-underline-offset:.2em}
+::selection{background:#003049;color:#fff}
+.paper ::selection,.light ::selection{background:var(--signal-paper);color:#fff}
+
+/* ---------- 3. roles mapped onto existing page classes ---------- */
+/* labels: 13px sans 600, uppercase, light tracking */
+.heyebrow,.stag,.stat-l,.tag,.rfeat-badge,.rfeat-num,.rcard-num,.rcard-link,.rfeat-link,.wdate,.wtag,.clink-l,.clink-s,.clink-arr,.fl,
+.cv-section-label,.cv-year,.pfeat-badge,.pfeat-num,.pfeat-status,.pcard-num,.card-source,.card-date,.card-cat,.card-topic,.card-link,
+.filter-btn,.reads-count,.form-label,.hcase-k,.hcase-go,.cfn,.cfd,.cfall,.case .n,.case .meta,.case .go,.soon,footer .row,
+.mono,.when,.sys,.rail a,.legend,.nch,.by,.lab-note,.ped .k,figcaption .k,.ddx-cols h3,.lzp .state,.lzp button,.chip,.k,.drawer-foot,
+#gate-sub,#gate-btn,#gate-err,.admin-toggle-btn,.submit-btn,.cancel-btn,.url-fetch-btn,.fetch-status,.success-msg,.hscroll,.skip{
+  font-family:var(--fb)!important;font-size:var(--t-label)!important;font-weight:600!important;letter-spacing:.06em!important;line-height:1.5!important}
+.nlogo,.nlinks a{font-family:var(--fb)!important;font-size:var(--t-label)!important;font-weight:600!important;letter-spacing:.08em!important}
+.nlinks a{color:var(--ink-2)!important;opacity:1!important}.nlinks a:hover,.nlinks a.cur,.nlinks a[aria-current]{color:var(--text)!important}
+.drawer a{font-family:var(--fd)!important;font-size:clamp(1.5rem,6vw,2.25rem)!important}
+.mono,.when,.sys,.rail a,.legend,.lab-note,.ped .k,figcaption .k,.by,.fl,.stag,.heyebrow,.cfd,.cfn,.case .meta,.soon{color:var(--ink-2)!important;opacity:1!important}
+
+/* body text 18px */
+.about-body,.body-text,.section-intro,.cflede,.hblurb,.cright p,.lede,.case p,.rfeat-body,.pfeat-body,.htag,.hero-sub,.about-pull,.pull-quote,.feed-empty{
+  font-family:var(--fb)!important;font-size:var(--t-body)!important;line-height:1.6!important;font-weight:400!important;letter-spacing:0!important;opacity:1!important;color:var(--text)!important}
+.hero-sub,.htag{font-size:1.25rem!important;max-width:36em!important}
+.hsubtitle{font-family:var(--fb)!important;font-size:1.25rem!important;font-weight:400!important;color:var(--ink-2)!important;opacity:1!important;letter-spacing:0!important}
+.pull-quote,.about-pull{font-weight:600!important;border-left-width:3px}
+
+/* small text 16px */
+.rcard-body,.pcard-body,.wdesc,.cv-inst,.interest-body,.card-desc,.card-notes,.fd,.lab.text .txt,.ddx-cols p,.criteria li,.step p,
+figcaption .t,.beats .what small,.rows li,.lab .nm small{font-family:var(--fb)!important;font-size:var(--t-small)!important;line-height:1.55!important;font-weight:400!important;opacity:1!important}
+
+/* item titles 20px sans 600 */
+.rcard-title,.pcard-title,.pfeat-title,.rfeat-title,.cv-title,.interest-title,.card-title,.wtxt,.hcase-t,.beats .what,.lab .nm,.tabs button,.ddx-item button,.admin-login-title,.admin-form-title{
+  font-family:var(--fb)!important;font-size:var(--t-h3)!important;font-weight:600!important;letter-spacing:0!important;line-height:1.3!important;opacity:1!important}
+.ddx-item button .n,.tabs button .c{font-size:var(--t-label)!important}
+
+/* section titles and page titles (serif) */
+.cftitle,.rtitle,.wtitle,.ctitle,.section-title,.case h2,.big,#gate-logo{font-family:var(--fd)!important;font-size:var(--t-h2)!important;font-weight:700!important;letter-spacing:-.015em!important;line-height:1.15!important}
+.hpagetitle{font-family:var(--fd)!important;font-size:var(--t-h1)!important;letter-spacing:-.015em!important;line-height:1.1!important}
+.hname .ln1,.hname .ln2{font-size:clamp(3rem,1.6rem + 6vw,6.5rem)!important;line-height:1!important}
+.case h2{font-size:clamp(1.35rem,1rem + 1.4vw,1.85rem)!important;max-width:32ch!important}
+.cft{font-family:var(--fd)!important;font-size:clamp(1.35rem,1rem + 1.4vw,1.85rem)!important;letter-spacing:-.01em!important}
+.cft em,.hcase-t em{color:inherit!important}
+
+
+/* ---------- 3b. case 01 classes on the same roles ---------- */
+.label,.cue,.cap,.beats span,.tape-read,.lab dt,.lab dd small,.step .num,.step p.model,.model,.stat span,.points li::before,
+.signup .flabel,#formMsg,footer h2,footer .row,.facts summary,.facts h3,.facts dt,#traceBtn,.gcs-num small{
+  font-family:var(--fb)!important;font-size:var(--t-label)!important;font-weight:600!important;letter-spacing:.06em!important;line-height:1.5!important;font-style:normal!important}
+.points li::before{letter-spacing:.04em!important}
+.beats strong,.step h3,.twist-block h3,.points h3{font-family:var(--fb)!important;font-size:var(--t-h3)!important;font-weight:600!important;letter-spacing:0!important;line-height:1.3!important}
+.points p,.step p:not(.model),.ddx-cols p,.facts dd,.facts-body>p,footer p,.dim{font-size:var(--t-small)!important;line-height:1.55!important}
+.pause h2,.reveal h2{font-size:var(--t-h1)!important}
+.lab dd{font-family:var(--fm)!important;font-size:clamp(1.5rem,1.1rem + 1.4vw,2.1rem)!important;font-variant-numeric:tabular-nums}
+.lab.txt dd,.lab.wide dd{font-family:var(--fb)!important;font-size:var(--t-h3)!important;font-weight:600!important}
+.gcs-num,.stat b{font-family:var(--fm)!important;font-size:clamp(2.25rem,1.5rem + 3vw,3.5rem)!important;line-height:1!important}
+
+/* numbers: mono, tabular */
+.lab .val,.stat-n,.criteria-total b,.cu .z,.axis-ticks span,.bar .x{font-family:var(--fm)!important;font-variant-numeric:tabular-nums;font-style:normal!important}
+.stat-n{font-family:var(--fb)!important;font-weight:700!important;font-size:1.5rem!important;color:var(--text)!important}
+
+/* ---------- 4. findings: abnormal = chip + weight, not red text ---------- */
+.fd.ab,.lab .val.hi,.lab .val.lo,.lab.text .txt.ab,.beats li.turn .when,.beats li.turn .what{color:var(--text)!important}
+.fd.ab>span:last-child,.lab .val.hi,.lab .val.lo,.lab.text .txt.ab{font-weight:600!important}
+.paper .fd.ab,.light .fd.ab,.paper .lab .val.hi,.paper .lab .val.lo{color:var(--signal-paper)!important}
+.flag{display:inline-grid;place-items:center;min-width:1.5rem;height:1.5rem;padding:0 .3rem;font-size:.8rem!important;line-height:1;border:1.5px solid;vertical-align:middle}
+.lab dd>.flag{margin-right:.6rem;vertical-align:.3em}
+.hero-sub b{color:inherit!important}
+.flag{background:var(--signal)!important;border-color:var(--signal)!important;color:#fff!important;font-family:var(--fb)!important;font-weight:700!important}
+.mk.ab,.bar .dot,.lab-note .d{background:var(--signal)!important}
+.fd.nr{font-style:normal!important}
+
+/* ---------- 5. density ---------- */
+section:not(.mech):not(.hero):not(.reveal){padding-top:var(--sec-y)!important;padding-bottom:var(--sec-y)!important}
+.reveal{min-height:0!important;padding-top:var(--sec-y)!important;padding-bottom:var(--sec-y)!important}
+.reveal h2{font-size:var(--t-h1)!important;line-height:1.1!important}
+body:not(.home) .hero{min-height:0!important}
+.cases-hero,.page-hero{min-height:0!important}
+.hero{padding-top:clamp(6rem,10vw,8rem)!important;padding-bottom:var(--sec-y)!important}
+h2{margin-bottom:clamp(1rem,2vw,1.5rem)!important}
+p+p{margin-top:.9rem!important}
+.q{font-family:var(--fb)!important;font-size:var(--t-h3)!important;font-weight:600!important;line-height:1.45!important;margin-top:clamp(1.5rem,3vw,2.25rem)!important;color:var(--text)!important}
+.big{margin:clamp(1.75rem,3vw,2.5rem) 0 1rem!important;max-width:28ch!important}
+.beats li,.rows li,.lab,.criteria li{padding-top:.8rem!important;padding-bottom:.8rem!important}
+.beats{margin:1.5rem 0!important}
+.figs,.labs,.ped,.ddx,.exam-top{margin-top:clamp(1.25rem,2.5vw,2rem)!important}
+
+/* reveal headline: keep descenders */
+.reveal h2 span{padding-bottom:.18em!important}
+
+/* decoration that competed with the text */
+.about-wm,.wpull,.bleeder,.interest-icon,.fl-mark{display:none!important}
+
+/* ---------- 6. motion floor ---------- */
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* the one pinned moment, shorter (only where it is pinned) */
+@media (min-width:900px) and (prefers-reduced-motion:no-preference){.mech{height:230svh!important}}

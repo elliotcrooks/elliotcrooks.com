@@ -9,7 +9,7 @@
 <title>Recent Reads — Elliot Crooks</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23000d1a'/><text y='72' x='50' text-anchor='middle' font-size='54' font-family='serif' fill='%23940000' font-weight='bold'>EC</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=DM+Mono:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=DM+Mono:wght@300;400;500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
@@ -197,6 +197,7 @@ html:not(.js) .rv{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1!important;transform:none!important;transition:none!important}body,a,button{cursor:auto!important}#cur,#curR{display:none!important}}
 .admin-toggle-btn[hidden],#filterBar[hidden],#readsCount[hidden]{display:none!important}
 </style>
+<link rel="stylesheet" href="/assets/system.css">
 </head>
 <body>
 <div id="gate">
@@ -211,12 +212,7 @@ html:not(.js) .rv{opacity:1;transform:none}
 </div>
 <div id="cur"></div><div id="curR"></div>
 <div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Menu">
-  <a href="cases/">Cases</a>
-  <a href="about.html">About</a>
-  <a href="research.html">Research</a>
-  <a href="writing.html">Writing</a>
-  <a href="contact.html">Contact</a>
-  <a href="reads.html">Reads</a>
+  <a href="/cases/">Cases</a><a href="/about.html">About</a><a href="/research.html">Research</a><a href="/writing.html">Writing</a><a href="/contact.html">Contact</a><a href="/reads.html" aria-current="page">Reads</a>
   <span class="drawer-foot">elliotcrooks.com</span>
 </div>
 <nav id="nav">
@@ -225,12 +221,12 @@ html:not(.js) .rv{opacity:1;transform:none}
     <span></span><span></span><span></span>
   </button>
   <ul class="nlinks">
-    <li><a href="cases/">Cases</a></li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="research.html">Research</a></li>
-    <li><a href="writing.html">Writing</a></li>
-    <li><a href="contact.html">Contact</a></li>
-    <li><a href="reads.html" class="reads-link">Reads</a></li>
+    <li><a href="/cases/">Cases</a></li>
+    <li><a href="/about.html">About</a></li>
+    <li><a href="/research.html">Research</a></li>
+    <li><a href="/writing.html">Writing</a></li>
+    <li><a href="/contact.html">Contact</a></li>
+    <li><a href="/reads.html" class="active-link" aria-current="page">Reads</a></li>
   </ul>
 </nav>
 <section class="hero" aria-label="Recent Reads">
@@ -243,7 +239,7 @@ html:not(.js) .rv{opacity:1;transform:none}
     <div class="hsubtitle">Books, papers, essays — whatever's on the stack.</div>
   </div>
 </section>
-<main>
+<main class="on-paper">
 <div class="page-wrap">
   <div class="admin-trigger">
     <button class="admin-toggle-btn" id="adminToggle" hidden>Admin</button>

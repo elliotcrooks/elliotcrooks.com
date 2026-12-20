@@ -6,11 +6,11 @@
 <meta name="description" content="Silent Lesion, case 02. A man with paranoid delusions stops speaking. His liver tests had been abnormal for months. A scroll-through case retold from a published open-access report.">
 <meta name="theme-color" content="#000d1a">
 <meta name="robots" content="noindex">
-<title>Case 02: The quiet metal. Silent Lesion, Elliot Crooks</title>
+<title>Case 02: Psychosis, catatonia and abnormal liver tests. Silent Lesion, Elliot Crooks</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23000d1a'/><text y='72' x='50' text-anchor='middle' font-size='54' font-family='serif' fill='%23940000' font-weight='bold'>EC</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400;1,700&family=DM+Mono:wght@400;500&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400;1,700&family=DM+Mono:wght@400;500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <script>document.documentElement.className='js'</script>
 <style>
 /* ---------- tokens: site DESIGN.md colour roles + one type scale ---------- */
@@ -361,6 +361,7 @@ footer a{transition:color .2s}footer a:hover{color:var(--signal-hover)}
 #gate-btn{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.2em;text-transform:uppercase;color:var(--iv);background:none;border:1px solid var(--line-2);padding:.8rem 1.6rem;min-height:44px}#gate-btn:hover{border-color:var(--signal);color:var(--signal-hover)}
 #gate-err{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.1em;color:var(--signal-hover);opacity:0;transition:opacity .3s}#gate-err.show{opacity:1}
 </style>
+<link rel="stylesheet" href="/assets/system.css">
 </head>
 <body>
 <div id="gate" role="dialog" aria-modal="true" aria-label="Password required">
@@ -382,7 +383,7 @@ footer a{transition:color .2s}footer a:hover{color:var(--signal-hover)}
   <span class="nch" id="nch" aria-hidden="true"></span>
   <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
   <ul class="nlinks">
-    <li><a href="/cases/" class="cur">Cases</a></li>
+    <li><a href="/cases/" class="cur" aria-current="page">Cases</a></li>
     <li><a href="/about.html">About</a></li>
     <li><a href="/research.html">Research</a></li>
     <li><a href="/writing.html">Writing</a></li>
@@ -391,19 +392,19 @@ footer a{transition:color .2s}footer a:hover{color:var(--signal-hover)}
   </ul>
 </nav>
 <div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Menu">
-  <a href="/cases/">Cases</a><a href="/about.html">About</a><a href="/research.html">Research</a><a href="/writing.html">Writing</a><a href="/contact.html">Contact</a><a href="/reads.html">Reads</a>
-</div>
+  <a href="/cases/" aria-current="page">Cases</a><a href="/about.html">About</a><a href="/research.html">Research</a><a href="/writing.html">Writing</a><a href="/contact.html">Contact</a><a href="/reads.html">Reads</a>
+  </div>
 
 <div class="rail" id="rail" aria-label="Chapters" role="navigation">
   <ol>
-    <li><a href="#crisis">Crisis</a></li>
-    <li><a href="#rewind">Rewind</a></li>
+    <li><a href="#crisis">Presentation</a></li>
+    <li><a href="#rewind">History</a></li>
     <li><a href="#exam">Exam</a></li>
-    <li><a href="#pause">Pause</a></li>
+    <li><a href="#pause">Differential</a></li>
     <li><a href="#workup">Workup</a></li>
-    <li><a href="#reveal">Reveal</a></li>
+    <li><a href="#reveal">Diagnosis</a></li>
     <li><a href="#mechanism">Mechanism</a></li>
-    <li><a href="#twist">Twist</a></li>
+    <li><a href="#twist">Family history</a></li>
     <li><a href="#outcome">Outcome</a></li>
   </ol>
 </div>
@@ -411,7 +412,7 @@ footer a{transition:color .2s}footer a:hover{color:var(--signal-hover)}
 <main>
 <header class="hero" id="top">
   <div>
-    <h1><span>The quiet</span><span><em>metal.</em></span></h1>
+    <h1><span>Psychosis, catatonia</span><span>and abnormal liver tests</span></h1>
     <p class="hero-sub">A man with paranoid delusions stops eating and almost stops speaking.<sup class="f">F7 F17</sup> His liver tests had been abnormal for months.<sup class="f">F19</sup></p>
     <p class="by"><i>Silent Lesion</i>, case 02. Retold by <a href="/about.html">Elliot Crooks, MD, PhD</a>, psychiatry resident, from <a href="#source">an open-access case report</a>.</p>
   </div>
@@ -422,25 +423,25 @@ footer a{transition:color .2s}footer a:hover{color:var(--signal-hover)}
 
 <section id="crisis" data-ch>
   <div class="wrap">
-    <h2 class="rv">He has <em>gone quiet.</em></h2>
+    <h2 class="rv">Presentation</h2>
     <p>A 48-year-old man is brought to the emergency department of a large city hospital.<sup class="f">F1 F7</sup> For two days he has barely eaten, slept poorly and felt weak all over. He has almost stopped talking to his family.<sup class="f">F7</sup></p>
     <p class="sec">He is admitted to internal medicine. On day two, the team asks psychiatry to see him. Their question: is he depressed?<sup class="f">F8</sup></p>
     <p class="sec">He can hardly answer, so his family tells the story.<sup class="f">F9</sup></p>
-    <p class="q">A man who stops talking and stops eating. Depression is the obvious answer. Is it the right one?</p>
+    <p class="q">The consult question is depression. What else causes near-mutism and refusal to eat?</p>
   </div>
 </section>
 
 <section id="rewind" data-ch>
   <div class="wrap">
-    <h2 class="rv">Three years <em>earlier.</em></h2>
+    <h2 class="rv">History</h2>
     <p>He is a college graduate, living in a city in South America. Until 45 he has been healthy, in body and mind.<sup class="f">F2 F3 F6</sup></p>
     <ol class="beats">
       <li><span class="when">Age 45</span><span class="what">Tired. Slowed down. Struggling to think.<small>He loses 9 kg in three months without trying. His wife notices a vague suspicion about people at work.<sup class="f">F10 F11</sup></small></span></li>
-      <li class="turn"><span class="when">A first label</span><span class="what">Iron is high. Hemochromatosis?<small>The gene test for it comes back negative. A scan shows hemangiomas in the liver, so a biopsy is judged too risky. He partly improves on his own, and no one looks further.<sup class="f">F12 F13 F14 F15</sup></small></span></li>
+      <li class="turn"><span class="when">First workup</span><span class="what">Iron is high. Hemochromatosis?<small>The gene test for it comes back negative. A scan shows hemangiomas in the liver, so a biopsy is judged too risky. He partly improves on his own, and no one looks further.<sup class="f">F12 F13 F14 F15</sup></small></span></li>
       <li><span class="when">Next 2 years</span><span class="what">Suspicious. Guarded. Anxious.<small>The family emigrates to the United States.<sup class="f">F16 F3</sup></small></span></li>
-      <li><span class="when">4 months in the US</span><span class="what">The delusions arrive fully formed.<small>A relative is sabotaging his job. An intelligence agency is tapping his phone and plans to jail him. His food is laced with coloring meant to track him, so at times he refuses to eat. Immigration will arrest him, though his papers are in order.<sup class="f">F17</sup></small></span></li>
-      <li class="turn"><span class="when">A second label</span><span class="what">Unspecified psychotic disorder.<small>A community clinic makes the diagnosis. His liver enzymes are abnormal on the same visit.<sup class="f">F18 F19</sup></small></span></li>
-      <li class="turn"><span class="when">The drug</span><span class="what">Olanzapine, 5 mg a day.<small>The delusions ease, partly. Then his larynx spasms, his limbs twist into dystonia and his whole body goes rigid. The drug is stopped.<sup class="f">F20 F21</sup> Several months later, he arrives in the emergency department.<sup class="f">F22</sup></small></span></li>
+      <li><span class="when">4 months in the US</span><span class="what">Persecutory delusions.<small>A relative is sabotaging his job. An intelligence agency is tapping his phone and plans to jail him. His food is laced with coloring meant to track him, so at times he refuses to eat. Immigration will arrest him, though his papers are in order.<sup class="f">F17</sup></small></span></li>
+      <li class="turn"><span class="when">Clinic diagnosis</span><span class="what">Unspecified psychotic disorder.<small>A community clinic makes the diagnosis. His liver enzymes are abnormal on the same visit.<sup class="f">F18 F19</sup></small></span></li>
+      <li class="turn"><span class="when">Treatment</span><span class="what">Olanzapine, 5 mg a day.<small>The delusions ease, partly. Then his larynx spasms, his limbs twist into dystonia and his whole body goes rigid. The drug is stopped.<sup class="f">F20 F21</sup> Several months later, he arrives in the emergency department.<sup class="f">F22</sup></small></span></li>
     </ol>
     <p class="q">Abnormal liver tests at a psychiatric clinic. A violent reaction to a low dose of an antipsychotic. Coincidence, or one illness?</p>
   </div>
@@ -448,7 +449,7 @@ footer a{transition:color .2s}footer a:hover{color:var(--signal-hover)}
 
 <section id="exam" data-ch>
   <div class="wrap">
-    <h2 class="rv">The <em>examination.</em></h2>
+    <h2 class="rv">Examination</h2>
     <p>The psychiatry consult, as the report records it. Everything the report states is here; anything it leaves out is marked, not filled in.</p>
     <div class="exam-top">
       <div class="legend" aria-label="Legend">
@@ -519,7 +520,7 @@ footer a{transition:color .2s}footer a:hover{color:var(--signal-hover)}
 
 <section id="pause" class="pause" data-ch>
   <div class="wrap">
-    <h2 class="rv">Stop. What is your differential?</h2>
+    <h2 class="rv">Differential diagnosis</h2>
     <p>Rank them before you open anything. Then test each one against what you know.</p>
     <div class="ddx">
       <div class="ddx-item">
@@ -563,7 +564,7 @@ footer a{transition:color .2s}footer a:hover{color:var(--signal-hover)}
 
 <section id="workup" data-ch>
   <div class="wrap">
-    <h2 class="rv">The liver, <em>in numbers.</em></h2>
+    <h2 class="rv">Workup</h2>
     <p>Each result sits on the same scale: how many times the upper limit of normal it is. The shaded band is the normal range.</p>
     <div class="labs" id="labs" role="table" aria-label="Laboratory results compared with their reference ranges">
       <div class="lab-head" role="row">
@@ -662,7 +663,7 @@ footer a{transition:color .2s}footer a:hover{color:var(--signal-hover)}
 
 <section id="reveal" class="reveal" data-ch>
   <div class="wrap">
-    <h2 id="revealH"><span><b>Wilson disease.</b></span><span><b>Copper.</b></span></h2>
+    <h2 id="revealH"><span><b>Diagnosis: Wilson disease</b></span></h2>
     <p>An inherited disorder in which the body cannot get rid of copper. It builds up in the liver, then in the brain.<sup class="f">B1</sup></p>
     <ul class="criteria" aria-label="Criteria the authors scored">
       <li><i class="mk ab"></i>Low ceruloplasmin<sup class="f">F36 F44</sup></li>
@@ -721,18 +722,18 @@ footer a{transition:color .2s}footer a:hover{color:var(--signal-hover)}
     <div class="steps">
       <div class="step on">
         <div class="pips" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
-        <h3>The pump.</h3>
+        <h3>ATP7B, the copper pump</h3>
         <p>In the liver cell, a copper pump called ATP7B loads copper onto ceruloplasmin for the blood and pushes the excess out into bile.<sup class="f">R2 B1</sup></p>
         <span class="mono">Original schematic · not to scale</span>
       </div>
       <div class="step">
         <div class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></div>
-        <h3>The pump fails.</h3>
+        <h3>Both copies mutated</h3>
         <p>Mutations in both copies of the ATP7B gene break the pump.<sup class="f">B1 R1</sup> Less copper reaches ceruloplasmin, so its level falls. Less leaves in bile, so copper piles up inside the cell.<sup class="f">B1 R2</sup> That is his low ceruloplasmin and his copper-positive biopsy.<sup class="f">F36 F42</sup></p>
       </div>
       <div class="step">
         <div class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></div>
-        <h3>The <em style="color:var(--signal)">spill.</em></h3>
+        <h3>Free copper reaches the brain</h3>
         <p>Free copper escapes into the blood and settles in the brain, most of all in the basal ganglia.<sup class="f">R2</sup> In the leading model, it damages them through oxidative stress.<sup class="f">R2 B4</sup> The same damage is thought to explain why a small dose of an antipsychotic hit him so hard.<sup class="f">B4 F21</sup></p>
         <span class="mono">The leading model · not measured in this patient</span>
       </div>
@@ -742,7 +743,7 @@ footer a{transition:color .2s}footer a:hover{color:var(--signal-hover)}
 
 <section id="twist" data-ch>
   <div class="wrap">
-    <h2 class="rv">The clue was <em>in the family.</em></h2>
+    <h2 class="rv">Family history</h2>
     <p>His family had given the history on day two.<sup class="f">F9</sup> His father and two of his uncles, three brothers, had married three sisters who were their first cousins.<sup class="f">F45</sup></p>
     <p>Each of the three households has had one child with severe or fatal liver disease.<sup class="f">F46</sup></p>
     <figure class="ped">
@@ -756,7 +757,7 @@ footer a{transition:color .2s}footer a:hover{color:var(--signal-hover)}
       </figcaption>
     </figure>
     <p class="sec">Two cousins had also died of liver disease: a man in his fifties, of cirrhosis, and a young woman after childbirth, of what was called autoimmune hepatitis. The report does not say which households they came from.<sup class="f">F47 N6</sup></p>
-    <p class="big">A recessive disease, in a family that <em>kept marrying in.</em></p>
+    <p class="big">An autosomal recessive disease in a family with three cousin marriages.</p>
     <p>Wilson disease is autosomal recessive: a child is affected only when both copies of the gene carry a mutation.<sup class="f">B1 R1</sup> The authors count the family history among the clues that were there all along.<sup class="f">F56</sup></p>
     <p class="sec">Two more clues hid in plain sight. His MRI change is one the authors' own cited review links to liver disease in general, probably manganese, rather than to Wilson disease specifically.<sup class="f">F38 R7</sup> And the missing eye ring: about 95% of patients presenting with neurological signs have one.<sup class="f">R4</sup> He did not.<sup class="f">F39</sup> A negative eye exam does not rule it out.<sup class="f">F58</sup></p>
   </div>
@@ -764,7 +765,7 @@ footer a{transition:color .2s}footer a:hover{color:var(--signal-hover)}
 
 <section id="outcome" class="paper" data-ch>
   <div class="wrap">
-    <h2 class="rv">Chelation, then <em>a new liver.</em></h2>
+    <h2 class="rv">Treatment and outcome</h2>
     <p>He starts trientine, which binds copper so it leaves in the urine, and zinc, which blocks copper absorption from the gut.<sup class="f">F48 R6</sup> Lorazepam by mouth keeps the catatonia controlled in hospital.<sup class="f">F50</sup> Transplant hepatology puts him on the waiting list.<sup class="f">F49</sup></p>
     <ul class="ledger">
       <li><b>3 months</b><span>Still a blunted affect, unsteady posture and tremors. Taking his copper treatment.<sup class="f">F52</sup></span></li>
@@ -777,13 +778,13 @@ footer a{transition:color .2s}footer a:hover{color:var(--signal-hover)}
 
 <section class="paper teach" aria-labelledby="teachH">
   <div class="wrap">
-    <h2 class="rv" id="teachH">What to <em>take with you.</em></h2>
+    <h2 class="rv" id="teachH">Teaching points</h2>
     <ol class="points">
-      <li><div><h3>New psychosis in mid-life, plus a sick liver: check copper.</h3><p>The authors list his clues: mid-life onset, abnormal liver enzymes, a family history of liver disease.<sup class="f">F56</sup> Psychiatric symptoms are the first sign in 10 to 20% of patients, and those patients wait longest for a diagnosis and do worse.<sup class="f">R3</sup> His liver enzymes were abnormal at the psychiatric clinic, months before the diagnosis.<sup class="f">F19</sup></p></div></li>
-      <li><div><h3>An extreme reaction to a small antipsychotic dose is data.</h3><p>Severe dystonia, laryngeal spasm and rigidity on 5 mg of olanzapine.<sup class="f">F21</sup> The authors cite heightened sensitivity to these side effects in Wilson disease; the leading model is copper damage in the basal ganglia.<sup class="f">B4</sup></p></div></li>
-      <li><div><h3>Catatonia is a sign, not a diagnosis.</h3><p>A 1 mg lorazepam challenge confirmed it within minutes.<sup class="f">F33</sup> The authors cite a review finding that more than half of catatonia in medical settings has a medical cause.<sup class="f">B5</sup> In Wilson disease, catatonia and psychosis are more common in the neurological form.<sup class="f">R3</sup></p></div></li>
-      <li><div><h3>No eye ring does not mean no Wilson disease.</h3><p>The ring is present in about 95% of patients presenting with neurological signs and about 65% of those presenting with liver disease.<sup class="f">R4</sup> He had none.<sup class="f">F39</sup> The diagnosis came from ceruloplasmin, urine copper and the biopsy.<sup class="f">F36 F37 F42</sup></p></div></li>
-      <li><div><h3>Think of the siblings.</h3><p>Guidelines agree that every first-degree relative of a patient should be screened.<sup class="f">R11</sup> The report does not say whether his were.<sup class="f">N9</sup></p></div></li>
+      <li><div><h3>New psychosis in mid-life with abnormal liver tests: check copper.</h3><p>The authors list his clues: mid-life onset, abnormal liver enzymes, a family history of liver disease.<sup class="f">F56</sup> Psychiatric symptoms are the first sign in 10 to 20% of patients, and those patients wait longest for a diagnosis and do worse.<sup class="f">R3</sup> His liver enzymes were abnormal at the psychiatric clinic, months before the diagnosis.<sup class="f">F19</sup></p></div></li>
+      <li><div><h3>Severe reactions to a low antipsychotic dose are a clue.</h3><p>Severe dystonia, laryngeal spasm and rigidity on 5 mg of olanzapine.<sup class="f">F21</sup> The authors cite heightened sensitivity to these side effects in Wilson disease; the leading model is copper damage in the basal ganglia.<sup class="f">B4</sup></p></div></li>
+      <li><div><h3>Catatonia needs a cause.</h3><p>A 1 mg lorazepam challenge confirmed it within minutes.<sup class="f">F33</sup> The authors cite a review finding that more than half of catatonia in medical settings has a medical cause.<sup class="f">B5</sup> In Wilson disease, catatonia and psychosis are more common in the neurological form.<sup class="f">R3</sup></p></div></li>
+      <li><div><h3>Absent Kayser-Fleischer rings do not exclude it.</h3><p>The ring is present in about 95% of patients presenting with neurological signs and about 65% of those presenting with liver disease.<sup class="f">R4</sup> He had none.<sup class="f">F39</sup> The diagnosis came from ceruloplasmin, urine copper and the biopsy.<sup class="f">F36 F37 F42</sup></p></div></li>
+      <li><div><h3>Screen first-degree relatives.</h3><p>Guidelines agree that every first-degree relative of a patient should be screened.<sup class="f">R11</sup> The report does not say whether his were.<sup class="f">N9</sup></p></div></li>
     </ol>
   </div>
 </section>

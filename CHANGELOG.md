@@ -1,0 +1,11 @@
+# Site change log
+
+Elliot's standing instruction (2026-12-20): site changes are pushed automatically; every push is logged here.
+
+| Date | Commit | Change |
+|---|---|---|
+| 2026-12-20 | b0e5a0d | Cases nav link on every page, cases index, case 01 scroll animation |
+| 2026-12-20 | 541d219 | Impeccable critique applied across the site (contrast, focus, dead links) |
+| 2026-12-20 | 4f26d54 | Colour roles; landing leads with Case Files |
+| 2026-12-20 | c644fb5 | Case 02 published (Wilson disease) with local CC BY 3.0 eye photo |
+| 2026-12-20 | (this) | Legibility system v2: shared assets/system.css, Source Sans 3 for reading, no italics, crimson as fill only, tighter spacing; plain clinical headings on cases 01 and 02; H/L chips on case 01 labs; nav and case lists generated from cases/cases.json by tools/sync_site.py; DESIGN.md v2 |

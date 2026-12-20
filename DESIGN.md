@@ -1,31 +1,79 @@
-# elliotcrooks.com design rules
+# elliotcrooks.com design rules (v2, 2026-12-20)
 
-One system for the portfolio pages and every case page. Keep variety low: three faces, a few sizes, colours with fixed jobs.
+Order of priority: **legibility, then narrative, then scientific accuracy, then brand.**
+When a rule here conflicts with taste, the rule wins.
 
-## Colour roles
-| Token | Hex | Job |
+The system lives in one file: `/assets/system.css`, linked as the **last** stylesheet on every page:
+
+```html
+<link rel="stylesheet" href="/assets/system.css">
+</head>
+```
+
+New pages use its tokens (`--t-*`, `--text`, `--ink-2`, `--signal`, `--signal-paper`) and do not redefine them.
+
+## Type: three faces, one job each
+| Face | Used for | Never for |
 |---|---|---|
-| `--space` | #000d1a | Night ground: heroes, case pages, footer area |
-| `--pr` | #003049 | Prussian: ink on paper; the "pause" surface on case pages |
-| `--iv` | #F5F0E8 | Ivory: text on night; paper ground for reading sections |
-| `--st` | #669bbc | Steel: labels, metadata, headline accents, links on night |
-| `--sa` | #C9B99A | Sand: labels on prussian surfaces only |
-| `--signal` | #E0263A | Crimson on night. **Signal only:** the name dot, closing periods, the one word that turns the story, and abnormal findings |
-| `--signal-paper` | #940000 | The same signal on paper (8:1 on ivory). Never as text on night (2.1:1) |
-| `--signal-hover` | #F2596B | Hover state of signal-coloured links; small signal text on night |
-| `--ink-2` | #C4CDD4 | Secondary text on night |
-| `--paper-ink-2` | #33505F | Secondary text on paper |
+| Libre Baskerville 700 | `h1`, `h2` only | body, labels, buttons, italics |
+| Source Sans 3 400/600 | everything you read: body, `h3`, labels, nav, captions, tables | |
+| DM Mono | numbers only: lab values, units, doses, scores, axis ticks | words, labels |
+
+Load fonts with: `family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;600;700&family=DM+Mono:wght@400;500`
+
+## Six sizes
+| Token | Size | Role |
+|---|---|---|
+| `--t-label` | 13px, 600, uppercase, 0.06em | labels, nav, metadata |
+| `--t-small` | 16px | captions, table rows, exam rows, notes |
+| `--t-body` | 18px, line-height 1.6, max 34em | reading text |
+| `--t-h3` | 20px, Source Sans 600 | item titles, teaching points, `.q` questions |
+| `--t-h2` | 28–40px, Baskerville | section titles |
+| `--t-h1` | 36–64px, Baskerville | page title |
+
+No other sizes. One exception: the landing page name.
+
+## No italics
+Not in headings, not for accent words, not for questions. Emphasis inside a sentence is weight 600. Journal titles in a citation may use `<cite>`.
+
+## Colour: few, with fixed jobs
+On night (`#000d1a`):
+| Token | Value | Job |
+|---|---|---|
+| `--text` | #EEE9E1 | all primary text (15.6:1) |
+| `--ink-2` | #BCC6CE | secondary text and labels (10.7:1) |
+| `--signal` | #C8102E | **fill only**: abnormal markers, H/L chips, range-bar dots, the name dot |
+
+On ivory paper (`#F5F0E8`): text `#003049`, secondary `#33505F`, signal `#940000` (may be text here, 8.4:1).
 
 Rules:
-- Crimson is rare, so it means something. Not for section labels, decoration or generic links. On case pages it is the colour of "abnormal".
-- Headline accent words (the italic word) are steel on portfolio pages. Case pages may use crimson for the one word that carries the case.
-- Secondary text uses the `ink-2` tokens, not opacity, so contrast does not depend on what is underneath.
-- Contrast floor: 4.5:1 for text, 3:1 for display text over 24px and for controls.
+- **Crimson is never text on night.** It does not read. Use it as a fill: a dot, a chip, a bar.
+- One text colour plus one secondary per view. No steel, sand or crimson accent words in headings.
+- Steel `#669bbc` is for links and the progress bar only.
 
-## Type
-- Libre Baskerville: headings. Cormorant Garamond: reading text. DM Mono: labels, numbers, clinical values.
-- Labels at least 12px. Reading text at least 18px with line-height 1.5 or more.
+## Abnormal findings (case pages)
+- Every abnormal value or finding: text weight 600 **plus** a crimson fill marker (dot) or chip (`H` / `L`). Never the word "elevated", never colour alone.
+- Lab values sit on a range bar with the normal band shaded and the value as a crimson dot.
+- ROS, physical exam and mental status exam use the same row component: system label, then findings with a marker (filled = abnormal, ring = normal or denied, dashed ring = not reported).
+
+## Headings: plain clinical language
+Section titles are what a clinician-scientist would write on a case presentation:
+`Presentation · History · Examination · Differential diagnosis · Workup · Diagnosis: <name> · Mechanism · Family history · Treatment and outcome · Teaching points · Source`
+
+- No staged drama ("He has gone quiet", "The clue was in the family", "The tumor comes out. She comes back.").
+- Page titles state the clinical picture without giving away the diagnosis: "Psychosis, catatonia and abnormal liver tests".
+- Interest comes from real clinical questions in the text (`.q`), one per section at most: "The consult question is depression. What else causes near-mutism and refusal to eat?"
+- Mechanism step titles name the step: "ATP7B, the copper pump", "Receptor loss, in the leading model".
+
+## Density
+- Section padding `--sec-y` (44–72px). No section is a full screen except the one pinned mechanism moment.
+- Heroes size to their content. Only the landing hero may fill the screen.
+- Gap after `h2`: 16–24px. Between paragraphs: 14px.
 
 ## Motion
-- One authored moment per page. Everything rests under `prefers-reduced-motion`.
-- Clinical numbers never animate through values they never had.
+- One authored moment per page (case pages: the mechanism). Everything rests under `prefers-reduced-motion`.
+- Clinical numbers never animate.
+
+## Nav and listings
+- `python3 tools/sync_site.py` rewrites nav and drawer on every page, the cases index list and the landing Case Files rows from `NAV` in the script and `cases/cases.json`.
+- Publishing a case = add its entry to `cases/cases.json`, run the script, commit. Nav and listing updates are pushed without a separate ask (Elliot, 2026-12-20).
