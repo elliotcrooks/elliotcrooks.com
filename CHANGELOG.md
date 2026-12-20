@@ -14,3 +14,4 @@ Elliot's standing instruction (2026-12-20): site changes are pushed automaticall
 | 2026-12-20 | 318ec53 | Light mode (bundled into the case 03 commit): toggle in the nav and mobile drawer via assets/theme.js, token remap in system.css section 8; every non-case page passes 4.5:1 text contrast in light mode at 1440 and 390; case pages stay dark |
 | 2026-12-20 | 81c2d23 | Theme script tag on cases 01 and 02 |
 | 2026-12-20 | (next commit) | Change log tidy |
+| 2026-12-20 | (this) | Theme script tag on case 03 |
