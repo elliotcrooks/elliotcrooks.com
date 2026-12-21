@@ -25,5 +25,15 @@
     "image": "/cases/03-anton-cotard/his-mri.jpg",
     "alt": "His brain MRI: damage in the right frontal lobe and at the back of the brain on both sides",
     "credit": "MRI from the case report, Barojas-Alvarez et al. 2021, CC BY 4.0"
+  },
+  {
+    "n": "04",
+    "slug": "04-nitrous-oxide-psychosis",
+    "title": "Psychosis and memory loss after a four-day festival",
+    "blurb": "The morning after a music festival, she cannot say her own name. Her drug screen is clean.",
+    "meta": "Cureus, 2026 · open access",
+    "image": "/cases/04-nitrous-oxide-psychosis/her-mri-brain.jpg",
+    "alt": "Her brain MRI, two FLAIR slices, both normal",
+    "credit": "MRI from the case report, Agostinho et al. 2026, CC BY 4.0"
   }
 ]
