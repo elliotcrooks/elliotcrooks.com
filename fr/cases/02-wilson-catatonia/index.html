@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Folie Lucide, cas 02. Un homme suivi pour un délire de persécution cesse de parler. Son bilan hépatique était anormal depuis des mois. Un cas raconté d'après un article publié en accès libre.">
+<meta name="theme-color" content="#000d1a">
+<meta name="robots" content="noindex">
+<title>Cas 02 : psychose, catatonie et bilan hépatique anormal. Folie Lucide, Elliot Crooks</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23000d1a'/><text y='72' x='50' text-anchor='middle' font-size='54' font-family='serif' fill='%23940000' font-weight='bold'>EC</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400;1,700&family=DM+Mono:wght@400;500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.className='js'</script>
+<style>
+/* ---------- tokens: site DESIGN.md colour roles + one type scale ---------- */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --space:#000d1a;--pr:#003049;--iv:#F5F0E8;--st:#669bbc;--sa:#C9B99A;
+  --signal:#E0263A;--signal-paper:#940000;--signal-hover:#F2596B;--ink-2:#C4CDD4;--paper-ink-2:#33505F;
+  --line:rgba(245,240,232,.16);--line-2:rgba(245,240,232,.3);
+  --fd:'Libre Baskerville',Georgia,serif;--fb:'Cormorant Garamond',Georgia,serif;--fm:'DM Mono',ui-monospace,monospace;
+  /* six sizes, used everywhere */
+  --t-label:.8rem;                       /* mono labels, axis ticks */
+  --t-data:clamp(.95rem,1vw,1.02rem);    /* mono values */
+  --t-small:clamp(1.15rem,1.25vw,1.25rem);/* rows, captions */
+  --t-body:clamp(1.28rem,1.5vw,1.45rem); /* reading text */
+  --t-h3:clamp(1.45rem,2.3vw,2rem);
+  --t-h2:clamp(2.3rem,5vw,4.4rem);
+  --t-h1:clamp(3.1rem,9.5vw,7.6rem);
+  --gut:clamp(1.25rem,5vw,4.5rem);--rail:0px;--ease:cubic-bezier(.16,1,.3,1)
+}
+html{-webkit-text-size-adjust:100%;scrollbar-color:var(--st) var(--space);font-synthesis:none}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+::selection{background:var(--signal);color:#fff}
+[id]{scroll-margin-top:4.5rem}
+body{background:var(--space);color:var(--iv);font-family:var(--fb);font-weight:500;overflow-x:hidden;caret-color:var(--signal)}
+a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1px}
+:focus-visible{outline:2px solid var(--st);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--iv);color:var(--pr);padding:.95rem 1.1rem;font-family:var(--fm);font-size:var(--t-label);z-index:1000}
+.skip:focus{left:0}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* cursor (site pattern, fine pointers only) */
+#cur,#curR{display:none}
+@media(pointer:fine) and (prefers-reduced-motion:no-preference){body,a,button,input{cursor:none}#cur{display:block;position:fixed;width:7px;height:7px;background:var(--signal);border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%)}#curR{display:block;position:fixed;width:30px;height:30px;border:1px solid rgba(102,155,188,.6);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:width .25s,height .25s,border-color .25s}#curR.h{width:52px;height:52px;border-color:var(--signal)}}
+
+/* nav (site pattern) */
+nav{position:fixed;top:0;left:0;right:0;z-index:300;display:flex;justify-content:space-between;align-items:center;padding:.45rem clamp(1.25rem,4vw,3.5rem);background:rgba(0,13,26,.94);backdrop-filter:blur(14px)}
+.nlogo{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.2em;text-transform:uppercase;color:var(--iv);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.nlinks{display:flex;gap:2.2rem;list-style:none;align-items:center}
+.nlinks a{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);text-decoration:none;transition:color .2s;position:relative;padding:.3rem 0}
+.nlinks a::after{content:'';position:absolute;bottom:-2px;left:0;width:0;height:1px;background:var(--iv);transition:width .3s}
+.nlinks a:hover,.nlinks a.cur{color:var(--iv)}.nlinks a.cur::after,.nlinks a:hover::after{width:100%}
+.nch{display:none;font-family:var(--fm);font-size:var(--t-label);letter-spacing:.1em;text-transform:uppercase;color:var(--st);margin-left:auto;margin-right:.6rem}
+.hamburger{display:none;flex-direction:column;justify-content:center;align-items:center;gap:5px;background:none;border:none;z-index:400;width:44px;height:44px}
+.hamburger span{display:block;width:22px;height:1.5px;background:var(--iv);transition:transform .3s,opacity .3s}
+.hamburger.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}.hamburger.open span:nth-child(2){opacity:0}.hamburger.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+.drawer{position:fixed;inset:0;background:var(--space);z-index:350;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2.2rem;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+.drawer.open{opacity:1;visibility:visible}
+.drawer a{font-family:var(--fd);font-size:clamp(2rem,7vw,3.2rem);color:var(--iv);text-decoration:none;font-style:italic}
+#prog{position:fixed;top:0;left:0;height:2px;width:100%;background:var(--st);transform-origin:0 50%;transform:scaleX(0);z-index:500}
+
+/* chapter rail */
+.rail{display:none}
+@media(min-width:1180px){
+  :root{--rail:10.5rem}
+  .rail{display:block;position:fixed;left:clamp(1.25rem,3vw,3rem);top:50%;transform:translateY(-50%);z-index:200}
+  .rail ol{list-style:none;display:flex;flex-direction:column;gap:.1rem}
+  .rail a{display:flex;align-items:center;gap:.7rem;padding:.34rem 0;font-family:var(--fm);font-size:var(--t-label);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--ink-2);transition:color .25s}
+  .rail a::before{content:'';width:.9rem;height:1px;background:currentColor;transition:width .45s var(--ease)}
+  .rail a:hover{color:var(--iv)}
+  .rail a.on{color:var(--iv)}.rail a.on::before{width:2rem}
+  .rail.paper a{color:var(--paper-ink-2)}.rail.paper a.on{color:var(--pr)}
+}
+
+/* ---------- type ---------- */
+h1,h2,h3{font-family:var(--fd);font-weight:700;letter-spacing:-.03em;line-height:1.02;text-wrap:balance}
+h2{font-size:var(--t-h2);margin-bottom:clamp(1.6rem,3vw,2.6rem);max-width:16ch}
+h3{font-size:var(--t-h3);letter-spacing:-.02em;line-height:1.12;margin-bottom:.8rem}
+h1 em{font-style:italic;color:var(--signal)}
+h2 em{font-style:italic;color:var(--st)}
+p{font-size:var(--t-body);line-height:1.55;max-width:34em;text-wrap:pretty}
+p+p{margin-top:1.15rem}
+.sec{color:var(--ink-2)}
+.q{font-family:var(--fd);font-style:italic;font-weight:400;font-size:var(--t-h3);line-height:1.35;margin-top:clamp(2.4rem,5vw,4rem);max-width:24em;padding-top:1.1rem;border-top:1px solid var(--line-2)}
+.mono{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.1em;text-transform:uppercase;color:var(--st);line-height:1.6}
+sup.f{display:none;font-family:var(--fm);font-size:.75rem;letter-spacing:.04em;color:var(--st);margin-left:.25em;vertical-align:super;line-height:0;font-style:normal;font-weight:400}
+.trace sup.f{display:inline}
+sup.f a{color:inherit;text-decoration:none}sup.f a:hover{text-decoration:underline}
+
+section{position:relative;padding:clamp(5rem,10vw,9rem) var(--gut) clamp(5rem,10vw,9rem) calc(var(--gut) + var(--rail))}
+.wrap{max-width:1080px}
+.rv>.ln{display:block;clip-path:inset(0 -5% 100% -5%);transform:translateY(.28em);transition:clip-path 1.1s var(--ease),transform 1.1s var(--ease)}
+.rv.on>.ln{clip-path:inset(-12% -5% -30% -5%);transform:none}
+
+/* ---------- hero ---------- */
+.hero{min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:clamp(1.5rem,4vw,4rem);padding:7rem var(--gut) clamp(4rem,8vw,6.5rem) calc(var(--gut) + var(--rail))}
+h1{font-size:var(--t-h1);line-height:.94;letter-spacing:-.04em;margin-bottom:clamp(1.4rem,3vw,2.4rem)}
+h1 span{display:block}
+.js h1 span{clip-path:inset(0 -5% 100% -5%);transform:translateY(.3em);transition:clip-path 1.2s var(--ease),transform 1.2s var(--ease)}
+.js h1 span:nth-child(2){transition-delay:.16s}
+.js .in h1 span{clip-path:inset(-12% -5% -30% -5%);transform:none}
+.hero-sub{font-family:var(--fd);font-style:italic;font-weight:400;font-size:var(--t-h3);line-height:1.45;max-width:24em}
+.by{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.03em;line-height:1.7;color:var(--ink-2);margin-top:1.4rem;max-width:34rem}
+.js .hero-sub,.js .by,.js .cu{opacity:0;transition:opacity 1s ease .7s}
+.js .in .hero-sub,.js .in .by,.js .in .cu{opacity:1}
+/* element tile: Cu, from the periodic table. Factual, not decorative chrome. */
+.cu{width:clamp(8.5rem,17vw,13rem);aspect-ratio:1;border:1.5px solid var(--iv);display:grid;grid-template-rows:auto 1fr auto;padding:clamp(.7rem,1.4vw,1rem);font-family:var(--fm);color:var(--iv)}
+.cu .z{font-size:var(--t-data)}
+.cu .s{font-family:var(--fd);font-weight:700;font-size:clamp(3.4rem,7.5vw,5.8rem);letter-spacing:-.04em;line-height:1;align-self:center}
+.cu .n{font-size:var(--t-label);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);line-height:1.5}
+
+/* ---------- course tape (rewind) ---------- */
+.beats{list-style:none;margin:clamp(2rem,4vw,3.2rem) 0;border-top:1px solid var(--line)}
+.beats li{display:grid;grid-template-columns:clamp(5.5rem,11vw,9.5rem) minmax(0,1fr);gap:1rem;align-items:baseline;padding:clamp(1.2rem,2.4vw,2rem) 0;border-bottom:1px solid var(--line)}
+.beats .when{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.12em;text-transform:uppercase;color:var(--st);line-height:1.5}
+.beats .what{font-family:var(--fd);font-size:var(--t-h3);line-height:1.3;letter-spacing:-.02em}
+.beats .what small{display:block;font-family:var(--fb);font-size:var(--t-small);letter-spacing:0;line-height:1.5;color:var(--ink-2);margin-top:.5rem}
+.beats li.turn .what{color:var(--iv)}
+.beats li.turn .when{color:var(--signal-hover)}
+
+/* ---------- findings marker (shared by exam rows, labs, imaging) ---------- */
+.mk{flex:none;width:.72rem;height:.72rem;display:inline-block;border-radius:50%;margin-top:.48em}
+.mk.ab{background:var(--signal)}
+.mk.ok{border:1.5px solid var(--ink-2)}
+.mk.nr{border:1.5px dashed rgba(196,205,212,.55)}
+.legend{display:flex;flex-wrap:wrap;gap:.6rem 1.6rem;font-family:var(--fm);font-size:var(--t-label);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+.legend span{display:inline-flex;align-items:center;gap:.55rem}.legend .mk{margin-top:0}
+
+/* ---------- exam: ROS / PE / MSE ---------- */
+.exam-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1.2rem 2rem;margin:clamp(2rem,4vw,3rem) 0 1.2rem}
+.tabs{display:flex;border-bottom:1px solid var(--line-2);overflow-x:auto;scrollbar-width:none}
+.tabs button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:baseline;gap:.6rem;padding:1rem 1.4rem 1rem 0;margin-right:1.4rem;min-height:48px;font-family:var(--fd);font-size:var(--t-small);color:var(--ink-2);border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap;transition:color .2s,border-color .2s}
+.tabs button .c{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.06em;color:var(--signal-hover)}
+.tabs button[aria-selected=true]{color:var(--iv);border-color:var(--iv)}
+.tabs button:hover{color:var(--iv)}
+.tabs button:focus-visible{outline:2px solid var(--st);outline-offset:-2px}
+.panel{padding-top:.4rem}
+.panel h3{margin:1.6rem 0 .6rem}
+.no-js .panel[hidden]{display:block}
+.rows{list-style:none}
+.rows li{display:grid;grid-template-columns:minmax(7rem,12rem) minmax(0,1fr);gap:.4rem clamp(1rem,3vw,2.5rem);padding:1rem 0;border-bottom:1px solid var(--line)}
+.rows .sys{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.1em;text-transform:uppercase;color:var(--st);padding-top:.3rem;line-height:1.5}
+.rows .fx{display:flex;flex-direction:column;gap:.5rem}
+.fd{display:flex;gap:.75rem;font-size:var(--t-small);line-height:1.45}
+.fd.ab{color:var(--signal-hover)}
+.fd.ok{color:var(--iv)}
+.fd.nr{color:var(--ink-2);font-style:italic}
+.fd .after{display:none}
+.post .fd .before{display:none}.post .fd .after{display:inline}
+.fd .chg{font-family:var(--fm);font-style:normal;font-size:var(--t-label);letter-spacing:.08em;text-transform:uppercase;color:var(--st);margin-left:.4rem;white-space:nowrap}
+.post .fd.flip{color:var(--iv)}.post .fd.flip .mk{background:none;border:1.5px solid var(--ink-2)}
+
+/* lorazepam switch */
+.lzp{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.lzp button{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:.9rem;min-height:48px;padding:.55rem 1.1rem .55rem .6rem;border:1px solid var(--line-2);border-radius:999px;font-family:var(--fm);font-size:var(--t-label);letter-spacing:.1em;text-transform:uppercase;color:var(--iv);transition:border-color .2s}
+.lzp button:hover{border-color:var(--iv)}
+.lzp button:focus-visible{outline:2px solid var(--st);outline-offset:3px}
+.lzp .track{width:2.8rem;height:1.5rem;border-radius:999px;background:rgba(245,240,232,.14);position:relative;transition:background .3s}
+.lzp .track::after{content:'';position:absolute;top:.2rem;left:.2rem;width:1.1rem;height:1.1rem;border-radius:50%;background:var(--iv);transition:transform .35s var(--ease)}
+.lzp button[aria-pressed=true] .track{background:var(--st)}
+.lzp button[aria-pressed=true] .track::after{transform:translateX(1.3rem)}
+.lzp .state{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+
+/* ---------- pause / differential ---------- */
+.pause{background:var(--pr)}
+.pause .mono,.pause sup.f{color:var(--sa)}
+.ddx{margin-top:clamp(2rem,4vw,3.2rem);border-top:1px solid var(--line-2)}
+.ddx-item{border-bottom:1px solid var(--line-2)}
+.ddx-item button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:2.6rem 1fr auto;gap:1rem;align-items:baseline;padding:clamp(1.05rem,2vw,1.5rem) 0;font-family:var(--fd);font-size:var(--t-h3);letter-spacing:-.015em;line-height:1.2;color:var(--iv)}
+.ddx-item button:focus-visible{outline:2px solid var(--sa);outline-offset:3px}
+.ddx-item button .n{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.12em;color:var(--sa)}
+.ddx-item button .t{transition:transform .45s var(--ease)}
+.ddx-item button .pm{position:relative;width:1rem;height:1rem;align-self:center;color:var(--sa);transition:transform .45s var(--ease)}
+.ddx-item button .pm::before,.ddx-item button .pm::after{content:'';position:absolute;left:0;right:0;top:50%;height:1.5px;margin-top:-.75px;background:currentColor}
+.ddx-item button .pm::after{transform:rotate(90deg)}
+.ddx-item button[aria-expanded=true] .pm{transform:rotate(45deg)}
+@media(hover:hover){.ddx-item button:hover .t{transform:translateX(.35rem)}}
+.ddx-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.2,.7,.2,1)}
+.ddx-body>div{overflow:hidden;visibility:hidden;transition:visibility .45s}
+.ddx-item.open .ddx-body{grid-template-rows:1fr}
+.ddx-item.open .ddx-body>div{visibility:visible}
+.ddx-cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1rem,3vw,3rem);padding:0 0 clamp(1.3rem,2.4vw,2rem) 3.6rem}
+.ddx-cols h3{font-family:var(--fm);font-weight:400;font-size:var(--t-label);letter-spacing:.14em;text-transform:uppercase;color:var(--sa);margin-bottom:.5rem}
+.ddx-cols p{font-size:var(--t-small);line-height:1.5}
+
+/* ---------- labs on a shared ×ULN axis ---------- */
+.labs{margin:clamp(2rem,4vw,3rem) 0}
+.lab-head,.lab{display:grid;grid-template-columns:minmax(9rem,13rem) minmax(7.5rem,9rem) minmax(0,1fr);gap:0 clamp(.8rem,2vw,1.8rem);align-items:center}
+.lab-head{padding-bottom:.6rem;border-bottom:1px solid var(--line-2)}
+.lab-head .mono{font-size:.75rem}
+.axis-ticks{position:relative;height:1.2rem}
+.axis-ticks span{position:absolute;transform:translateX(-50%);font-family:var(--fm);font-size:.75rem;color:var(--ink-2);top:0}
+.lab{padding:1rem 0;border-bottom:1px solid var(--line)}
+.lab .nm{font-family:var(--fd);font-size:var(--t-small);line-height:1.25}
+.lab .nm small{display:block;font-family:var(--fm);font-size:.75rem;letter-spacing:.02em;color:var(--ink-2);margin-top:.25rem}
+.lab .val{font-family:var(--fm);font-size:var(--t-data);font-weight:500;font-variant-numeric:tabular-nums;display:flex;align-items:baseline;gap:.5rem;flex-wrap:wrap}
+.lab .val.hi,.lab .val.lo{color:var(--signal-hover)}
+.lab .val .u{font-weight:400;font-size:.75rem;color:var(--ink-2)}
+.flag{display:inline-grid;place-items:center;min-width:1.5rem;height:1.5rem;padding:0 .3rem;border:1.5px solid var(--signal);color:var(--signal-hover);font-family:var(--fm);font-weight:500;font-size:.78rem;line-height:1}
+.bar{position:relative;height:2.2rem}
+.bar .track{position:absolute;left:0;right:0;top:50%;height:1px;background:var(--line-2)}
+.bar .norm{position:absolute;top:calc(50% - .55rem);height:1.1rem;background:rgba(102,155,188,.28);border-left:1px solid var(--st);border-right:1px solid var(--st)}
+.bar .norm.soft{background:repeating-linear-gradient(90deg,rgba(102,155,188,.28) 0 2px,transparent 2px 5px);border-left:none}
+.bar .grid{position:absolute;top:15%;bottom:15%;width:1px;background:rgba(245,240,232,.08)}
+.bar .dot{position:absolute;top:50%;width:.95rem;height:.95rem;margin:-.475rem 0 0 -.475rem;border-radius:50%;background:var(--signal);box-shadow:0 0 0 3px var(--space)}
+.bar .ghost{position:absolute;top:50%;width:.8rem;height:.8rem;margin:-.4rem 0 0 -.4rem;border-radius:50%;border:1.5px solid var(--ink-2);background:var(--space)}
+.bar .x{position:absolute;top:-.15rem;font-family:var(--fm);font-size:.75rem;color:var(--signal-hover);white-space:nowrap;transform:translateX(-50%)}
+.bar .x.r{transform:translateX(calc(-100% + .4rem))}.bar .x.l{transform:translateX(-.4rem)}
+.lab-note{display:flex;flex-wrap:wrap;gap:.5rem 1.6rem;margin-top:1rem;font-family:var(--fm);font-size:.75rem;letter-spacing:.04em;color:var(--ink-2);line-height:1.6}
+.lab-note span{display:inline-flex;align-items:center;gap:.5rem}
+.lab-note .sw{display:inline-block;width:1.4rem;height:.7rem;background:rgba(102,155,188,.28);border-left:1px solid var(--st);border-right:1px solid var(--st)}
+.lab-note .g{display:inline-block;width:.7rem;height:.7rem;border-radius:50%;border:1.5px solid var(--ink-2)}
+.lab-note .d{display:inline-block;width:.75rem;height:.75rem;border-radius:50%;background:var(--signal)}
+.lab.text .txt{grid-column:2 / -1;font-size:var(--t-small);line-height:1.45;display:flex;gap:.75rem}
+.lab.text .txt.ab{color:var(--signal-hover)}
+
+/* ---------- figures (one component for every image) ---------- */
+.figs{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.5rem);margin:clamp(2.4rem,5vw,4rem) 0}
+.figs.one{grid-template-columns:minmax(0,26rem)}
+figure{border:1px solid var(--line-2);display:flex;flex-direction:column;min-width:0}
+figure .art{aspect-ratio:4/3;display:grid;place-items:center;background:#00070f;overflow:hidden}
+figure .art svg,figure .art img{width:100%;height:100%;object-fit:contain;display:block}
+figure .art img{object-fit:cover}
+figcaption{padding:1rem 1.1rem 1.2rem;border-top:1px solid var(--line-2);display:flex;flex-direction:column;gap:.55rem}
+figcaption .t{font-family:var(--fd);font-size:var(--t-small);line-height:1.35}
+figcaption .t .fd{font-family:var(--fb)}
+figcaption .k{font-family:var(--fm);font-size:.75rem;letter-spacing:.02em;line-height:1.6;color:var(--ink-2)}
+figcaption .k b{font-weight:500;color:var(--iv);text-transform:uppercase;letter-spacing:.1em}
+.svgt{font-family:var(--fm);font-size:13px;letter-spacing:.08em;fill:#C4CDD4;text-transform:uppercase}
+
+/* ---------- reveal ---------- */
+.reveal{min-height:100svh;display:flex;align-items:center;background:radial-gradient(120% 80% at 80% 20%,#062238 0%,var(--space) 60%)}
+.reveal h2{font-size:clamp(3rem,10vw,8.4rem);line-height:.92;max-width:none}
+.reveal h2 span{display:block;overflow:hidden;padding-bottom:.08em}
+.reveal h2 span b{display:block;font-weight:700}
+.js .reveal h2 span b{transform:translateY(135%);transition:transform 1.2s var(--ease)}
+.reveal h2 span:nth-child(2) b{font-style:italic;color:var(--signal)}
+.js .reveal h2 span:nth-child(2) b{transition-delay:.45s}
+.js .reveal h2.on span b{transform:none}
+.criteria{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line-2);margin-top:clamp(2rem,4vw,3rem)}
+.criteria li{padding:1.1rem 1.1rem 1.2rem 0;border-bottom:1px solid var(--line-2);font-size:var(--t-small);line-height:1.4;display:flex;gap:.7rem}
+.criteria-total{display:flex;align-items:baseline;gap:1rem;margin-top:1.4rem;flex-wrap:wrap}
+.criteria-total .nocap{text-transform:none;letter-spacing:.02em}
+.criteria-total b{font-family:var(--fm);font-weight:500;font-size:var(--t-h3);font-variant-numeric:tabular-nums}
+
+/* ---------- mechanism (the page's one authored scroll moment) ---------- */
+.mech{padding:0;height:330svh}
+.mech-stick{position:sticky;top:0;height:100svh;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(1.5rem,3.5vw,4rem);align-items:center;padding:5rem var(--gut) 1.5rem calc(var(--gut) + var(--rail));overflow:hidden}
+.mech svg{width:100%;height:auto;max-height:calc(100svh - 7rem);display:block}
+.steps{position:relative;min-height:24rem}
+.step{position:absolute;inset:0;opacity:0;transform:translateY(16px);transition:opacity .6s var(--ease),transform .6s var(--ease);pointer-events:none}
+.step.on{opacity:1;transform:none;pointer-events:auto}
+.pips{display:flex;gap:.4rem;margin-bottom:1.2rem}.pips i{width:2.2rem;height:2px;background:rgba(245,240,232,.2)}.pips i.on{background:var(--iv)}
+.step p{font-size:var(--t-small)}
+.step .mono{margin-top:1.3rem;display:block}
+.m-g{transition:opacity .6s var(--ease)}
+.cuP{transition:transform 1s var(--ease),opacity .6s}
+
+/* ---------- twist: pedigree ---------- */
+.ped{margin:clamp(2rem,4vw,3rem) 0;max-width:62rem}
+.ped svg{width:100%;height:auto;display:block}
+.ped .k{display:flex;flex-wrap:wrap;gap:.5rem 1.6rem;margin-top:1rem;font-family:var(--fm);font-size:.75rem;letter-spacing:.04em;color:var(--ink-2)}
+.big{font-family:var(--fd);font-size:var(--t-h2);font-weight:700;letter-spacing:-.03em;line-height:1.02;max-width:16ch;margin:clamp(3rem,6vw,5rem) 0 1.4rem;text-wrap:balance}
+.big em{font-style:italic;color:var(--st)}
+
+/* ---------- paper sections ---------- */
+.paper{background:var(--iv);color:var(--pr)}
+.paper .sec{color:var(--paper-ink-2)}
+.paper h2 em{color:var(--pr)}
+.paper .mono{color:var(--paper-ink-2)}
+.paper sup.f{color:var(--pr)}
+.paper ::selection{background:var(--signal-paper);color:var(--iv)}
+.ledger{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:clamp(2.2rem,4.5vw,4rem) 0;border-top:2px solid var(--pr)}
+.ledger li{padding:1.2rem 1.6rem 1.4rem 0;display:flex;flex-direction:column;gap:.6rem}
+.ledger b{font-family:var(--fm);font-weight:500;font-size:var(--t-data);letter-spacing:.06em;text-transform:uppercase;color:var(--signal-paper)}
+.ledger b.n{color:var(--pr)}
+.ledger span{font-size:var(--t-small);line-height:1.45}
+.points{list-style:none;counter-reset:pt;margin-top:clamp(2rem,4vw,3rem);border-top:1px solid rgba(0,48,73,.25)}
+.points li{counter-increment:pt;display:grid;grid-template-columns:clamp(2.6rem,6vw,5rem) minmax(0,1fr);gap:1rem;padding:clamp(1.4rem,2.6vw,2.2rem) 0;border-bottom:1px solid rgba(0,48,73,.25)}
+.points li::before{content:counter(pt);font-family:var(--fm);font-size:var(--t-data);color:var(--signal-paper);padding-top:.3rem}
+.points p{font-size:var(--t-small)}
+.teach{padding-top:0}
+
+/* ---------- footer ---------- */
+footer{background:#00060d;padding:clamp(3rem,6vw,5rem) var(--gut) 2.5rem calc(var(--gut) + var(--rail))}
+footer h2{font-family:var(--fm);font-weight:400;font-size:var(--t-label);letter-spacing:.16em;text-transform:uppercase;color:var(--st);margin-bottom:1rem;line-height:1.5;max-width:none}
+footer p{font-size:var(--t-small);line-height:1.6;color:var(--ink-2);max-width:46em}
+footer p+p{margin-top:1rem}
+footer .disc{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.02em;line-height:1.75;color:var(--iv);border:1px solid var(--line-2);padding:1rem 1.2rem;margin:2rem 0;max-width:48rem}
+footer .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;align-items:center;margin-top:2.5rem;font-family:var(--fm);font-size:var(--t-label);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2)}
+footer a{transition:color .2s}footer a:hover{color:var(--signal-hover)}
+.facts{margin:2rem 0 0;max-width:48rem;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:44px;padding:.9rem 0;font-family:var(--fm);font-size:var(--t-label);letter-spacing:.1em;text-transform:uppercase;color:var(--iv)}
+.facts summary::-webkit-details-marker{display:none}
+.facts summary span{color:var(--st);letter-spacing:.04em;text-transform:none}
+.facts summary::after{content:'+';font-size:1.1rem;color:var(--sa);transition:transform .3s var(--ease)}
+.facts[open] summary::after{transform:rotate(45deg)}
+.facts-body{padding:0 0 1.6rem}
+.facts h3{font-family:var(--fm);font-weight:400;font-size:var(--t-label);letter-spacing:.14em;text-transform:uppercase;color:var(--sa);margin:1.6rem 0 .6rem;line-height:1.4}
+.facts dl div{display:grid;grid-template-columns:3.2rem minmax(0,1fr);gap:.8rem;padding:.55rem 0;border-top:1px solid rgba(245,240,232,.1);scroll-margin-top:5rem}
+.facts dl div:target{background:rgba(224,38,58,.14)}
+.facts dt{font-family:var(--fm);font-size:var(--t-label);color:var(--st);padding-top:.15rem}
+.facts dd{font-size:1.06rem;line-height:1.5;color:var(--ink-2)}
+#traceBtn{background:none;border:1px solid var(--line-2);color:var(--iv);font-family:var(--fm);font-size:var(--t-label);letter-spacing:.14em;text-transform:uppercase;padding:.8rem 1.1rem;min-height:44px;transition:border-color .2s,color .2s;cursor:pointer}
+#traceBtn:hover,#traceBtn[aria-pressed=true]{border-color:var(--signal-hover);color:var(--signal-hover)}
+
+/* ---------- responsive ---------- */
+@media(max-width:1179px){.nch{display:block}}
+@media(max-width:1024px){.nlinks{display:none}.hamburger{display:flex}
+  .mech-stick{grid-template-columns:1fr;grid-template-rows:auto 1fr;align-items:start;padding-top:4.6rem;gap:1rem}
+  .mech svg{max-height:48svh}
+  .steps{min-height:0;height:100%;max-width:38rem}
+  .criteria{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .hero{grid-template-columns:1fr;align-items:end}
+  .cu{order:-1;width:7.5rem}
+  .rows li{grid-template-columns:1fr;gap:.35rem}
+  .rows .sys{padding-top:0}
+  .lab-head{display:none}
+  .lab{grid-template-columns:minmax(0,1fr) auto;row-gap:.5rem}
+  .lab .bar{grid-column:1 / -1}
+  .lab.text .txt{grid-column:1 / -1}
+  .figs{grid-template-columns:1fr}
+  .ddx-cols{grid-template-columns:1fr;padding-left:0}
+  .ddx-item button{grid-template-columns:2rem 1fr auto}
+  .ledger{grid-template-columns:1fr}.ledger li{border-bottom:1px solid rgba(0,48,73,.2)}
+  .criteria{grid-template-columns:1fr}
+  .beats li{grid-template-columns:1fr;gap:.4rem}
+  .svgt{font-size:17px}
+}
+@media(max-height:560px){
+  .mech{height:auto}
+  .mech-stick{position:static;height:auto;overflow:visible;padding-bottom:4rem}
+  .steps{height:auto}
+  .step{position:static;opacity:1;transform:none;pointer-events:auto;margin-bottom:2rem}
+}
+@media(prefers-reduced-motion:reduce){
+  .rv>.ln,.js h1 span{clip-path:none;transform:none;transition:none}
+  .js .hero-sub,.js .by,.js .cu{opacity:1;transition:none}
+  .js .reveal h2 span b{transform:none;transition:none}
+  .step,.m-g,.cuP,.ddx-body,.ddx-body>div,.ddx-item button .t,.ddx-item button .pm,.lzp .track,.lzp .track::after,.tabs button{transition:none}
+}
+/* newsletter signup (Interictal): hidden until a provider is connected, same as case 01 */
+.signup{border-top:1px solid var(--line)}
+.signup .flabel{display:block;font-family:var(--fm);font-size:var(--t-label);letter-spacing:.12em;text-transform:uppercase;color:var(--st);margin-top:2rem}
+.signup form{display:flex;margin-top:.2rem;max-width:36rem;border-bottom:1px solid var(--iv)}
+.signup form:focus-within{border-color:var(--signal)}
+.signup input{flex:1;min-width:0;background:none;border:none;color:var(--iv);font-family:var(--fm);font-size:1rem;padding:1rem 0;outline:none}
+.signup input::placeholder{color:var(--ink-2)}
+.signup button{background:none;border:none;color:var(--iv);font-family:var(--fm);font-size:var(--t-label);letter-spacing:.14em;text-transform:uppercase;padding:1rem 0 1rem 1.2rem;min-height:44px}
+.signup button:hover{color:var(--signal-hover)}
+/* temporary site gate (site pattern; remove with the rest of the site's gates) */
+#gate{position:fixed;inset:0;background:var(--space);z-index:10000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2rem;transition:opacity .6s,visibility .6s}
+#gate.gone{opacity:0;visibility:hidden;pointer-events:none}
+#gate-logo{font-family:var(--fd);font-size:clamp(2.4rem,6vw,4rem);font-weight:700;color:var(--iv);letter-spacing:-.04em}#gate-logo span{color:var(--signal)}
+#gate-sub{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.18em;text-transform:uppercase;color:var(--st)}
+#gate-form{display:flex;flex-direction:column;align-items:center;gap:1rem;margin-top:1rem}
+#gate-input{background:transparent;border:none;border-bottom:1px solid var(--line-2);padding:.6rem 0;font-family:var(--fm);font-size:1rem;letter-spacing:.14em;color:var(--iv);text-align:center;width:220px;outline:none}#gate-input:focus{border-color:var(--signal)}
+#gate-btn{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.2em;text-transform:uppercase;color:var(--iv);background:none;border:1px solid var(--line-2);padding:.8rem 1.6rem;min-height:44px}#gate-btn:hover{border-color:var(--signal);color:var(--signal-hover)}
+#gate-err{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.1em;color:var(--signal-hover);opacity:0;transition:opacity .3s}#gate-err.show{opacity:1}
+</style>
+<script src="/assets/theme.js"></script>
+<link rel="stylesheet" href="/assets/system.css">
+</head>
+<body>
+<div id="gate" role="dialog" aria-modal="true" aria-label="Mot de passe requis">
+  <div id="gate-logo">E<span>C</span></div>
+  <div id="gate-sub">Aperçu privé</div>
+  <div id="gate-form">
+    <label for="gate-input" class="vh">Mot de passe</label>
+    <input id="gate-input" type="password" placeholder="mot de passe" autocomplete="off">
+    <button id="gate-btn" type="button">Entrer</button>
+    <div id="gate-err" role="alert">Incorrect</div>
+  </div>
+</div>
+<a class="skip" href="#crisis">Aller au cas</a>
+<div id="prog" aria-hidden="true"></div>
+<div id="cur" aria-hidden="true"></div><div id="curR" aria-hidden="true"></div>
+
+<nav id="nav" aria-label="Site">
+  <a href="/" class="nlogo">Elliot Crooks</a>
+  <span class="nch" id="nch" aria-hidden="true"></span>
+  <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
+  <ul class="nlinks">
+    <li><a href="/cases/">Cases</a></li>
+    <li><a href="/about.html">About</a></li>
+    <li><a href="/research.html">Research</a></li>
+    <li><a href="/writing.html">Writing</a></li>
+    <li><a href="/contact.html">Contact</a></li>
+    <li><a href="/reads.html">Reads</a></li>
+    <li><a href="/fr/cases/" class="cur" aria-current="page">Français</a></li>
+  </ul>
+</nav>
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Menu">
+  <a href="/cases/">Cases</a><a href="/about.html">About</a><a href="/research.html">Research</a><a href="/writing.html">Writing</a><a href="/contact.html">Contact</a><a href="/reads.html">Reads</a><a href="/fr/cases/" aria-current="page">Français</a>
+  </div>
+
+<div class="rail" id="rail" aria-label="Chapitres" role="navigation">
+  <ol>
+    <li><a href="#crisis">Présentation</a></li>
+    <li><a href="#rewind">Histoire</a></li>
+    <li><a href="#exam">Examen</a></li>
+    <li><a href="#pause">Diagnostic différentiel</a></li>
+    <li><a href="#workup">Bilan</a></li>
+    <li><a href="#syndrome">Syndrome</a></li>
+    <li><a href="#reveal">Diagnostic</a></li>
+    <li><a href="#imaging">Imagerie</a></li>
+    <li><a href="#mechanism">Mécanisme</a></li>
+    <li><a href="#twist">Antécédents familiaux</a></li>
+    <li><a href="#outcome">Évolution</a></li>
+  </ol>
+</div>
+
+<main>
+<header class="hero" id="top">
+  <div>
+    <h1><span>Psychose, catatonie</span><span>et bilan hépatique anormal</span></h1>
+    <p class="hero-sub">Un homme suivi pour un délire de persécution cesse de manger et presque de parler.<sup class="f">F7 F17</sup> Son bilan hépatique était anormal depuis des mois.<sup class="f">F19</sup></p>
+    <p class="by">Folie Lucide, cas 02. Raconté par <a href="/about.html">Elliot Crooks, MD, PhD</a>, interne en psychiatrie, d'après <a href="#source">un cas clinique publié en accès libre</a>. <a href="/cases/02-wilson-catatonia/" hreflang="en" lang="en">Read in English</a></p>
+  </div>
+  <div class="cu" role="img" aria-label="Case du tableau périodique pour le cuivre : numéro atomique 29, symbole Cu">
+    <span class="z">29</span><span class="s">Cu</span><span class="n">Cuivre</span>
+  </div>
+</header>
+
+<section id="crisis" data-ch>
+  <div class="wrap">
+    <h2 class="rv">Présentation</h2>
+    <p>Un homme de 48 ans est amené aux urgences d'un grand hôpital urbain.<sup class="f">F1 F7</sup> Depuis deux jours, il mange à peine, dort mal et se sent faible de partout. Il ne parle presque plus à sa famille.<sup class="f">F7</sup></p>
+    <p class="sec">Il est hospitalisé en médecine interne. Le deuxième jour, l'équipe demande l'avis de la psychiatrie de liaison, avec une question : est-il déprimé ?<sup class="f">F8</sup></p>
+    <p class="sec">Il répond à peine. C'est sa famille qui raconte l'histoire.<sup class="f">F9</sup></p>
+    <p class="q">On demande s'il est déprimé. Qu'est-ce qui peut, à part la dépression, rendre un homme presque mutique et lui faire refuser de manger ?</p>
+  </div>
+</section>
+
+<section id="rewind" data-ch>
+  <div class="wrap">
+    <h2 class="rv">Histoire de la maladie</h2>
+    <p>Il est diplômé de l'université et vit dans une ville d'Amérique du Sud. Jusqu'à 45 ans, il n'a aucun antécédent, ni somatique ni psychiatrique.<sup class="f">F2 F3 F6</sup></p>
+    <ol class="beats">
+      <li><span class="when">45 ans</span><span class="what">Fatigué. Ralenti. Du mal à penser.<small>Il perd 9 kg en trois mois sans le vouloir. Sa femme remarque chez lui une méfiance diffuse envers son milieu de travail.<sup class="f">F10 F11</sup></small></span></li>
+      <li class="turn"><span class="when">Premier bilan</span><span class="what">Le fer est trop haut. Une hémochromatose ?<small>Le test génétique revient négatif. L'imagerie montre des hémangiomes hépatiques, et la biopsie est jugée trop risquée. Il s'améliore en partie sans traitement, et personne ne cherche plus loin.<sup class="f">F12 F13 F14 F15</sup></small></span></li>
+      <li><span class="when">Les 2 ans suivants</span><span class="what">Méfiant. Sur la réserve. Anxieux.<small>La famille émigre aux États-Unis.<sup class="f">F16 F3</sup></small></span></li>
+      <li><span class="when">4 mois aux États-Unis</span><span class="what">Un délire de persécution.<small>Un proche sabote son travail. Une agence de renseignement écoute son téléphone et prépare son arrestation. On met des colorants dans sa nourriture pour le suivre à la trace, alors il refuse parfois de manger. La police de l'immigration va l'arrêter, bien que ses papiers soient en règle.<sup class="f">F17</sup></small></span></li>
+      <li class="turn"><span class="when">Diagnostic au centre</span><span class="what">Trouble psychotique non spécifié.<small>Un centre de santé mentale de proximité pose le diagnostic. Le bilan hépatique fait à la même consultation est anormal.<sup class="f">F18 F19</sup></small></span></li>
+      <li class="turn"><span class="when">Traitement</span><span class="what">Olanzapine, 5 mg par jour.<small>Le délire s'atténue, en partie. Puis surviennent un laryngospasme, des dystonies des membres et une rigidité de tout le corps. L'olanzapine est arrêtée.<sup class="f">F20 F21</sup> Quelques mois plus tard, il arrive aux urgences.<sup class="f">F22</sup></small></span></li>
+    </ol>
+    <p class="q">Un bilan hépatique anormal dans un centre de psychiatrie. Une réaction violente à une petite dose d'antipsychotique. Coïncidence, ou une seule et même maladie ?</p>
+  </div>
+</section>
+
+<section id="exam" data-ch>
+  <div class="wrap">
+    <h2 class="rv">Examen</h2>
+    <p>L'examen de la psychiatrie de liaison, tel que l'article le rapporte. Tout ce qui est décrit figure ici. Ce qui manque est signalé, jamais complété.</p>
+    <div class="exam-top">
+      <div class="legend" aria-label="Légende">
+        <span><i class="mk ab"></i>Anormal</span>
+        <span><i class="mk ok"></i>Normal ou nié</span>
+        <span><i class="mk nr"></i>Non rapporté</span>
+      </div>
+      <div class="lzp">
+        <button type="button" id="lzpBtn" aria-pressed="false" aria-describedby="lzpState"><span class="track" aria-hidden="true"></span>Lorazépam 1 mg IV</button>
+        <span class="state" id="lzpState" aria-live="polite">Avant l'injection</span>
+      </div>
+    </div>
+
+    <div class="exam" id="examBox">
+      <div class="tabs" role="tablist" aria-label="Parties de l'examen">
+        <button role="tab" id="t-mse" aria-controls="p-mse" aria-selected="true">État mental <span class="c" data-count="p-mse"></span></button>
+        <button role="tab" id="t-pe" aria-controls="p-pe" aria-selected="false" tabindex="-1">Examen somatique <span class="c" data-count="p-pe"></span></button>
+        <button role="tab" id="t-ros" aria-controls="p-ros" aria-selected="false" tabindex="-1">Interrogatoire <span class="c" data-count="p-ros"></span></button>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-mse" aria-labelledby="t-mse" tabindex="0">
+        <ul class="rows">
+          <li><span class="sys">Présentation</span><div class="fx"><span class="fd ok"><i class="mk ok"></i><span>Paraît son âge. Tenue correcte.<sup class="f">F25</sup></span></span></div></li>
+          <li><span class="sys">Vigilance</span><div class="fx"><span class="fd ok"><i class="mk ok"></i><span>Éveillé.<sup class="f">F24</sup></span></span></div></li>
+          <li><span class="sys">Comportement</span><div class="fx">
+            <span class="fd ab flip"><i class="mk ab"></i><span><span class="before">Immobile, d'une immobilité anormale. Contact très bref.<sup class="f">F26</sup></span><span class="after">Bouge spontanément. Boit et mange sans difficulté.<sup class="f">F33 F34</sup><span class="chg">modifié</span></span></span></span>
+            <span class="fd ab"><i class="mk ab"></i><span>Contact visuel pauvre. Clignements rares. Négativisme. Ambitendance. Maintien de postures.<sup class="f">F31</sup><span class="after chg">non redécrit</span></span></span>
+          </div></li>
+          <li><span class="sys">Discours</span><div class="fx"><span class="fd ab"><i class="mk ab"></i><span><span class="before">Quasi-mutisme : moins de 20 mots en 5 minutes, réponses d'un seul mot.<sup class="f">F28</sup></span><span class="after">Voix basse et faible, mais phrases complètes et adaptées.<sup class="f">F34</sup><span class="chg">modifié</span></span></span></span></div></li>
+          <li><span class="sys">Humeur</span><div class="fx"><span class="fd ok"><i class="mk ok"></i><span>Nie toute tristesse.<sup class="f">F29</sup></span></span></div></li>
+          <li><span class="sys">Affect</span><div class="fx"><span class="fd ab"><i class="mk ab"></i><span>Émoussé.<sup class="f">F29</sup></span></span></div></li>
+          <li><span class="sys">Cours de la pensée</span><div class="fx"><span class="fd nr"><i class="mk nr"></i><span>Non rapporté.<sup class="f">N4</sup></span></span></div></li>
+          <li><span class="sys">Contenu de la pensée, perceptions</span><div class="fx"><span class="fd ok"><i class="mk ok"></i><span>Aucun comportement psychotique observé à cet examen.<sup class="f">F30</sup></span></span><span class="fd nr"><i class="mk nr"></i><span>La persistance du délire antérieur n'est pas rapportée.</span></span></div></li>
+          <li><span class="sys">Orientation</span><div class="fx"><span class="fd ok"><i class="mk ok"></i><span>Orienté dans le temps, l'espace et quant à sa personne.<sup class="f">F24</sup></span></span></div></li>
+          <li><span class="sys">Insight, jugement</span><div class="fx"><span class="fd nr"><i class="mk nr"></i><span>Non rapportés.<sup class="f">N4</sup></span></span></div></li>
+          <li><span class="sys">Conclusion</span><div class="fx"><span class="fd ab"><i class="mk ab"></i><span>Catatonie : critères du DSM-5-TR remplis, avec plus de trois signes. Aucun score d'échelle n'a été noté.<sup class="f">F32</sup></span></span></div></li>
+        </ul>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-pe" aria-labelledby="t-pe" tabindex="0" hidden>
+        <ul class="rows">
+          <li><span class="sys">Constantes</span><div class="fx"><span class="fd ab flip"><i class="mk ab"></i><span><span class="before">Tachycardie. L'article ne donne aucun chiffre.<sup class="f">F31 N2</sup></span><span class="after">Plus d'anomalie neurovégétative.<sup class="f">F33</sup><span class="chg">modifié</span></span></span></span></div></li>
+          <li><span class="sys">Peau</span><div class="fx"><span class="fd ab"><i class="mk ab"></i><span>Ictère.<sup class="f">F23</sup></span></span></div></li>
+          <li><span class="sys">Yeux</span><div class="fx"><span class="fd ab"><i class="mk ab"></i><span>Ictère conjonctival.<sup class="f">F23</sup></span></span><span class="fd ok"><i class="mk ok"></i><span>Pas d'anneau de Kayser-Fleischer à l'examen ophtalmologique.<sup class="f">F39</sup></span></span></div></li>
+          <li><span class="sys">Abdomen</span><div class="fx"><span class="fd nr"><i class="mk nr"></i><span>Non rapporté.<sup class="f">N3</sup></span></span></div></li>
+          <li><span class="sys">Membres</span><div class="fx"><span class="fd ab"><i class="mk ab"></i><span>Œdèmes des membres inférieurs.<sup class="f">F23</sup></span></span></div></li>
+          <li><span class="sys">Neurologique</span><div class="fx">
+            <span class="fd ok"><i class="mk ok"></i><span>Pas de signe de focalisation.<sup class="f">F27</sup></span></span>
+            <span class="fd ab flip"><i class="mk ab"></i><span><span class="before">Opposition aux mouvements passifs (gegenhalten).<sup class="f">F31</sup></span><span class="after">Plus de rigidité.<sup class="f">F33</sup><span class="chg">modifié</span></span></span></span>
+          </div></li>
+        </ul>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-ros" aria-labelledby="t-ros" tabindex="0" hidden>
+        <ul class="rows">
+          <li><span class="sys">Source</span><div class="fx"><span class="fd ok"><i class="mk ok"></i><span>Surtout sa famille. Lui parle très peu.<sup class="f">F9</sup></span></span></div></li>
+          <li><span class="sys">État général</span><div class="fx"><span class="fd ab"><i class="mk ab"></i><span>Faiblesse généralisée depuis deux jours.<sup class="f">F7</sup></span></span></div></li>
+          <li><span class="sys">Alimentation</span><div class="fx"><span class="fd ab"><i class="mk ab"></i><span>Il mange beaucoup moins depuis deux jours.<sup class="f">F7</sup></span></span></div></li>
+          <li><span class="sys">Sommeil</span><div class="fx"><span class="fd ab"><i class="mk ab"></i><span>Mauvais.<sup class="f">F7</sup></span></span></div></li>
+          <li><span class="sys">Psychiatrique</span><div class="fx"><span class="fd ab"><i class="mk ab"></i><span>Parle beaucoup moins à sa famille.<sup class="f">F7</sup></span></span><span class="fd ok"><i class="mk ok"></i><span>Nie les symptômes dépressifs.<sup class="f">F29</sup></span></span></div></li>
+          <li><span class="sys">Tout le reste</span><div class="fx"><span class="fd nr"><i class="mk nr"></i><span>Yeux, peau, cardiovasculaire, respiratoire, digestif, urinaire, locomoteur, saignements : non rapporté.</span></span></div></li>
+        </ul>
+      </div>
+    </div>
+    <p class="q">Cinq minutes après le lorazépam, il bouge et parle en phrases.<sup class="f">F33 F34</sup> Basculez l'interrupteur ci-dessus pour voir ce qui a changé. C'est donc une catatonie. Mais une catatonie due à quoi ?</p>
+  </div>
+</section>
+
+<section id="pause" class="pause" data-ch>
+  <div class="wrap">
+    <h2 class="rv">Diagnostic différentiel</h2>
+    <p>Classez les hypothèses avant d'ouvrir quoi que ce soit. Puis confrontez chacune à ce que vous savez.</p>
+    <div class="ddx">
+      <div class="ddx-item">
+        <button type="button" aria-expanded="false" aria-controls="dx1"><span class="n">A</span><span class="t">Trouble psychotique primaire, compliqué de catatonie</span><span class="pm" aria-hidden="true"></span></button>
+        <div class="ddx-body" id="dx1"><div><div class="ddx-cols">
+          <div><h3>Pour</h3><p>Un délire de persécution, un diagnostic posé au centre, une réponse partielle à l'olanzapine.<sup class="f">F17 F18 F20</sup></p></div>
+          <div><h3>Contre</h3><p>Aucun antécédent avant 45 ans.<sup class="f">F6</sup> Un bilan hépatique anormal à deux reprises, puis un ictère.<sup class="f">F19 F35 F23</sup> Une dystonie sévère sous 5 mg.<sup class="f">F21</sup></p></div>
+        </div></div></div>
+      </div>
+      <div class="ddx-item">
+        <button type="button" aria-expanded="false" aria-controls="dx2"><span class="n">B</span><span class="t">Dépression avec catatonie</span><span class="pm" aria-hidden="true"></span></button>
+        <div class="ddx-body" id="dx2"><div><div class="ddx-cols">
+          <div><h3>Pour</h3><p>C'était la question posée à la psychiatrie.<sup class="f">F8</sup> Mauvais sommeil, apports réduits, affect émoussé.<sup class="f">F7 F29</sup></p></div>
+          <div><h3>Contre</h3><p>Il nie être déprimé.<sup class="f">F29</sup> Et le foie reste inexpliqué.<sup class="f">F23 F35</sup></p></div>
+        </div></div></div>
+      </div>
+      <div class="ddx-item">
+        <button type="button" aria-expanded="false" aria-controls="dx3"><span class="n">C</span><span class="t">Un effet indésirable de l'antipsychotique</span><span class="pm" aria-hidden="true"></span></button>
+        <div class="ddx-body" id="dx3"><div><div class="ddx-cols">
+          <div><h3>Pour</h3><p>Il a déjà très mal réagi à l'olanzapine.<sup class="f">F21</sup> Aujourd'hui : opposition aux mouvements passifs et tachycardie.<sup class="f">F31</sup></p></div>
+          <div><h3>À vérifier</h3><p>L'olanzapine a été arrêtée plusieurs mois avant cette admission.<sup class="f">F21 F22</sup> Aucune température n'est rapportée.<sup class="f">N2</sup></p></div>
+        </div></div></div>
+      </div>
+      <div class="ddx-item">
+        <button type="button" aria-expanded="false" aria-controls="dx4"><span class="n">D</span><span class="t">Hémochromatose, la première hypothèse</span><span class="pm" aria-hidden="true"></span></button>
+        <div class="ddx-body" id="dx4"><div><div class="ddx-cols">
+          <div><h3>Pour</h3><p>Un fer trop haut à 45 ans. Un foie malade aujourd'hui.<sup class="f">F12 F23</sup></p></div>
+          <div><h3>Contre</h3><p>Le test génétique HFE était négatif.<sup class="f">F13</sup></p></div>
+        </div></div></div>
+      </div>
+      <div class="ddx-item">
+        <button type="button" aria-expanded="false" aria-controls="dx5"><span class="n">E</span><span class="t">Maladie de Wilson</span><span class="pm" aria-hidden="true"></span></button>
+        <div class="ddx-body" id="dx5"><div><div class="ddx-cols">
+          <div><h3>Pour</h3><p>Des troubles psychiatriques apparus au milieu de la vie, un bilan hépatique anormal et une hypersensibilité extrême à un antipsychotique : ce sont les indices que listent les auteurs eux-mêmes.<sup class="f">F55 F56</sup> Les troubles psychiatriques sont le premier signe chez 10 à 20 % des patients.<sup class="f">R3</sup></p></div>
+          <div><h3>Comment la chercher</h3><p>Céruloplasmine sérique, cuprurie des 24 heures, recherche d'un anneau de Kayser-Fleischer, biopsie hépatique.<sup class="f">R5</sup></p></div>
+        </div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="workup" data-ch>
+  <div class="wrap">
+    <h2 class="rv">Bilan</h2>
+    <p>Chaque résultat est placé sur la même échelle : combien de fois la limite supérieure de la normale. La bande grisée correspond aux valeurs normales.</p>
+    <div class="labs" id="labs" role="table" aria-label="Résultats biologiques comparés à leurs valeurs de référence">
+      <div class="lab-head" role="row">
+        <span class="mono" role="columnheader">Examen</span>
+        <span class="mono" role="columnheader">Résultat</span>
+        <div role="columnheader"><span class="vh">Position par rapport aux valeurs normales, en multiples de la limite supérieure</span><div class="axis-ticks" aria-hidden="true" id="ticks"></div></div>
+      </div>
+      <div class="lab" role="row" data-v="7.3" data-lo="0.1" data-hi="1.2">
+        <span class="nm" role="rowheader">Bilirubine totale<small>réf. 0,1–1,2</small></span>
+        <span class="val hi" role="cell"><span class="flag" aria-label="Élevé">H</span>7,3<span class="u">mg/dL</span><sup class="f">F35</sup></span>
+        <div class="bar" role="cell" aria-hidden="true"></div>
+      </div>
+      <div class="lab" role="row" data-v="5.7" data-lo="0" data-hi="0.3">
+        <span class="nm" role="rowheader">Bilirubine conjuguée<small>réf. 0,0–0,3</small></span>
+        <span class="val hi" role="cell"><span class="flag" aria-label="Élevé">H</span>5,7<span class="u">mg/dL</span><sup class="f">F35</sup></span>
+        <div class="bar" role="cell" aria-hidden="true"></div>
+      </div>
+      <div class="lab" role="row" data-v="639" data-lo="44" data-hi="147" data-was="241">
+        <span class="nm" role="rowheader">Phosphatases alcalines<small>réf. 44–147 · centre 241</small></span>
+        <span class="val hi" role="cell"><span class="flag" aria-label="Élevé">H</span>639<span class="u">UI/L</span><sup class="f">F35 F19</sup></span>
+        <div class="bar" role="cell" aria-hidden="true"></div>
+      </div>
+      <div class="lab" role="row" data-v="128" data-lo="10" data-hi="40" data-was="199">
+        <span class="nm" role="rowheader">ASAT<small>réf. 10–40 · centre 199</small></span>
+        <span class="val hi" role="cell"><span class="flag" aria-label="Élevé">H</span>128<span class="u">UI/L</span><sup class="f">F35 F19</sup></span>
+        <div class="bar" role="cell" aria-hidden="true"></div>
+      </div>
+      <div class="lab" role="row" data-v="123" data-lo="7" data-hi="56" data-was="193">
+        <span class="nm" role="rowheader">ALAT<small>réf. 7–56 · centre 193</small></span>
+        <span class="val hi" role="cell"><span class="flag" aria-label="Élevé">H</span>123<span class="u">UI/L</span><sup class="f">F35 F19</sup></span>
+        <div class="bar" role="cell" aria-hidden="true"></div>
+      </div>
+      <div class="lab" role="row" data-v="14.5" data-lo="20" data-hi="35">
+        <span class="nm" role="rowheader">Céruloplasmine<small>réf. 20–35</small></span>
+        <span class="val lo" role="cell"><span class="flag" aria-label="Bas">L</span>14,5<span class="u">mg/dL</span><sup class="f">F36</sup></span>
+        <div class="bar" role="cell" aria-hidden="true"></div>
+      </div>
+      <div class="lab" role="row" data-v="254" data-lo="0" data-hi="60" data-soft="40">
+        <span class="nm" role="rowheader">Cuprurie des 24 h<small>réf. &lt; 40–60</small></span>
+        <span class="val hi" role="cell"><span class="flag" aria-label="Élevé">H</span>254<span class="u">µg/24 h</span><sup class="f">F37</sup></span>
+        <div class="bar" role="cell" aria-hidden="true"></div>
+      </div>
+    </div>
+    <div class="lab-note" aria-hidden="true">
+      <span><i class="sw"></i>Valeurs normales</span>
+      <span><i class="d"></i>Cette admission</span>
+      <span><i class="g"></i>Centre de santé mentale, des mois plus tôt</span>
+      <span>Échelle logarithmique. Limites supérieures telles qu'imprimées dans l'article ; pour la cuprurie, 60.</span>
+    </div>
+    <p class="sec">Deux résultats vont dans l'autre sens que les autres. La céruloplasmine, la principale protéine qui transporte le cuivre dans le sang, est basse. Le cuivre qui part dans les urines dépasse quatre fois la limite supérieure.<sup class="f">F36 F37</sup> Où va le cuivre ?</p>
+
+    <div class="figs one">
+      <figure>
+        <div class="art"><img src="/cases/02-wilson-catatonia/kayser-fleischer-ring.jpg" alt="Gros plan d'un œil avec un anneau brunâtre à la périphérie de la cornée, un anneau de Kayser-Fleischer, chez un autre patient" width="288" height="191" loading="lazy" decoding="async"></div>
+        <figcaption>
+          <span class="t"><span class="fd ok"><i class="mk ok"></i><span>Examen ophtalmologique : pas d'anneau de Kayser-Fleischer.<sup class="f">F39</sup> Voici à quoi il ressemble : du cuivre au bord de la cornée.<sup class="f">R4</sup></span></span></span>
+          <span class="k"><b>Exemple</b> · un autre patient, pas lui · photo : Herbert L. Fred, MD, et Hendrik A. van Dijk, <cite>Images of Memorable Cases</cite>, via <a href="https://commons.wikimedia.org/wiki/File:Kayser-Fleischer_ring.jpg" rel="noopener">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/3.0/deed.fr" rel="noopener">CC BY 3.0</a></span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <div class="labs" role="table" aria-label="Imagerie et biopsie">
+      <div class="lab text" role="row"><span class="nm" role="rowheader">IRM cérébrale</span><span class="txt ab" role="cell"><i class="mk ab"></i><span>Hypersignal T1 des noyaux gris centraux et des thalamus ventrolatéraux, des deux côtés. Le pallidum est épargné. Ce que cela veut dire est expliqué dans la partie Imagerie.<sup class="f">F38</sup></span></span></div>
+      <div class="lab text" role="row"><span class="nm" role="rowheader">Échographie abdominale</span><span class="txt ab" role="cell"><i class="mk ab"></i><span>Foie cirrhotique avec de multiples lésions hyperéchogènes.<sup class="f">F40</sup></span></span></div>
+      <div class="lab text" role="row"><span class="nm" role="rowheader">Biopsie hépatique</span><span class="txt ab" role="cell"><i class="mk ab"></i><span>Nodules avec collapsus du parenchyme, cholestase, bouchons biliaires, inflammation. Une nécrose centrolobulaire et une stéatose discrète, que les auteurs jugent évocatrices d'une maladie de Wilson.<sup class="f">F41</sup></span></span></div>
+      <div class="lab text" role="row"><span class="nm" role="rowheader">Coloration du fer</span><span class="txt" role="cell"><i class="mk ok"></i><span>Négative. Pas d'hémochromatose.<sup class="f">F42</sup></span></span></div>
+      <div class="lab text" role="row"><span class="nm" role="rowheader">Coloration du cuivre</span><span class="txt ab" role="cell"><i class="mk ab"></i><span>Positive.<sup class="f">F42</sup></span></span></div>
+    </div>
+    <p class="q">Céruloplasmine basse. Du cuivre dans les urines, du cuivre dans le foie. Il reste un résultat à lire.</p>
+  </div>
+</section>
+
+<section id="syndrome" data-ch>
+  <div class="wrap">
+    <h2 class="rv">Syndrome clinique</h2>
+    <p>Le cerveau, le foie et le cuivre sont tous anormaux. Avant de nommer une maladie, nommez le tableau qui les relie.</p>
+    <ul class="syn" aria-label="Ses données objectives, regroupées">
+      <li><span class="c">Cerveau : psychiatrie</span><span class="sv ab"><i class="y"></i><span>À 45 ans, ralentissement, difficultés cognitives et méfiance diffuse. Puis un délire de persécution construit. Puis une catatonie, confirmée par l'épreuve au lorazépam.<sup class="f">F10 F11 F17 F32 F33</sup></span></span></li>
+      <li><span class="c">Cerveau : motricité</span><span class="sv ab"><i class="y"></i><span>Laryngospasme, dystonies et rigidité sous 5 mg d'olanzapine : des noyaux gris centraux qui décompensent à petite dose d'antidopaminergique.<sup class="f">F21 B4</sup></span></span></li>
+      <li><span class="c">IRM cérébrale</span><span class="sv ab"><i class="y"></i><span>Substance grise profonde en hypersignal T1, des deux côtés.<sup class="f">F38</sup></span></span></li>
+      <li><span class="c">Foie</span><span class="sv ab"><i class="y"></i><span>Bilan anormal pendant des mois, puis ictère. Cirrhose à l'échographie. Cholestase et inflammation à la biopsie.<sup class="f">F19 F23 F35 F40 F41</sup></span></span></li>
+      <li><span class="c">Cuivre</span><span class="sv ab"><i class="y"></i><span>Céruloplasmine basse. Cuprurie à plus de quatre fois la limite. Coloration du cuivre positive dans le foie.<sup class="f">F36 F37 F42</sup></span></span></li>
+      <li><span class="c">Fer</span><span class="sv"><i class="y"></i><span>Élevé une fois, à 45 ans. Test HFE négatif ; coloration du fer négative. Une piste qui s'arrête.<sup class="f">F12 F13 F42</sup></span></span></li>
+      <li><span class="c">Anneau de Kayser-Fleischer</span><span class="sv"><i class="n"></i><span>Absent.<sup class="f">F39</sup></span></span></li>
+    </ul>
+    <div class="verdict"><b>Syndrome : hépatolenticulaire.</b> Une maladie du foie et un syndrome neuropsychiatrique des noyaux gris centraux, reliés par un trouble du métabolisme du cuivre. Le mot associe le foie et le noyau lenticulaire, c'est-à-dire le putamen et le pallidum. Il rend compte de la psychose, de la catatonie, de la réaction à l'olanzapine, de l'IRM, de l'ictère et des résultats du cuivre. Il n'explique ni les hémangiomes hépatiques ni le fer élevé du début, et l'article ne les relie pas.<sup class="f">B1 B4 F12 F14</sup></div>
+    <p class="rv" style="margin-top:1rem">Deux maladies donnent ce tableau. L'une est héréditaire : c'est une maladie du cuivre. L'autre est acquise : tout foie défaillant, surtout s'il est court-circuité par des shunts porto-systémiques, peut léser les noyaux gris centraux de façon comparable.<sup class="f">R14</sup></p>
+    <p class="q rv">Héréditaire ou acquise ? Les résultats du cuivre tranchent.</p>
+  </div>
+</section>
+
+<section id="reveal" class="reveal" data-ch>
+  <div class="wrap">
+    <h2 id="revealH"><span><b>Diagnostic : maladie de Wilson</b></span></h2>
+    <p>Une maladie héréditaire dans laquelle l'organisme n'arrive plus à éliminer le cuivre. Il s'accumule dans le foie, puis dans le cerveau.<sup class="f">B1</sup></p>
+    <ul class="criteria" aria-label="Critères retenus par les auteurs">
+      <li><i class="mk ab"></i>Céruloplasmine basse<sup class="f">F36 F44</sup></li>
+      <li><i class="mk ab"></i>Cuprurie élevée<sup class="f">F37 F44</sup></li>
+      <li><i class="mk ab"></i>Signes neurologiques<sup class="f">F44</sup></li>
+      <li><i class="mk ab"></i>Biopsie hépatique compatible<sup class="f">F41 F44</sup></li>
+    </ul>
+    <div class="criteria-total"><b>6 points</b><span class="mono nocap">Score de Leipzig, décompte des auteurs · à partir de 4, le diagnostic est hautement probable<sup class="f">F44 R12</sup></span></div>
+    <p class="sec" style="margin-top:1.6rem">Il n'y a eu ni test génétique ni dosage du cuivre hépatique.<sup class="f">F43</sup> Le diagnostic repose sur un faisceau d'arguments.</p>
+  </div>
+</section>
+
+<section id="imaging" data-ch>
+  <div class="wrap">
+    <h2 class="rv">Neuro-imagerie</h2>
+    <p>L'article décrit son IRM mais n'en publie aucune image.<sup class="f">I0</sup> En T1, ses noyaux gris centraux et ses thalamus ventrolatéraux étaient en hypersignal des deux côtés, et le pallidum était épargné.<sup class="f">F38</sup> Pour comprendre ce que cela signifie, comparez deux autres patients.</p>
+    <div class="scans two">
+      <figure class="scan">
+        <div class="scan-img"><img src="/cases/02-wilson-catatonia/mri-flair-t2-wilson.jpg" width="714" height="427" alt="Deux coupes axiales d'IRM cérébrale d'un autre patient atteint de maladie de Wilson : en FLAIR (à gauche) et en T2 (à droite), les noyaux gris centraux et les thalamus sont en hypersignal des deux côtés ; flèches et légendes des auteurs" loading="lazy" decoding="async"></div>
+        <div class="scan-bar"><span class="scan-seq">A · Un autre patient, maladie de Wilson · FLAIR et T2 axiaux</span></div>
+        <figcaption>
+          <p class="scan-who">L'aspect du cuivre</p>
+          <p>Un homme de 21 ans atteint de maladie de Wilson, avec des anneaux de Kayser-Fleischer et une céruloplasmine à 8 mg/dL. Les noyaux gris centraux et les thalamus sont en hypersignal des deux côtés en FLAIR et en T2.<sup class="f">R13</sup> C'est la lésion typique du Wilson : un hypersignal T2 et FLAIR, le signal d'un tissu lésé, que les auteurs attribuent à la démyélinisation et à la gliose liées au cuivre.<sup class="f">R7 R13</sup></p>
+          <p class="scan-cred">Image : Srinidhi S, et al. <cite>Radiology Case Reports</cite> 2026, figure 4, <a href="https://doi.org/10.1016/j.radcr.2026.06.055" rel="noopener">doi:10.1016/j.radcr.2026.06.055</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.fr" rel="noopener">CC BY 4.0</a>. Flèches et légendes des auteurs.</p>
+        </figcaption>
+      </figure>
+      <figure class="scan">
+        <div class="scan-img"><img src="/cases/02-wilson-catatonia/mri-t1-pallidum-cirrhosis.jpg" width="1000" height="699" alt="IRM cérébrale coronale T1 d'un autre patient, cirrhotique, sans maladie de Wilson : les deux pallidums sont en hypersignal, signalés par les flèches orange des auteurs" loading="lazy" decoding="async"></div>
+        <div class="scan-bar"><span class="scan-seq">B · Un autre patient, cirrhose, pas de Wilson · T1 coronal</span></div>
+        <figcaption>
+          <p class="scan-who">L'aspect du foie</p>
+          <p>Un homme de 64 ans avec une cirrhose sur stéatose hépatique, un syndrome parkinsonien et un déclin cognitif. La maladie de Wilson a été exclue. Les deux pallidums sont en hypersignal T1.<sup class="f">R14</sup> Les auteurs l'attribuent au manganèse, que le foie élimine normalement.<sup class="f">R14</sup></p>
+          <p class="scan-cred">Image : Tithi F, et al. <cite>Cureus</cite> 2026, figure 3, <a href="https://doi.org/10.7759/cureus.114216" rel="noopener">doi:10.7759/cureus.114216</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.fr" rel="noopener">CC BY 4.0</a>. Flèches des auteurs.</p>
+        </figcaption>
+      </figure>
+    </div>
+    <div class="read">
+      <div><h3>Lire la séquence avant l'anomalie</h3><p>Le T2 et le FLAIR montrent l'eau : un hypersignal signe un tissu œdémateux, inflammatoire ou cicatriciel.<sup class="f">G2</sup> Le T1 fonctionne autrement. La substance grise profonde passe en hypersignal T1 quand une substance paramagnétique s'y dépose. Dans les maladies du foie, l'explication dominante est le manganèse, qu'un foie défaillant ou court-circuité n'élimine plus.<sup class="f">G5 R14</sup></p></div>
+      <div><h3>Ce que dit son IRM</h3><p>Son anomalie était en T1, comme sur l'image B, et non en T2 comme sur l'image A.<sup class="f">F38</sup> La revue citée par les auteurs décrit l'hypersignal T1 symétrique des noyaux gris centraux chez le cirrhotique comme un signe de la maladie du foie, pas de la maladie de Wilson elle-même.<sup class="f">R7</sup> Son IRM montre donc son foie autant que son cuivre. Ce sont les dosages du cuivre et la biopsie qui font le diagnostic, pas l'imagerie.<sup class="f">F36 F37 F42 F44</sup></p></div>
+      <div><h3>Une bizarrerie</h3><p>Le signal du manganèse siège classiquement dans le pallidum, comme sur l'image B.<sup class="f">R13 R14</sup> Chez lui, le pallidum était épargné.<sup class="f">F38</sup> L'article n'en discute pas, et sans images publiées on ne peut pas le vérifier.<sup class="f">I0</sup></p></div>
+    </div>
+    <p class="q rv">Du cuivre dans le foie, du cuivre dans les urines, une IRM qui renvoie au foie. Comment un seul gène peut-il produire tout cela ?</p>
+  </div>
+</section>
+
+<section id="mechanism" class="mech" data-ch aria-label="Mécanisme">
+  <div class="mech-stick">
+    <h2 class="vh">Mécanisme</h2>
+    <svg viewBox="0 0 800 640" role="img" aria-labelledby="mT mD">
+      <title id="mT">Schéma du métabolisme du cuivre dans l'hépatocyte et de son passage vers le cerveau</title>
+      <desc id="mD">Schéma original. Le cuivre entre dans un hépatocyte. Une pompe ATP7B fonctionnelle le charge sur la céruloplasmine et envoie le reste dans la bile. Quand ATP7B ne fonctionne plus, le cuivre s'accumule dans la cellule, la céruloplasmine baisse, et le cuivre libre passe dans le sang et atteint les noyaux gris centraux.</desc>
+      <!-- blood vessel -->
+      <rect x="0" y="40" width="800" height="70" fill="#003049" fill-opacity=".5"/>
+      <text class="svgt" x="20" y="82">Sang</text>
+      <!-- hepatocyte -->
+      <rect x="150" y="170" width="420" height="300" rx="18" fill="#04192a" stroke="#669bbc" stroke-width="2.5"/>
+      <text class="svgt" x="172" y="456">Hépatocyte</text>
+      <!-- bile canaliculus -->
+      <rect x="570" y="250" width="70" height="140" fill="#2b2410" stroke="#C9B99A" stroke-width="2"/>
+      <text class="svgt" x="590" y="420" style="fill:#C9B99A">Bile</text>
+      <!-- ATP7B pump -->
+      <g id="pump"><rect x="440" y="290" width="54" height="64" rx="10" fill="#F5F0E8"/><text x="467" y="328" text-anchor="middle" style="font-family:DM Mono,monospace;font-size:14px;fill:#000d1a">ATP7B</text></g>
+      <g id="pumpX" class="m-g" opacity="0" stroke="#E0263A" stroke-width="6" stroke-linecap="round"><path d="M432 282 L502 362 M502 282 L432 362"/></g>
+      <!-- copper entering -->
+      <g fill="#C9B99A"><circle cx="230" cy="130" r="7"/><circle cx="262" cy="150" r="7"/><circle cx="214" cy="200" r="7"/></g>
+      <text class="svgt" x="290" y="142" style="fill:#C9B99A">Entrée du cuivre</text>
+      <!-- normal routes -->
+      <g id="routes" class="m-g">
+        <path d="M494 322 L566 322" stroke="#C9B99A" stroke-width="3" marker-end="url(#ah)"/>
+        <path d="M440 300 C380 240 360 160 360 116" stroke="#F5F0E8" stroke-width="3" fill="none" marker-end="url(#ahw)"/>
+        <g transform="translate(352,92)"><circle r="14" fill="none" stroke="#F5F0E8" stroke-width="2.5"/><circle r="4" cx="-5" cy="-3" fill="#C9B99A"/><circle r="4" cx="5" cy="3" fill="#C9B99A"/></g>
+        <text class="svgt" x="386" y="98" style="fill:#F5F0E8">Céruloplasmine</text>
+      </g>
+      <!-- accumulation -->
+      <g id="pile" class="m-g" opacity="0" fill="#C9B99A"></g>
+      <!-- spill to brain -->
+      <g id="spill" class="m-g" opacity="0">
+        <path d="M300 170 C300 120 300 96 300 60" stroke="#E0263A" stroke-width="3" stroke-dasharray="6 6" fill="none"/>
+        <g fill="#E0263A"><circle cx="300" cy="76" r="6"/><circle cx="520" cy="72" r="6"/><circle cx="640" cy="80" r="6"/></g>
+        <path d="M300 74 L690 74" stroke="#E0263A" stroke-width="2" stroke-dasharray="6 6"/>
+        <g transform="translate(700,10)"><path d="M0 54 C0 20 30 4 56 10 C84 4 100 30 96 54 C96 80 70 92 48 90 C24 92 0 80 0 54Z" fill="#0b1622" stroke="#F5F0E8" stroke-width="2"/><ellipse cx="38" cy="58" rx="9" ry="12" fill="#E0263A"/><ellipse cx="60" cy="58" rx="9" ry="12" fill="#E0263A"/></g>
+        <text class="svgt" x="600" y="140" style="fill:#F2596B">Noyaux gris centraux</text>
+      </g>
+      <defs>
+        <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#C9B99A"/></marker>
+        <marker id="ahw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#F5F0E8"/></marker>
+      </defs>
+    </svg>
+    <div class="steps">
+      <div class="step on">
+        <div class="pips" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+        <h3>ATP7B, la pompe à cuivre</h3>
+        <p>Dans l'hépatocyte, une pompe à cuivre appelée ATP7B charge le cuivre sur la céruloplasmine destinée au sang et excrète l'excédent dans la bile.<sup class="f">R2 B1</sup></p>
+        <span class="mono">Schéma original · pas à l'échelle</span>
+      </div>
+      <div class="step">
+        <div class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></div>
+        <h3>Les deux copies sont mutées</h3>
+        <p>Des mutations sur les deux copies du gène ATP7B mettent la pompe hors service.<sup class="f">B1 R1</sup> Moins de cuivre est chargé sur la céruloplasmine : son taux baisse. Moins de cuivre part dans la bile : il s'accumule dans la cellule.<sup class="f">B1 R2</sup> D'où sa céruloplasmine basse et sa biopsie positive au cuivre.<sup class="f">F36 F42</sup></p>
+      </div>
+      <div class="step">
+        <div class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></div>
+        <h3>Le cuivre libre atteint le cerveau</h3>
+        <p>Le cuivre libre passe dans le sang et se dépose dans le cerveau, surtout dans les noyaux gris centraux.<sup class="f">R2</sup> Selon le modèle dominant, il les lèse par stress oxydatif.<sup class="f">R2 B4</sup> La même atteinte expliquerait pourquoi une petite dose d'antipsychotique l'a si durement touché.<sup class="f">B4 F21</sup></p>
+        <span class="mono">Modèle dominant · non mesuré chez ce patient</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="twist" data-ch>
+  <div class="wrap">
+    <h2 class="rv">Antécédents familiaux</h2>
+    <p>C'est sa famille qui avait raconté l'histoire, le deuxième jour.<sup class="f">F9</sup> Son père et deux de ses oncles, trois frères, ont épousé trois sœurs qui étaient leurs cousines germaines.<sup class="f">F45</sup></p>
+    <p>Dans chacun des trois foyers, un enfant a eu une maladie du foie grave ou mortelle.<sup class="f">F46</sup></p>
+    <figure class="ped">
+      <svg viewBox="0 0 900 300" role="img" aria-labelledby="pedT pedD">
+        <title id="pedT">Arbre généalogique des trois foyers</title>
+        <desc id="pedD">Trois couples, chacun formé d'un homme et d'une femme cousins germains, reliés par un double trait. Chaque couple a un enfant atteint d'une maladie du foie grave ou mortelle, en plein. Dans le premier foyer, cet enfant est le patient, marqué d'une flèche. Les autres enfants ne sont pas rapportés.</desc>
+        <g id="pedG" fill="none" stroke="#F5F0E8" stroke-width="2.5"></g>
+      </svg>
+      <figcaption>
+        <span class="k"><b>Dessin original</b> · carré : homme · rond : femme · losange : sexe non précisé · plein : maladie du foie grave ou mortelle · double trait : union entre cousins · flèche : le patient · autres enfants non rapportés</span>
+      </figcaption>
+    </figure>
+    <p class="sec">Deux cousins sont aussi morts d'une maladie du foie : un homme d'une cinquantaine d'années, de cirrhose, et une jeune femme après un accouchement, de ce qui a été appelé une hépatite auto-immune. L'article ne dit pas de quels foyers ils venaient.<sup class="f">F47 N6</sup></p>
+    <p class="big">Une maladie autosomique récessive, dans une famille où trois couples sont cousins.</p>
+    <p>La maladie de Wilson est autosomique récessive : un enfant n'est atteint que si les deux copies du gène portent une mutation.<sup class="f">B1 R1</sup> Les auteurs rangent ces antécédents familiaux parmi les indices présents dès le départ.<sup class="f">F56</sup></p>
+    <p class="sec">Il manquait aussi un signe. On trouve l'anneau de Kayser-Fleischer chez environ 95 % des patients qui se présentent avec des signes neurologiques.<sup class="f">R4</sup> Lui n'en avait pas.<sup class="f">F39</sup> Un examen ophtalmologique normal n'exclut pas la maladie.<sup class="f">F58</sup></p>
+  </div>
+</section>
+
+<section id="outcome" class="paper" data-ch>
+  <div class="wrap">
+    <h2 class="rv">Traitement et évolution</h2>
+    <p>Il commence la trientine, qui fixe le cuivre pour qu'il soit éliminé dans les urines, et le zinc, qui bloque son absorption intestinale.<sup class="f">F48 R6</sup> Le lorazépam per os contrôle la catatonie pendant l'hospitalisation.<sup class="f">F50</sup> L'équipe d'hépatologie de transplantation l'inscrit sur liste de greffe.<sup class="f">F49</sup></p>
+    <ul class="ledger">
+      <li><b>3 mois</b><span>Affect toujours émoussé, instabilité posturale, tremblements. Il prend son traitement contre le cuivre.<sup class="f">F52</sup></span></li>
+      <li><b>Pas de suivi</b><span>Sans assurance santé, il n'a jamais été revu en psychiatrie ni en neurologie.<sup class="f">F53</sup></span></li>
+      <li><b class="n">Greffe</b><span>Réalisée au moment où l'article est soumis. État stable.<sup class="f">F54</sup></span></li>
+    </ul>
+    <p class="sec">L'article s'arrête là. Il ne décrit ni son état psychique ni ses mouvements après la greffe, et cette page non plus.<sup class="f">F54 N7</sup></p>
+  </div>
+</section>
+
+<section class="paper teach" aria-labelledby="teachH">
+  <div class="wrap">
+    <h2 class="rv" id="teachH">Points clés</h2>
+    <ol class="points">
+      <li><div><h3>Psychose récente au milieu de la vie et bilan hépatique anormal : doser le cuivre.</h3><p>Les auteurs listent ses indices : un début au milieu de la vie, des enzymes hépatiques anormales, des antécédents familiaux de maladie du foie.<sup class="f">F56</sup> Les troubles psychiatriques sont le premier signe chez 10 à 20 % des patients ; ce sont eux qui attendent le plus longtemps leur diagnostic et qui s'en sortent le moins bien.<sup class="f">R3</sup> Ses enzymes hépatiques étaient déjà anormales au centre de santé mentale, des mois avant le diagnostic.<sup class="f">F19</sup></p></div></li>
+      <li><div><h3>Une réaction sévère à une faible dose d'antipsychotique est un indice.</h3><p>Dystonie sévère, laryngospasme et rigidité sous 5 mg d'olanzapine.<sup class="f">F21</sup> Les auteurs citent l'hypersensibilité à ces effets dans la maladie de Wilson ; selon le modèle dominant, elle tient à l'atteinte des noyaux gris centraux par le cuivre.<sup class="f">B4</sup></p></div></li>
+      <li><div><h3>Une catatonie a toujours une cause à chercher.</h3><p>Une épreuve au lorazépam, 1 mg, l'a confirmée en quelques minutes.<sup class="f">F33</sup> Les auteurs citent une revue selon laquelle plus de la moitié des catatonies en milieu médical ont une cause médicale.<sup class="f">B5</sup> Dans la maladie de Wilson, catatonie et psychose sont plus fréquentes dans la forme neurologique.<sup class="f">R3</sup></p></div></li>
+      <li><div><h3>Pas d'anneau de Kayser-Fleischer ne veut pas dire pas de Wilson.</h3><p>L'anneau est présent chez environ 95 % des patients qui se présentent avec des signes neurologiques et environ 65 % de ceux qui se présentent avec une atteinte hépatique.<sup class="f">R4</sup> Il n'en avait pas.<sup class="f">F39</sup> Le diagnostic est venu de la céruloplasmine, de la cuprurie et de la biopsie.<sup class="f">F36 F37 F42</sup></p></div></li>
+      <li><div><h3>Dépister les apparentés au premier degré.</h3><p>Les recommandations s'accordent : chaque apparenté au premier degré d'un patient doit être dépisté.<sup class="f">R11</sup> L'article ne dit pas si les siens l'ont été.<sup class="f">N9</sup></p></div></li>
+    </ol>
+  </div>
+</section>
+<!-- Newsletter signup: hidden until a provider is connected. Remove the hidden attribute to show it. -->
+<section class="signup" aria-labelledby="signH" hidden>
+  <div class="wrap">
+    <h2 id="signH">Folie Lucide.</h2>
+    <p>Un cas publié par semaine, raconté comme une histoire, avec le raisonnement. Par e-mail.</p>
+    <label for="email" class="flabel">Adresse e-mail</label>
+    <form id="signForm" novalidate onsubmit="return false">
+      <input id="email" type="email" name="email" placeholder="vous@exemple.fr" autocomplete="email" inputmode="email" spellcheck="false" required>
+      <button type="submit">S'abonner</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer id="source">
+  <h2>Source</h2>
+  <p>Buciuc AG, Padilla V, Durand D, Zelde E. Wilson disease hiding in plain sight: a case report of psychosis and catatonia revealing underlying liver dysfunction. <cite>Reports</cite>. 2025;8(4):261. <a href="https://doi.org/10.3390/reports8040261" rel="noopener">doi:10.3390/reports8040261</a>. Accès libre, CC BY 4.0.</p>
+  <p>Le contexte et les points clés s'appuient sur trois revues citées par l'article : Nia S. <cite>J Neurol</cite>. 2014;261(Suppl 2):S559-68, <a href="https://doi.org/10.1007/s00415-014-7396-6" rel="noopener">doi:10.1007/s00415-014-7396-6</a>. Gromadzka G, et al. <cite>Int J Mol Sci</cite>. 2024;25(14):7545, <a href="https://doi.org/10.3390/ijms25147545" rel="noopener">doi:10.3390/ijms25147545</a>. Saroli Palumbo C, Schilsky ML. <cite>Ann Transl Med</cite>. 2019;7(Suppl 2):S65, <a href="https://doi.org/10.21037/atm.2018.12.53" rel="noopener">doi:10.21037/atm.2018.12.53</a>.</p>
+  <p>Les faits viennent de l'article publié, en anglais, et sont racontés avec nos propres mots, directement en français. Aucun texte de revue n'est repris. L'article ne contient aucune image. Les deux IRM montrent d'autres patients, proviennent de cas cliniques en accès libre sous licence CC BY 4.0 et sont créditées là où elles apparaissent ; la photo de l'œil aussi. Le mécanisme et l'arbre généalogique sont des schémas originaux, pas des données du patient. Rien n'a été romancé ; le patient n'est pas nommé dans la source.</p>
+  <details class="facts" id="facts">
+    <summary>Chaque fait de cette page, tracé <span data-factcount>77 lignes</span></summary>
+    <div class="facts-body">
+      <p>Chaque code renvoie à une ligne de notre fiche de faits pour ce cas. Rien de ce qui figure sous « ce que l'article ne dit pas » n'est affirmé sur cette page.</p>
+      <h3>Tiré de l'article</h3>
+      <dl>
+        <div id="fact-F1"><dt>F1</dt><dd>Homme de 48 ans, décrit comme hispanique.</dd></div>
+        <div id="fact-F2"><dt>F2</dt><dd>Diplômé de l'université.</dd></div>
+        <div id="fact-F3"><dt>F3</dt><dd>A grandi dans une ville d'Amérique du Sud ; avait récemment émigré aux États-Unis avec sa famille.</dd></div>
+        <div id="fact-F6"><dt>F6</dt><dd>Aucun antécédent psychiatrique ni médical jusqu'à 45 ans.</dd></div>
+        <div id="fact-F7"><dt>F7</dt><dd>Vient aux urgences d'un grand centre hospitalier urbain après deux jours d'apports alimentaires réduits, de faiblesse généralisée, de mauvais sommeil et d'une communication verbale très diminuée avec sa famille.</dd></div>
+        <div id="fact-F8"><dt>F8</dt><dd>Hospitalisé en médecine interne. Le deuxième jour, la psychiatrie de liaison est appelée pour des symptômes dépressifs présumés.</dd></div>
+        <div id="fact-F9"><dt>F9</dt><dd>L'anamnèse vient surtout de sa famille, car il communique très peu.</dd></div>
+        <div id="fact-F10"><dt>F10</dt><dd>À 45 ans, encore en Amérique du Sud : fatigue croissante, ralentissement psychomoteur, difficultés cognitives, perte de poids involontaire de 9 kg en trois mois.</dd></div>
+        <div id="fact-F11"><dt>F11</dt><dd>À cette époque, sa femme remarque des idées de persécution vagues concernant son milieu de travail.</dd></div>
+        <div id="fact-F12"><dt>F12</dt><dd>Le premier bilan montre un fer et une saturation élevés (valeurs non données), d'où une hypothèse d'hémochromatose.</dd></div>
+        <div id="fact-F13"><dt>F13</dt><dd>L'hémochromatose est écartée par un test génétique HFE négatif.</dd></div>
+        <div id="fact-F14"><dt>F14</dt><dd>L'imagerie montre des hémangiomes hépatiques ; la biopsie est reportée à cause du risque lié à ces lésions.</dd></div>
+        <div id="fact-F15"><dt>F15</dt><dd>Les symptômes s'améliorent en partie sans traitement, et le bilan n'est pas poursuivi.</dd></div>
+        <div id="fact-F16"><dt>F16</dt><dd>Pendant les deux années suivantes, il devient de plus en plus méfiant, réservé et anxieux ; la famille émigre aux États-Unis pendant cette période.</dd></div>
+        <div id="fact-F17"><dt>F17</dt><dd>Environ quatre mois après l'arrivée, délire de persécution construit, à plusieurs thèmes : un proche sabote son travail ; une agence de renseignement le surveille, écoute son téléphone et prépare son emprisonnement ; sa nourriture est altérée avec des colorants pour le suivre (d'où des refus alimentaires intermittents) ; malgré un statut migratoire régulier, il sera arrêté par les services de l'immigration.</dd></div>
+        <div id="fact-F18"><dt>F18</dt><dd>Un centre de santé mentale de proximité pose le diagnostic de trouble psychotique non spécifié.</dd></div>
+        <div id="fact-F19"><dt>F19</dt><dd>Bilan du centre : ASAT 199 UI/L (réf. 10-40), ALAT 193 UI/L (réf. 7-56), phosphatases alcalines 241 UI/L (réf. 44-147).</dd></div>
+        <div id="fact-F20"><dt>F20</dt><dd>Olanzapine 5 mg par jour, qui réduit en partie les symptômes psychotiques.</dd></div>
+        <div id="fact-F21"><dt>F21</dt><dd>Effets extrapyramidaux sévères sous olanzapine : laryngospasme, dystonies des membres, rigidité généralisée. Elle est arrêtée.</dd></div>
+        <div id="fact-F22"><dt>F22</dt><dd>L'admission a lieu plusieurs mois après.</dd></div>
+        <div id="fact-F23"><dt>F23</dt><dd>Signes physiques : ictère, ictère conjonctival, œdèmes des membres inférieurs.</dd></div>
+        <div id="fact-F24"><dt>F24</dt><dd>Éveillé, orienté dans le temps, l'espace et quant à sa personne.</dd></div>
+        <div id="fact-F25"><dt>F25</dt><dd>Tenue correcte ; paraît son âge.</dd></div>
+        <div id="fact-F26"><dt>F26</dt><dd>Immobile, d'une immobilité anormale, n'interagissant que brièvement avec l'examinateur.</dd></div>
+        <div id="fact-F27"><dt>F27</dt><dd>Examen neurologique : pas de signe de focalisation.</dd></div>
+        <div id="fact-F28"><dt>F28</dt><dd>Mutisme : moins de 20 mots en 5 minutes ; réponses d'un seul mot.</dd></div>
+        <div id="fact-F29"><dt>F29</dt><dd>Nie les symptômes dépressifs. Affect émoussé.</dd></div>
+        <div id="fact-F30"><dt>F30</dt><dd>Aucun comportement psychotique observé.</dd></div>
+        <div id="fact-F31"><dt>F31</dt><dd>Autres signes catatoniques : contact visuel pauvre, clignements rares, négativisme, ambitendance, maintien de postures, opposition aux mouvements passifs (gegenhalten), instabilité neurovégétative (tachycardie).</dd></div>
+        <div id="fact-F32"><dt>F32</dt><dd>Critères du DSM-5-TR de catatonie remplis, avec plus de trois signes. Aucun score de Bush-Francis n'a été noté.</dd></div>
+        <div id="fact-F33"><dt>F33</dt><dd>Épreuve au lorazépam, 1 mg IV. Après 5 minutes, les signes catatoniques s'améliorent : plus de rigidité, plus d'anomalie neurovégétative, mouvements spontanés.</dd></div>
+        <div id="fact-F34"><dt>F34</dt><dd>Après l'épreuve, il parle d'une voix basse et faible mais répond de façon adaptée, en phrases complètes, et boit et mange sans difficulté.</dd></div>
+        <div id="fact-F35"><dt>F35</dt><dd>Bilan d'admission : bilirubine totale 7,3 mg/dL (réf. 0,1-1,2) ; bilirubine conjuguée 5,7 mg/dL (réf. 0,0-0,3) ; ASAT 128 UI/L ; ALAT 123 UI/L ; phosphatases alcalines 639 UI/L. (L'article ne donne les références de l'ASAT, de l'ALAT et des PAL qu'avec le bilan du centre, F19 ; la page les reprend et le dit.)</dd></div>
+        <div id="fact-F36"><dt>F36</dt><dd>Céruloplasmine sérique basse, 14,5 mg/dL (réf. 20-35).</dd></div>
+        <div id="fact-F37"><dt>F37</dt><dd>Cuprurie des 24 heures 254 µg/24 h (référence donnée : « < 40-60 µg/24 h »). La page prend 60 pour calculer le multiple, et le dit.</dd></div>
+        <div id="fact-F38"><dt>F38</dt><dd>IRM cérébrale : hypersignal T1 des noyaux gris centraux et des thalamus ventrolatéraux, des deux côtés, épargnant le pallidum.</dd></div>
+        <div id="fact-F39"><dt>F39</dt><dd>Examen ophtalmologique : pas d'anneau de Kayser-Fleischer.</dd></div>
+        <div id="fact-F40"><dt>F40</dt><dd>Échographie abdominale : foie cirrhotique avec de multiples lésions hyperéchogènes.</dd></div>
+        <div id="fact-F41"><dt>F41</dt><dd>Biopsie hépatique : architecture nodulaire avec collapsus du parenchyme, cholestase, bouchons biliaires et inflammation lobulaire ; les éléments que les auteurs jugent évocateurs d'une maladie de Wilson sont la nécrose centrolobulaire et une stéatose macrovésiculaire discrète.</dd></div>
+        <div id="fact-F42"><dt>F42</dt><dd>Biopsie : coloration du fer (bleu de Prusse) négative ; coloration du cuivre positive.</dd></div>
+        <div id="fact-F43"><dt>F43</dt><dd>Le cuivre hépatique n'a pas été dosé. Le test génétique ATP7B n'a pas été fait (moyens limités de l'établissement).</dd></div>
+        <div id="fact-F44"><dt>F44</dt><dd>Score de Leipzig selon les auteurs : 6 points (céruloplasmine basse, cuprurie élevée, signes neurologiques, histologie hépatique compatible) ; selon eux, cela confirme la maladie de Wilson.</dd></div>
+        <div id="fact-F45"><dt>F45</dt><dd>Consanguinité : son père et deux oncles paternels ont chacun épousé l'une de trois sœurs, leurs cousines germaines.</dd></div>
+        <div id="fact-F46"><dt>F46</dt><dd>Dans ces trois foyers, chaque famille a eu un enfant atteint d'une maladie du foie grave ou mortelle.</dd></div>
+        <div id="fact-F47"><dt>F47</dt><dd>Rapporté à part : un cousin est mort de cirrhose vers 50 ans ; une cousine est morte vers 20 ans, dans le post-partum, d'une hépatite auto-immune.</dd></div>
+        <div id="fact-F48"><dt>F48</dt><dd>Trientine 250 mg trois fois par jour et sulfate de zinc 220 mg trois fois par jour, sur avis de la gastro-entérologie.</dd></div>
+        <div id="fact-F49"><dt>F49</dt><dd>Évalué par l'hépatologie de transplantation et inscrit sur liste de greffe hépatique.</dd></div>
+        <div id="fact-F50"><dt>F50</dt><dd>La psychiatrie recommande lorazépam 0,5 mg per os deux fois par jour pour la catatonie ; bonne réponse et bonne tolérance à l'hôpital.</dd></div>
+        <div id="fact-F52"><dt>F52</dt><dd>Au contrôle à 3 mois : émoussement affectif résiduel, instabilité posturale, tremblements ; prend bien trientine et zinc.</dd></div>
+        <div id="fact-F53"><dt>F53</dt><dd>Sans assurance santé, il n'est pas revu en psychiatrie ni en neurologie.</dd></div>
+        <div id="fact-F54"><dt>F54</dt><dd>À la soumission de l'article, il a reçu une greffe hépatique réussie et son état est stable.</dd></div>
+        <div id="fact-F55"><dt>F55</dt><dd>Les auteurs listent ce qui orientait vers une psychose d'origine organique : le bilan hépatique anormal, l'hypersensibilité aux effets extrapyramidaux, la catatonie.</dd></div>
+        <div id="fact-F56"><dt>F56</dt><dd>Ils soulignent le retard diagnostique malgré des indices précoces : enzymes hépatiques anormales, symptômes neuropsychiatriques au milieu de la vie, antécédents familiaux de maladie du foie ; après le test HFE négatif, aucun diagnostic différentiel plus large n'a été recherché.</dd></div>
+        <div id="fact-F58"><dt>F58</dt><dd>Ils précisent que l'absence d'anneau de Kayser-Fleischer n'exclut pas la maladie de Wilson.</dd></div>
+      </dl>
+      <h3>Contexte, tel que les auteurs le présentent</h3>
+      <dl>
+        <div id="fact-B1"><dt>B1</dt><dd>La maladie de Wilson est une maladie autosomique récessive du métabolisme du cuivre, due à des mutations d'ATP7B, qui code une protéine de transport du cuivre. Un ATP7B défectueux incorpore moins de cuivre à l'apocéruloplasmine et en excrète moins dans la bile ; le cuivre s'accumule dans le foie, le cerveau et d'autres organes.</dd></div>
+        <div id="fact-B4"><dt>B4</dt><dd>L'usage des antipsychotiques dans la maladie de Wilson est souvent limité par une hypersensibilité aux effets extrapyramidaux ; le modèle dominant est un dysfonctionnement des noyaux gris centraux lié aux dépôts de cuivre.</dd></div>
+        <div id="fact-B5"><dt>B5</dt><dd>Plus de la moitié des catatonies en milieu médical relèvent d'une affection médicale générale (les auteurs citent Oldham 2018).</dd></div>
+      </dl>
+      <h3>Tiré des revues citées par l'article</h3>
+      <dl>
+        <div id="fact-R1"><dt>R1</dt><dd>Maladie hépatique héréditaire autosomique récessive ; incidence d'environ 1 sur 30 000 naissances.</dd></div>
+        <div id="fact-R2"><dt>R2</dt><dd>ATP7B est une ATPase de transport du cuivre, surtout hépatocytaire, située sur la membrane canaliculaire ; elle participe à l'excrétion biliaire du cuivre et module la synthèse de céruloplasmine. Quand elle fait défaut, le cuivre s'accumule dans l'hépatocyte. Le cuivre ionique libre entraîne un stress oxydatif qui lèse membranes, protéines et ADN, surtout dans le foie et le cerveau. L'atteinte cérébrale est en général symétrique, prédominant sur les noyaux gris centraux.</dd></div>
+        <div id="fact-R3"><dt>R3</dt><dd>Les troubles psychiatriques sont le mode de révélation chez 10 à 20 % des patients. Psychose et catatonie sont plus fréquentes dans la forme neurologique. Les patients à présentation surtout neuropsychiatrique consultent plus tard, attendent plus longtemps leur diagnostic et ont une évolution moins bonne que ceux à présentation hépatique.</dd></div>
+        <div id="fact-R4"><dt>R4</dt><dd>Anneau de Kayser-Fleischer : liseré de cuivre doré à brun-vert à la périphérie de la cornée. Présent chez environ 95 % des patients à présentation neurologique et environ 65 % de ceux à présentation hépatique.</dd></div>
+        <div id="fact-R5"><dt>R5</dt><dd>Examens diagnostiques : recherche d'un anneau de Kayser-Fleischer, céruloplasmine sérique, cuprurie des 24 heures, biopsie hépatique (histologie, histochimie, dosage du cuivre), génétique.</dd></div>
+        <div id="fact-R6"><dt>R6</dt><dd>Le traitement élimine l'excès de cuivre et empêche sa réaccumulation : les chélateurs (pénicillamine, trientine) fixent le cuivre et augmentent son excrétion urinaire ; le zinc bloque son absorption intestinale. Une hépatite sévère ou une insuffisance hépatique peut imposer une greffe.</dd></div>
+        <div id="fact-R7"><dt>R7</dt><dd>Certains cirrhotiques ont des lésions symétriques en hypersignal T1 des noyaux gris centraux, propres à la maladie du foie et non à la maladie de Wilson, qui traduisent probablement une accumulation de manganèse.</dd></div>
+        <div id="fact-R11"><dt>R11</dt><dd>Toutes les recommandations préconisent de dépister les apparentés au premier degré d'un patient atteint.</dd></div>
+        <div id="fact-R12"><dt>R12</dt><dd>L'EASL et l'ESPGHAN utilisent le score de Leipzig (anneau de Kayser-Fleischer, symptômes neurologiques, céruloplasmine, anémie hémolytique à Coombs négatif, cuivre hépatique, cuprurie, mutations ATP7B). 4 points signent une forte probabilité. Le score repose sur un consensus d'experts.</dd></div>
+      </dl>
+      <h3>Cas d'autres patients, utilisés pour les images</h3>
+      <dl>
+        <div id="fact-R13"><dt>R13</dt><dd>Srinidhi S, et al. Radiol Case Rep 2026;21(10):4414-8. doi:10.1016/j.radcr.2026.06.055. CC BY 4.0. Un homme de 21 ans atteint de maladie de Wilson : anneaux de Kayser-Fleischer, céruloplasmine 8 mg/dL, hypersignal T2/FLAIR symétrique des noyaux caudés, des putamens, des pallidums et des thalamus. Les auteurs attribuent les anomalies T2 typiques à la démyélinisation et à la gliose liées au cuivre, et notent que l'intoxication au manganèse donne plutôt des pallidums en hypersignal T1.</dd></div>
+        <div id="fact-R14"><dt>R14</dt><dd>Tithi F, et al. Cureus 2026;18(8):e114216. doi:10.7759/cureus.114216. CC BY 4.0. Dégénérescence hépatocérébrale acquise : syndrome neuropsychiatrique et extrapyramidal chronique des hépatopathies avancées avec shunts porto-systémiques, qui ressemble à la maladie de Wilson. Un homme de 64 ans, cirrhotique, sans maladie de Wilson, avait des pallidums en hypersignal T1 des deux côtés, attribués au manganèse que le foie n'élimine plus.</dd></div>
+      </dl>
+      <h3>Images et radiologie générale, hors article</h3>
+      <dl>
+        <div id="fact-I0"><dt>I0</dt><dd>L'article ne contient ni figure ni image.</dd></div>
+        <div id="fact-G2"><dt>G2</dt><dd>En T2 et en FLAIR, un tissu plus riche en eau (œdème, démyélinisation, gliose) apparaît en hypersignal.</dd></div>
+        <div id="fact-G5"><dt>G5</dt><dd>Un hypersignal T1 de la substance grise profonde traduit un raccourcissement du T1 par une substance paramagnétique (manganèse, certains produits de dégradation du sang) ou par du calcium ou de la graisse.</dd></div>
+      </dl>
+      <h3>Ce que l'article ne dit pas</h3>
+      <dl>
+        <div id="fact-N2"><dt>N2</dt><dd>Valeurs des constantes (fréquence cardiaque, pression artérielle, température) et tout examen non listé (INR, albumine, ammoniémie, NFS, bilan thyroïdien, toxicologie, valeurs du fer).</dd></div>
+        <div id="fact-N3"><dt>N3</dt><dd>Examen abdominal (hépatomégalie, splénomégalie, ascite), astérixis, tremblement à l'admission.</dd></div>
+        <div id="fact-N4"><dt>N4</dt><dd>Cours de la pensée, insight, jugement, évaluation du risque, scores cognitifs.</dd></div>
+        <div id="fact-N6"><dt>N6</dt><dd>De quels foyers venaient les deux cousins ; combien d'enfants avait chaque foyer.</dd></div>
+        <div id="fact-N7"><dt>N7</dt><dd>Date et indication de la greffe, type de donneur, état psychique ou neurologique après la greffe.</dd></div>
+        <div id="fact-N9"><dt>N9</dt><dd>Si quelqu'un dans la famille a depuis été dépisté.</dd></div>
+      </dl>
+    </div>
+  </details>
+  <div class="disc">À visée pédagogique uniquement. Ceci n'est pas un avis médical. Cette page ne diagnostique ni ne traite aucune maladie. Si vous êtes inquiet pour votre santé ou celle d'un proche, consultez un médecin.</div>
+  <div class="row">
+    <button id="traceBtn" type="button" aria-pressed="false">Afficher la traçabilité</button>
+    <a href="/fr/cases/">Tous les cas en français</a> · <a href="/cases/02-wilson-catatonia/" hreflang="en" lang="en">English</a>
+    <span>Elliot Crooks · elliotcrooks.com · © 2026</span>
+  </div>
+</footer>
+
+
+<script>
+(function(){
+'use strict';
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
+const smooth=t=>{t=clamp(t);return t*t*(3-2*t)};
+const NS='http://www.w3.org/2000/svg';
+const el=(n,a,p)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);p&&p.appendChild(e);return e};
+
+/* temporary gate, same key and storage as the rest of the site */
+(function(){const PASS='elliot',g=$('#gate'),i=$('#gate-input'),b=$('#gate-btn'),er=$('#gate-err');const bg=[...document.body.children].filter(e=>e!==g&&e.tagName!=='SCRIPT');const enter=()=>requestAnimationFrame(()=>requestAnimationFrame(()=>document.body.classList.add('in')));let ok=false;try{ok=sessionStorage.getItem('ec_auth')==='1'}catch(e){}if(ok){g.classList.add('gone');enter();return;}bg.forEach(e=>e.inert=true);function go(){if(i.value===PASS){try{sessionStorage.setItem('ec_auth','1')}catch(e){}g.classList.add('gone');bg.forEach(e=>e.inert=false);enter();}else{er.classList.add('show');i.value='';i.focus();setTimeout(()=>er.classList.remove('show'),2000);}}b.addEventListener('click',go);i.addEventListener('keydown',e=>{if(e.key==='Enter')go();});i.focus();})();
+
+/* cursor */
+if(matchMedia('(pointer:fine)').matches&&!RM){const cur=$('#cur'),ring=$('#curR');let mx=-99,my=-99,rx=-99,ry=-99;document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cur.style.left=mx+'px';cur.style.top=my+'px'},{passive:true});(function aR(){rx+=(mx-rx)*.14;ry+=(my-ry)*.14;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(aR)})();document.addEventListener('mouseover',e=>{ring.classList.toggle('h',!!e.target.closest('a,button,input'))});}
+
+/* menu */
+const hb=$('#hamburger'),dr=$('#drawer');function menu(o){hb.classList.toggle('open',o);dr.classList.toggle('open',o);hb.setAttribute('aria-expanded',o);hb.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu');document.body.style.overflow=o?'hidden':'';[$('main'),$('footer'),$('.rail')].forEach(e=>e.inert=o);if(o)dr.querySelector('a').focus();}
+hb.addEventListener('click',()=>menu(!dr.classList.contains('open')));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dr.classList.contains('open')){menu(false);hb.focus();}});
+
+/* headline reveal */
+const io=new IntersectionObserver(es=>{es.forEach(x=>{if(!x.isIntersecting)return;x.target.classList.add('on');io.unobserve(x.target);})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+$$('h2.rv').forEach(h=>{const l=document.createElement('span');l.className='ln';while(h.firstChild)l.appendChild(h.firstChild);h.appendChild(l);});
+$$('h2.rv,#revealH').forEach(e=>io.observe(e));
+
+/* exam tabs (ARIA tabs pattern) */
+const tabs=$$('[role=tab]'),panels=$$('[role=tabpanel]');
+function sel(t,focus){tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;$('#'+x.getAttribute('aria-controls')).hidden=!on;});if(focus)t.focus();}
+tabs.forEach((t,i)=>{t.addEventListener('click',()=>sel(t));t.addEventListener('keydown',e=>{let j=null;if(e.key==='ArrowRight')j=(i+1)%tabs.length;if(e.key==='ArrowLeft')j=(i-1+tabs.length)%tabs.length;if(e.key==='Home')j=0;if(e.key==='End')j=tabs.length-1;if(j!==null){e.preventDefault();sel(tabs[j],true);}});});
+$$('[data-count]').forEach(c=>{const n=$$('.fd.ab',$('#'+c.dataset.count)).length;c.textContent=n+(n>1?' anormaux':' anormal');});
+
+/* lorazepam switch: shows the report's after-state; rows it did not re-describe stay as they were */
+const lb=$('#lzpBtn'),ls=$('#lzpState'),box=$('#examBox');
+lb.addEventListener('click',()=>{const on=lb.getAttribute('aria-pressed')!=='true';lb.setAttribute('aria-pressed',on);box.classList.toggle('post',on);ls.textContent=on?'5 minutes après':'Avant l\'injection';
+  $$('[data-count]').forEach(c=>{const p=$('#'+c.dataset.count);const n=$$('.fd.ab',p).filter(f=>!(on&&f.classList.contains('flip'))).length;c.textContent=n+(n>1?' anormaux':' anormal');});});
+
+/* differential accordions */
+$$('.ddx-item button').forEach(b=>b.addEventListener('click',()=>{const it=b.parentElement,o=!it.classList.contains('open');it.classList.toggle('open',o);b.setAttribute('aria-expanded',o);}));
+
+/* lab bars: shared log axis of value ÷ upper limit. Positions are computed from the printed values; nothing animates through other values. */
+const A0=Math.log(0.15),A1=Math.log(30);const pos=x=>clamp((Math.log(Math.max(x,0.15))-A0)/(A1-A0))*100;
+const tk=$('#ticks');[[0.25,'¼×'],[0.5,'½×'],[1,'1×'],[2,'2×'],[5,'5×'],[10,'10×'],[20,'20×']].forEach(([v,l])=>{const s=document.createElement('span');s.style.left=pos(v)+'%';s.textContent=l;tk.appendChild(s);});
+$$('.lab[data-v]').forEach(r=>{const v=+r.dataset.v,lo=+r.dataset.lo,hi=+r.dataset.hi,b=$('.bar',r);const m=v/hi;
+  const add=(c,st,txt)=>{const d=document.createElement('i');d.className=c;Object.assign(d.style,st);if(txt)d.textContent=txt;b.appendChild(d);return d;};
+  add('track',{});[0.25,0.5,1,2,5,10,20].forEach(g=>add('grid',{left:pos(g)+'%'}));
+  const L=pos(lo/hi);add('norm',{left:L+'%',width:(pos(1)-L)+'%'});
+  if(r.dataset.soft){const s=pos(+r.dataset.soft/hi);add('norm soft',{left:s+'%',width:(pos(1)-s)+'%'});}
+  if(r.dataset.was)add('ghost',{left:pos(+r.dataset.was/hi)+'%'});
+  add('dot',{left:pos(m)+'%'});
+  const x=m>=1?(m>=10?Math.round(m):m.toFixed(1))+'× upper limit':(m*hi/lo*100).toFixed(0)+'% of lower limit';
+  const px=pos(m),lab=add('x',{left:px+'%'},x);if(px>78)lab.classList.add('r');else if(px<15)lab.classList.add('l');});
+
+/* mechanism: three states driven by scroll */
+const pile=$('#pile');[[220,240],[250,262],[286,232],[318,280],[236,300],[270,330],[306,316],[342,248],[210,350],[352,350],[384,300],[262,390],[300,372],[332,402],[230,410],[380,384],[408,350],[400,246],[360,420],[286,430]].forEach(([x,y])=>el('circle',{cx:x,cy:y,r:7},pile));
+const routes=$('#routes'),pumpX=$('#pumpX'),spill=$('#spill'),steps=$$('.step'),mech=$('#mechanism');let lastS=-1;
+function mechSet(s){if(s===lastS)return;lastS=s;routes.setAttribute('opacity',s===0?1:.12);pumpX.setAttribute('opacity',s>=1?1:0);pile.setAttribute('opacity',s>=1?1:0);spill.setAttribute('opacity',s>=2?1:0);steps.forEach((e,i)=>e.classList.toggle('on',i===s));}
+
+/* pedigree */
+(function(){const g=$('#pedG');const xs=[150,450,750];xs.forEach((cx,i)=>{
+  el('rect',{x:cx-90,y:40,width:44,height:44},g);el('circle',{cx:cx+68,cy:62,r:22},g);
+  el('line',{x1:cx-46,y1:58,x2:cx+46,y2:58},g);el('line',{x1:cx-46,y1:66,x2:cx+46,y2:66},g);
+  el('line',{x1:cx,y1:66,x2:cx,y2:170},g);
+  if(i===0){el('rect',{x:cx-22,y:170,width:44,height:44,fill:'#E0263A',stroke:'#E0263A'},g);el('path',{d:'M'+(cx-70)+' 250 L'+(cx-30)+' 218',stroke:'#F5F0E8'},g);el('path',{d:'M'+(cx-30)+' 218 l-14 2 m14 -2 l-2 14',stroke:'#F5F0E8'},g);}
+  else{el('rect',{x:cx-17,y:175,width:34,height:34,transform:'rotate(45 '+cx+' 192)',fill:'#E0263A',stroke:'#E0263A'},g);}
+  const t=el('text',{x:cx,y:280,'text-anchor':'middle',class:'svgt',stroke:'none'},g);t.textContent=i===0?'Le patient':'Un enfant atteint';});
+  const t=el('text',{x:150,y:24,'text-anchor':'middle',class:'svgt',stroke:'none'},g);t.textContent='Son père + sa mère';
+  [[450,"Oncle + tante"],[750,"Oncle + tante"]].forEach(([x,s])=>{const u=el('text',{x:x,y:24,'text-anchor':'middle',class:'svgt',stroke:'none'},g);u.textContent=s;});
+  el('line',{x1:104,y1:62,x2:60,y2:62,'stroke-dasharray':'4 6',opacity:.0},g);})();
+
+/* scroll loop */
+const prog=$('#prog'),chs=$$('[data-ch]'),links=$$('.rail a'),nch=$('#nch'),rail=$('#rail');let tick=false;
+function onScroll(){tick=false;const vh=innerHeight,max=document.documentElement.scrollHeight-vh;prog.style.transform='scaleX('+clamp(scrollY/max)+')';
+  const r=mech.getBoundingClientRect(),span=r.height-vh;const p=span>40?clamp(-r.top/span):clamp((vh*.7-r.top)/(r.height*.6));mechSet(p<.3?0:p<.65?1:2);
+  let cur=-1;chs.forEach((c,i)=>{if(c.getBoundingClientRect().top<vh*.5)cur=i});const nt=cur<0?'':links[cur].textContent;if(nch.textContent!==nt)nch.textContent=nt;
+  links.forEach((l,i)=>{l.classList.toggle('on',i===cur);if(i===cur)l.setAttribute('aria-current','true');else l.removeAttribute('aria-current')});
+  rail.classList.toggle('paper',cur>=0&&chs[cur].classList.contains('paper'));}
+addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});addEventListener('resize',()=>{onScroll();if(innerWidth>1024&&dr.classList.contains('open'))menu(false)},{passive:true});onScroll();
+
+/* fact trace */
+const tb=$('#traceBtn');function setTrace(o){document.body.classList.toggle('trace',o);tb.setAttribute('aria-pressed',o);tb.textContent=o?'Masquer la traçabilité':'Afficher la traçabilité';}
+$$('sup.f').forEach(sp=>{sp.innerHTML=sp.textContent.trim().split(/\s+/).map(c=>'<a href="#fact-'+c+'">'+c+'</a>').join(' ')});
+document.addEventListener('click',e=>{const a=e.target.closest('sup.f a');if(a)$('#facts').open=true;});
+if(/^#fact-/.test(location.hash))$('#facts').open=true;
+tb.addEventListener('click',()=>setTrace(!document.body.classList.contains('trace')));if(/[?&]trace=1/.test(location.search))setTrace(true);
+})();
+</script>
+<script src="/assets/rad.js" defer></script>
+</body>
+</html>

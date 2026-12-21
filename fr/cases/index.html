@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Folie Lucide : des cas cliniques de neuropsychiatrie publiés, racontés comme des histoires, avec le raisonnement.">
+<meta name="theme-color" content="#000d1a">
+<meta name="robots" content="noindex">
+<title>Folie Lucide. Elliot Crooks</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23000d1a'/><text y='72' x='50' text-anchor='middle' font-size='54' font-family='serif' fill='%23940000' font-weight='bold'>EC</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400;1,700&family=DM+Mono&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--cr:#940000;--crt:#E0263A;--pr:#003049;--space:#000d1a;--st:#669bbc;--iv:#F5F0E8;--sa:#C9B99A;--fd:'Libre Baskerville',Georgia,serif;--fb:'Cormorant Garamond',Georgia,serif;--fm:'DM Mono',ui-monospace,monospace;--crl:#F2596B;--gut:clamp(1.5rem,5vw,4.5rem);--ease:cubic-bezier(.16,1,.3,1)}
+html{-webkit-text-size-adjust:100%;scrollbar-color:var(--st) var(--space);font-synthesis:none}
+::selection{background:var(--crt);color:#fff}
+body{background:var(--space);color:var(--iv);font-family:var(--fb);overflow-x:hidden;min-height:100svh;display:flex;flex-direction:column}
+a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1px}
+:focus-visible{outline:2px solid var(--st);outline-offset:3px}
+#cur,#curR{display:none}
+@media(pointer:fine) and (prefers-reduced-motion:no-preference){body,a,button,input{cursor:none}#cur{display:block;position:fixed;width:7px;height:7px;background:var(--crt);border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%)}#curR{display:block;position:fixed;width:30px;height:30px;border:1px solid rgba(102,155,188,.6);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:width .25s,height .25s,border-color .25s}#curR.h{width:52px;height:52px;border-color:var(--crt)}}
+nav{position:fixed;top:0;left:0;right:0;z-index:300;display:flex;justify-content:space-between;align-items:center;padding:.45rem clamp(1.5rem,4vw,3.5rem);background:rgba(0,13,26,.94);backdrop-filter:blur(14px)}
+.nlogo{font-family:var(--fm);font-size:clamp(.72rem,.95vw,.84rem);letter-spacing:.2em;text-transform:uppercase;color:var(--iv);text-decoration:none;opacity:.86;display:inline-flex;align-items:center;min-height:44px}
+.nlinks{display:flex;gap:2.2rem;list-style:none;align-items:center}
+.nlinks a{font-family:var(--fm);font-size:clamp(.68rem,.85vw,.76rem);letter-spacing:.14em;text-transform:uppercase;color:var(--iv);text-decoration:none;opacity:.6;transition:opacity .2s;position:relative;padding:.3rem 0}
+.nlinks a::after{content:'';position:absolute;bottom:-2px;left:0;width:0;height:1px;background:var(--crt);transition:width .3s}
+.nlinks a:hover,.nlinks a.cur{opacity:1}.nlinks a:hover::after,.nlinks a.cur::after{width:100%}
+.hamburger{display:none;flex-direction:column;justify-content:center;align-items:center;gap:5px;background:none;border:none;z-index:400;width:44px;height:44px}
+.hamburger span{display:block;width:22px;height:1.5px;background:var(--paper);transition:transform .3s,opacity .3s}
+.hamburger.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}.hamburger.open span:nth-child(2){opacity:0}.hamburger.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+.drawer{position:fixed;inset:0;background:var(--space);z-index:350;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2.2rem;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+.drawer.open{opacity:1;visibility:visible}
+.drawer a{font-family:var(--fd);font-size:clamp(2rem,7vw,3.2rem);color:var(--iv);text-decoration:none;font-style:italic;opacity:.75}
+main{flex:1;padding:clamp(7rem,14vw,11rem) var(--gut) clamp(4rem,8vw,7rem)}
+.wrap{max-width:1080px}
+h1{font-family:var(--fd);font-weight:700;letter-spacing:-.04em;line-height:.92;font-size:clamp(3.2rem,10vw,8.5rem);margin-bottom:clamp(1.4rem,3vw,2.4rem)}
+h1 em{font-style:italic;color:var(--crt)}
+.lede{font-size:clamp(1.25rem,1.6vw,1.55rem);line-height:1.55;max-width:30em;color:rgba(245,240,232,.86)}
+.list{list-style:none;margin-top:clamp(3rem,6vw,5rem);border-top:1px solid rgba(245,240,232,.18)}
+.case a{display:grid;grid-template-columns:clamp(3.5rem,8vw,7rem) minmax(0,1fr) auto;gap:clamp(1rem,3vw,2.5rem);align-items:baseline;padding:clamp(1.6rem,3.4vw,2.8rem) 0;border-bottom:1px solid rgba(245,240,232,.18);text-decoration:none}
+.case .n{font-family:var(--fm);font-size:.82rem;letter-spacing:.08em;color:var(--st);font-variant-numeric:tabular-nums}
+.case h2{font-family:var(--fd);font-weight:700;font-size:clamp(1.9rem,4.6vw,3.8rem);letter-spacing:-.03em;line-height:1;text-wrap:balance;transition:transform .5s var(--ease)}
+.case h2 em{font-style:italic;color:var(--crt)}
+.case p{font-size:clamp(1.12rem,1.35vw,1.3rem);line-height:1.5;margin-top:.8rem;max-width:34em;color:rgba(245,240,232,.82)}
+.case .meta{font-family:var(--fm);font-size:.78rem;letter-spacing:.04em;color:var(--st);margin-top:1rem;line-height:1.6}
+.case .go{font-family:var(--fm);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--iv);opacity:.7;transition:opacity .3s,color .3s}
+.case a:hover h2{transform:translateX(.4rem)}.case a:hover .go{opacity:1;color:var(--crl)}
+.soon{padding:clamp(1.4rem,2.8vw,2.2rem) 0;font-family:var(--fm);font-size:.8rem;letter-spacing:.06em;color:rgba(245,240,232,.62)}
+footer{background:#00060d;padding:clamp(2.5rem,5vw,4rem) var(--gut) 2.5rem}
+footer .disc{font-family:var(--fm);font-size:.82rem;line-height:1.75;color:var(--iv);opacity:.9;border:1px solid rgba(245,240,232,.25);padding:1rem 1.2rem;max-width:48rem}
+footer .row{margin-top:2rem;font-family:var(--fm);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;opacity:.7}
+@media(max-width:1024px){.nlinks{display:none}.hamburger{display:flex}}
+@media(max-width:768px){.case a{grid-template-columns:minmax(0,1fr)}.case .go{display:none}}
+@media(prefers-reduced-motion:reduce){.case h2,.case .go{transition:none}.case a:hover h2{transform:none}}
+#gate{position:fixed;inset:0;background:var(--space);z-index:10000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2rem;transition:opacity .6s,visibility .6s}
+#gate.gone{opacity:0;visibility:hidden;pointer-events:none}
+#gate-logo{font-family:var(--fd);font-size:clamp(2.4rem,6vw,4rem);font-weight:700;color:var(--iv);letter-spacing:-.04em}#gate-logo span{color:var(--crt)}
+#gate-sub{font-family:var(--fm);font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--st)}
+#gate-form{display:flex;flex-direction:column;align-items:center;gap:1rem;margin-top:1rem}
+#gate-input{background:transparent;border:none;border-bottom:1px solid rgba(245,240,232,.3);padding:.6rem 0;font-family:var(--fm);font-size:1rem;letter-spacing:.14em;color:var(--iv);text-align:center;width:220px;outline:none}#gate-input:focus{border-color:var(--crt)}
+#gate-btn{font-family:var(--fm);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--iv);background:none;border:1px solid rgba(245,240,232,.3);padding:.8rem 1.6rem;min-height:44px}#gate-btn:hover{border-color:var(--crt);color:var(--crt)}
+#gate-err{font-family:var(--fm);font-size:.78rem;letter-spacing:.1em;color:var(--crl);opacity:0;transition:opacity .3s}#gate-err.show{opacity:1}
+</style>
+<script src="/assets/theme.js"></script>
+<link rel="stylesheet" href="/assets/system.css">
+</head>
+<body>
+<div id="gate" role="dialog" aria-modal="true" aria-label="Mot de passe requis">
+  <div id="gate-logo">E<span>C</span></div>
+  <div id="gate-sub">Aperçu privé</div>
+  <div id="gate-form">
+    <label for="gate-input" style="position:absolute;left:-9999px">Mot de passe</label>
+    <input id="gate-input" type="password" placeholder="mot de passe" autocomplete="off">
+    <button id="gate-btn" type="button">Entrer</button>
+    <div id="gate-err" role="alert">Incorrect</div>
+  </div>
+</div>
+<div id="cur" aria-hidden="true"></div><div id="curR" aria-hidden="true"></div>
+<nav id="nav" aria-label="Site">
+  <a href="/" class="nlogo">Elliot Crooks</a>
+  <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
+  <ul class="nlinks">
+    <li><a href="/cases/">Cases</a></li>
+    <li><a href="/about.html">About</a></li>
+    <li><a href="/research.html">Research</a></li>
+    <li><a href="/writing.html">Writing</a></li>
+    <li><a href="/contact.html">Contact</a></li>
+    <li><a href="/reads.html">Reads</a></li>
+    <li><a href="/fr/cases/" class="cur" aria-current="page">Français</a></li>
+  </ul>
+</nav>
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Menu">
+  <a href="/cases/">Cases</a><a href="/about.html">About</a><a href="/research.html">Research</a><a href="/writing.html">Writing</a><a href="/contact.html">Contact</a><a href="/reads.html">Reads</a><a href="/fr/cases/" aria-current="page">Français</a>
+  </div>
+
+<main>
+  <div class="wrap">
+    <h1>Folie Lucide</h1>
+    <p class="lede">Des cas cliniques de neuropsychiatrie publiés, racontés comme des histoires à faire défiler. Chacun s’arrête pour votre diagnostic différentiel, montre le raisonnement et relie chaque fait à sa source. Écrits directement en français. <a href="/cases/" hreflang="en" lang="en">All cases in English</a></p>
+    <ol class="list">
+<!-- cases:fr -->
+      <li class="case">
+        <a href="/fr/cases/02-wilson-catatonia/">
+          <span class="n">02</span><img class="cthumb" src="/cases/02-wilson-catatonia/kayser-fleischer-ring.jpg" alt="Gros plan d’un œil avec un anneau brunâtre au bord de la cornée, un anneau de Kayser-Fleischer (un autre patient)" loading="lazy">
+          <div>
+            <h2>Psychose, catatonie et bilan hépatique anormal</h2>
+            <p>Un homme suivi pour un délire de persécution cesse presque de manger et de parler. Son bilan hépatique était anormal depuis des mois.</p>
+            <div class="meta">Reports, 2025 · accès libre</div><div class="thumbc">Photo : Herbert L. Fred, MD, et Hendrik A. van Dijk, CC BY 3.0, via Wikimedia Commons</div>
+          </div>
+          <span class="go">Lire</span>
+        </a>
+      </li>
+      <li class="case">
+        <a href="/fr/cases/01-anti-nmdar-teratoma/">
+          <span class="n">01</span>
+          <div>
+            <h2>Psychose et crises convulsives chez une étudiante de 21 ans</h2>
+            <p>Elle est traitée pour une psychose. Puis elle fait deux crises convulsives.</p>
+            <div class="meta">Annals of Medicine and Surgery, 2026 · accès libre</div>
+          </div>
+          <span class="go">Lire</span>
+        </a>
+      </li>
+<!-- /cases:fr -->
+    </ol>
+    <p class="soon">D’autres cas bientôt.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="disc">À visée pédagogique uniquement. Ceci n’est pas un avis médical. Ces pages ne diagnostiquent ni ne traitent aucune maladie. Si vous êtes inquiet pour votre santé ou celle d’un proche, consultez un médecin.</div>
+  <div class="row">Elliot Crooks · elliotcrooks.com · © 2026</div>
+</footer>
+
+<script>
+(function(){
+'use strict';
+const $=s=>document.querySelector(s);
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+/* temporary gate, same key and storage as the rest of the site */
+(function(){const PASS='elliot',g=$('#gate'),i=$('#gate-input'),b=$('#gate-btn'),er=$('#gate-err');const bg=[...document.body.children].filter(e=>e!==g&&e.tagName!=='SCRIPT');let ok=false;try{ok=sessionStorage.getItem('ec_auth')==='1'}catch(e){}if(ok){g.classList.add('gone');return;}bg.forEach(e=>e.inert=true);function go(){if(i.value===PASS){try{sessionStorage.setItem('ec_auth','1')}catch(e){}g.classList.add('gone');bg.forEach(e=>e.inert=false);}else{er.classList.add('show');i.value='';i.focus();setTimeout(()=>er.classList.remove('show'),2000);}}b.addEventListener('click',go);i.addEventListener('keydown',e=>{if(e.key==='Enter')go();});i.focus();})();
+/* cursor */
+if(matchMedia('(pointer:fine)').matches&&!RM){const cur=$('#cur'),ring=$('#curR');let mx=-99,my=-99,rx=-99,ry=-99;document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cur.style.left=mx+'px';cur.style.top=my+'px'},{passive:true});(function aR(){rx+=(mx-rx)*.14;ry+=(my-ry)*.14;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(aR)})();document.addEventListener('mouseover',e=>{ring.classList.toggle('h',!!e.target.closest('a,button,input'))});}
+/* menu */
+const hb=$('#hamburger'),dr=$('#drawer');function menu(o){hb.classList.toggle('open',o);dr.classList.toggle('open',o);hb.setAttribute('aria-expanded',o);hb.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu');document.body.style.overflow=o?'hidden':'';[$('main'),$('footer')].forEach(e=>e.inert=o);if(o)dr.querySelector('a').focus();}
+hb.addEventListener('click',()=>menu(!dr.classList.contains('open')));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dr.classList.contains('open')){menu(false);hb.focus();}});
+addEventListener('resize',()=>{if(innerWidth>1024&&dr.classList.contains('open'))menu(false)},{passive:true});
+})();
+</script>
+</body>
+</html>

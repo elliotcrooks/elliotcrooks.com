@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Folie Lucide, cas 01. Une étudiante de 21 ans est traitée pour une psychose. Puis elle convulse. Un cas de neuropsychiatrie raconté d'après un article publié en accès libre.">
+<meta name="theme-color" content="#000d1a">
+<meta name="robots" content="noindex">
+<title>Cas 01 : psychose et crises convulsives chez une étudiante de 21 ans. Folie Lucide, Elliot Crooks</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23000d1a'/><text y='72' x='50' text-anchor='middle' font-size='54' font-family='serif' fill='%23940000' font-weight='bold'>EC</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400;1,700&family=DM+Mono&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.className='js'</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--cr:#940000;--crt:#E0263A;--pr:#003049;--space:#000d1a;--st:#669bbc;--iv:#F5F0E8;--sa:#C9B99A;--fd:'Libre Baskerville',Georgia,serif;--fb:'Cormorant Garamond',Georgia,serif;--fm:'DM Mono',ui-monospace,monospace;--crl:#F2596B;--gut:clamp(1.5rem,5vw,4.5rem);--rail:0px;--ease:cubic-bezier(.16,1,.3,1)}
+html{-webkit-text-size-adjust:100%;scrollbar-color:var(--st) var(--space);font-synthesis:none}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+::selection{background:var(--crt);color:#fff}
+[id]{scroll-margin-top:4.5rem}
+body{background:var(--space);color:var(--iv);font-family:var(--fb);overflow-x:hidden;caret-color:var(--crt)}
+a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1px}
+:focus-visible{outline:2px solid var(--st);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--iv);color:var(--pr);padding:.95rem 1.1rem;font-family:var(--fm);font-size:.8rem;z-index:1000}
+.skip:focus{left:0}
+
+/* cursor (site pattern, fine pointers only) */
+#cur,#curR{display:none}
+@media(pointer:fine) and (prefers-reduced-motion:no-preference){body,a,button,input{cursor:none}#cur{display:block;position:fixed;width:7px;height:7px;background:var(--crt);border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%)}#curR{display:block;position:fixed;width:30px;height:30px;border:1px solid rgba(102,155,188,.6);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:width .25s,height .25s,border-color .25s}#curR.h{width:52px;height:52px;border-color:var(--crt)}}
+
+/* nav (site pattern) */
+nav{position:fixed;top:0;left:0;right:0;z-index:300;display:flex;justify-content:space-between;align-items:center;padding:.45rem clamp(1.5rem,4vw,3.5rem);background:rgba(0,13,26,.94);backdrop-filter:blur(14px)}
+.nlogo{font-family:var(--fm);font-size:clamp(.72rem,.95vw,.84rem);letter-spacing:.2em;text-transform:uppercase;color:var(--iv);text-decoration:none;opacity:.86;display:inline-flex;align-items:center;min-height:44px}
+.nlinks{display:flex;gap:2.2rem;list-style:none;align-items:center}
+.nlinks a{font-family:var(--fm);font-size:clamp(.68rem,.85vw,.76rem);letter-spacing:.14em;text-transform:uppercase;color:var(--iv);text-decoration:none;opacity:.6;transition:opacity .2s;position:relative;padding:.3rem 0}
+.nlinks a::after{content:'';position:absolute;bottom:-2px;left:0;width:0;height:1px;background:var(--crt);transition:width .3s}
+.nlinks a:hover,.nlinks a.cur{opacity:1}.nlinks a.cur::after{width:100%}.nlinks a:hover::after{width:100%}
+.nch{display:none;font-family:var(--fm);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--st);margin-left:auto;margin-right:.6rem;transition:opacity .3s}
+.hamburger{display:none;flex-direction:column;justify-content:center;align-items:center;gap:5px;background:none;border:none;z-index:400;width:44px;height:44px}
+.hamburger span{display:block;width:22px;height:1.5px;background:var(--iv);transition:transform .3s,opacity .3s}
+.hamburger.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}.hamburger.open span:nth-child(2){opacity:0}.hamburger.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+.drawer{position:fixed;inset:0;background:var(--space);z-index:350;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2.2rem;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+.drawer.open{opacity:1;visibility:visible}
+.drawer a{font-family:var(--fd);font-size:clamp(2rem,7vw,3.2rem);color:var(--iv);text-decoration:none;font-style:italic;opacity:.75}
+#prog{position:fixed;top:0;left:0;height:2px;width:100%;background:var(--crt);transform-origin:0 50%;transform:scaleX(0);z-index:500}
+
+/* chapter rail */
+.rail{display:none}
+@media(min-width:1100px){
+  :root{--rail:11rem}
+  .rail{display:block;position:fixed;left:clamp(1.5rem,4vw,3.5rem);top:50%;transform:translateY(-50%);z-index:200;mix-blend-mode:difference}
+  .rail ol{list-style:none;display:flex;flex-direction:column;gap:.15rem}
+  .rail a{display:flex;align-items:center;gap:.7rem;padding:.32rem 0;font-family:var(--fm);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:#fff;opacity:.64;transition:opacity .25s}
+  .rail a::before{content:'';width:.9rem;height:1px;background:currentColor;transition:width .45s var(--ease)}
+  .rail a:hover{opacity:.9}.rail a:hover::before{width:1.5rem}
+  .rail a.on{opacity:1}.rail a.on::before{width:2.2rem}
+}
+
+/* type */
+.label{font-family:var(--fm);font-size:clamp(.75rem,.8vw,.8rem);letter-spacing:.16em;text-transform:uppercase;color:var(--st);display:flex;align-items:center;gap:1rem;margin-bottom:1.6rem}
+.label::before{content:'';width:2.4rem;height:1px;background:var(--crt);flex-shrink:0}
+h1,h2,h3{font-family:var(--fd);font-weight:700;letter-spacing:-.03em;line-height:.98;text-wrap:balance}
+h2{font-size:clamp(2.3rem,5.6vw,5rem);margin-bottom:clamp(1.8rem,3vw,3rem)}
+h2 em,h1 em{font-style:italic;color:var(--crt)}
+p{font-size:clamp(1.25rem,1.55vw,1.5rem);line-height:1.58;font-weight:400;max-width:29em;text-wrap:pretty}
+p+p{margin-top:1.3rem}
+.dim{color:rgba(245,240,232,.8)}
+.q{font-family:var(--fd);font-style:italic;font-size:clamp(1.3rem,2.3vw,2rem);line-height:1.35;color:var(--iv);margin-top:clamp(2.5rem,5vw,4.5rem);max-width:24em}
+.q::before{content:'';display:block;width:2.4rem;height:2px;background:var(--crt);margin-bottom:1.1rem}
+sup.f{display:none;font-family:var(--fm);font-size:.68rem;letter-spacing:.04em;color:var(--st);margin-left:.25em;vertical-align:super;line-height:0;font-style:normal;font-weight:400}
+.trace sup.f{display:inline}
+.on-light sup.f{color:var(--pr)}
+
+section{position:relative;padding:clamp(5rem,11vw,9.5rem) var(--gut) clamp(5rem,11vw,9.5rem) calc(var(--gut) + var(--rail))}
+.wrap{max-width:1080px}
+/* motion: content is visible by default. Only headline openers and the rewind beats animate in, and only with JS. */
+.rv>.ln{display:block;clip-path:inset(0 -5% 100% -5%);transform:translateY(.28em);transition:clip-path 1.1s var(--ease),transform 1.1s var(--ease)}
+.rv.on>.ln{clip-path:inset(-12% -5% -30% -5%);transform:none}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:7rem var(--gut) clamp(4rem,9vw,7rem) calc(var(--gut) + var(--rail));overflow:hidden}
+#heroTrace{position:absolute;inset:0;width:100%;height:100%}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,var(--space) 6%,rgba(0,13,26,.66) 42%,rgba(0,13,26,0) 82%);pointer-events:none}
+.hero .wrap{position:relative;z-index:2}
+h1{font-size:clamp(3.2rem,10.5vw,9.5rem);line-height:.92;letter-spacing:-.04em;margin-bottom:clamp(1.6rem,3vw,2.6rem)}
+h1 span{display:block}
+.js h1 span{clip-path:inset(0 -5% 100% -5%);transform:translateY(.3em);transition:clip-path 1.2s var(--ease),transform 1.2s var(--ease)}
+.js h1 span:nth-child(2){transition-delay:.16s}
+.js .in h1 span{clip-path:inset(-12% -5% -30% -5%);transform:none}
+.js .hero-sub,.js .cue{opacity:0;transition:opacity 1s ease .7s}
+.js .in .hero-sub,.js .in .cue{opacity:1}
+.hero-sub{font-family:var(--fd);font-style:italic;font-size:clamp(1.05rem,1.9vw,1.6rem);line-height:1.5;color:var(--iv);max-width:26em}
+.by{font-family:var(--fm);font-size:.78rem;letter-spacing:.03em;line-height:1.7;color:rgba(245,240,232,.78);margin-top:1.4rem;max-width:34rem}
+.by a{color:var(--iv)}
+.js .by{opacity:0;transition:opacity 1s ease .9s}.js .in .by{opacity:1}
+.hero-sub b{font-weight:400;color:var(--st)}
+.cue{margin-top:clamp(2rem,4vw,3.5rem);font-family:var(--fm);font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--st);display:flex;align-items:center;gap:.9rem}
+.cue i{display:block;width:1px;height:2.6rem;background:var(--crt);transform-origin:top;animation:cue 2.2s cubic-bezier(.6,0,.2,1) infinite}
+@keyframes cue{0%{transform:scaleY(0)}55%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+
+/* GCS */
+.gcs{margin-top:clamp(2.5rem,5vw,4rem);display:grid;grid-template-columns:auto 1fr;gap:clamp(1.2rem,3vw,2.5rem);align-items:end;max-width:44rem}
+.gcs-num{font-family:var(--fd);font-weight:700;font-size:clamp(4.5rem,11vw,9rem);line-height:.8;letter-spacing:-.04em;font-variant-numeric:lining-nums}
+.gcs-num small{font-size:.32em;color:var(--st);letter-spacing:0;font-weight:400}
+.ticks{display:grid;grid-template-columns:repeat(13,1fr);gap:clamp(3px,.6vw,7px);height:clamp(2.6rem,6vw,4.2rem)}
+.ticks i{background:rgba(245,240,232,.13);transform:scaleY(.25);transform-origin:bottom;transition:transform .5s cubic-bezier(.2,.8,.2,1),background .5s}
+.on .ticks i{transform:scaleY(1)}
+.on .ticks i.lit{background:var(--crt)}
+.cap{font-family:var(--fm);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--st);margin-top:.9rem;line-height:1.6}
+
+/* rewind */
+.beats{list-style:none;margin:clamp(2rem,4vw,3.5rem) 0;border-top:1px solid rgba(245,240,232,.16)}
+.beats li{display:grid;grid-template-columns:clamp(4.5rem,10vw,9rem) 1fr;gap:1rem;align-items:baseline;padding:clamp(1.3rem,2.6vw,2.2rem) 0;border-bottom:1px solid rgba(245,240,232,.16)}
+.beats span{font-family:var(--fm);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--st)}
+.beats strong{font-family:var(--fd);font-weight:400;font-size:clamp(1.5rem,3.6vw,3rem);line-height:1.2;letter-spacing:-.02em}
+
+/* course tape: scroll scrubs time. Rewinds to onset, then replays the course beat by beat. */
+.course{margin:clamp(2rem,4vw,3.5rem) 0}
+.course .beats{margin:0}
+.tape{max-width:44rem;margin-bottom:clamp(1rem,2vw,1.6rem)}
+.tape-read{display:flex;justify-content:space-between;align-items:flex-start;min-height:3.1em;gap:1rem;font-family:var(--fm);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--st);min-height:1.5em}
+.tape-now{color:var(--iv);text-align:right}
+.tape-track{position:relative;height:24px;margin-top:.7rem}
+.tape-track::before{content:'';position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(245,240,232,.24)}
+.tape-fill{position:absolute;left:0;right:0;top:50%;height:2px;margin-top:-1px;background:var(--crt);transform-origin:0 50%;transform:scaleX(1)}
+.tape-track em{position:absolute;top:50%;width:11px;height:11px;margin:-5.5px 0 0 -5.5px;border-radius:50%;background:var(--space);border:1.5px solid rgba(245,240,232,.5);transition:background .3s,border-color .3s,transform .3s var(--ease)}
+.tape-track em:last-of-type{margin-left:-11px}.tape-track em:first-of-type{margin-left:0}
+.tape-track em.hit{background:var(--crt);border-color:var(--crt);transform:scale(1.15)}
+.tape-head{position:absolute;top:0;bottom:0;left:0;width:2px;margin-left:-1px;background:var(--iv);will-change:transform}
+.js .course.live .beats li{opacity:.55;transition:opacity .5s var(--ease)}
+.js .course.live .beats li.hit{opacity:1}
+.beats li span{transition:color .4s}
+.beats li.hit span{color:var(--crl)}
+
+/* pause */
+.pause{background:var(--pr)}
+.pause h2{font-size:clamp(2.6rem,7vw,6.2rem)}
+.ddx{display:grid;gap:0;margin-top:clamp(2rem,4vw,3.5rem);border-top:1px solid rgba(245,240,232,.25)}
+.ddx-item{border-bottom:1px solid rgba(245,240,232,.25)}
+.ddx-item button{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:3rem 1fr auto;gap:1rem;align-items:baseline;padding:clamp(1.1rem,2.2vw,1.7rem) 0;font-family:var(--fd);font-size:clamp(1.25rem,2.6vw,2.1rem);letter-spacing:-.015em;line-height:1.2;color:var(--iv)}
+.ddx-item button:focus-visible{outline:2px solid var(--sa);outline-offset:3px}
+.ddx-item button .n{font-family:var(--fm);font-size:.78rem;letter-spacing:.12em;color:var(--sa)}
+.ddx-item button .t{transition:transform .45s var(--ease)}
+.ddx-item button .pm{position:relative;width:1rem;height:1rem;align-self:center;color:var(--sa);transition:transform .45s var(--ease)}
+.ddx-item button .pm::before,.ddx-item button .pm::after{content:'';position:absolute;left:0;right:0;top:50%;height:1.5px;margin-top:-.75px;background:currentColor}
+.ddx-item button .pm::after{transform:rotate(90deg)}
+.ddx-item button[aria-expanded=true] .pm{transform:rotate(45deg)}
+@media(hover:hover){.ddx-item button:hover{color:#fff}.ddx-item button:hover .t{transform:translateX(.35rem)}.ddx-item button:hover .pm{color:#fff}}
+.ddx-item button:active .t{transform:translateX(.15rem)}
+.ddx-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.2,.7,.2,1)}
+.ddx-body>div{overflow:hidden;visibility:hidden;transition:visibility .45s}
+.ddx-item.open .ddx-body{grid-template-rows:1fr}
+.ddx-item.open .ddx-body>div{visibility:visible}
+.ddx-cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1rem,3vw,3rem);padding:0 0 clamp(1.4rem,2.6vw,2.2rem) 4rem}
+.ddx-cols h3{font-family:var(--fm);font-weight:400;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sa);margin-bottom:.6rem;line-height:1.4}
+.ddx-cols p{font-size:clamp(1.12rem,1.3vw,1.28rem);line-height:1.5}
+.pause .label{color:var(--sa)}
+.pause sup.f{color:var(--sa)}
+
+/* workup */
+.labs{display:grid;grid-template-columns:repeat(3,1fr);margin:clamp(2rem,4vw,3.5rem) 0;border-top:1px solid rgba(245,240,232,.16);border-left:1px solid rgba(245,240,232,.16)}
+.lab{padding:clamp(1.2rem,2.4vw,2rem);border-right:1px solid rgba(245,240,232,.16);border-bottom:1px solid rgba(245,240,232,.16);min-width:0}
+.lab dt{font-family:var(--fm);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--st);margin-bottom:.9rem}
+.lab dd{font-family:var(--fd);font-weight:700;font-size:clamp(2.4rem,5.2vw,4.4rem);letter-spacing:-.03em;line-height:.95;font-variant-numeric:tabular-nums lining-nums}
+.lab dd small{display:block;font-family:var(--fm);font-weight:400;font-size:.82rem;letter-spacing:.02em;color:var(--iv);opacity:.82;margin-top:.8rem;line-height:1.5}
+.lab.wide{grid-column:span 3;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(1rem,3vw,3rem);align-items:center}
+.lab.txt dd small{display:block;font-family:var(--fm);font-size:.82rem;letter-spacing:.02em;opacity:.82;margin-top:.8rem;line-height:1.5}
+.lab.txt dd{font-size:clamp(1.3rem,2.4vw,2rem);font-weight:400;letter-spacing:-.02em;line-height:1.3}
+.lab.wide dd{font-size:clamp(1.4rem,2.6vw,2.1rem);font-weight:400;letter-spacing:-.02em;line-height:1.3}
+#eegIll{width:100%;height:clamp(110px,16vw,170px);display:block}
+
+/* reveal */
+.reveal{background:var(--cr);min-height:100svh;display:flex;align-items:center}
+.reveal .label{color:var(--iv)}.reveal .label::before{background:var(--iv)}
+.reveal h2{font-size:clamp(2.6rem,8.6vw,8rem);line-height:.92;margin-bottom:clamp(2rem,4vw,3.5rem)}
+.reveal h2 span{display:block;overflow:hidden;padding-bottom:.08em}
+.reveal h2 span b{display:block;font-weight:700;transform:translateY(105%);transition:transform 1.2s var(--ease)}
+.reveal h2 span:nth-child(2) b{transition-delay:.55s;font-style:italic}
+.reveal .on h2 span b,.reveal h2.on span b{transform:none}
+.reveal sup.f{color:var(--iv)}
+
+/* mechanism (scroll-driven) */
+.mech{padding:0;height:340svh}
+.mech-stick{position:sticky;top:0;height:100svh;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(1.5rem,3.5vw,4rem);align-items:center;padding:5rem var(--gut) 1.5rem calc(var(--gut) + var(--rail));overflow:hidden}
+.mech svg{width:100%;height:auto;max-height:calc(100svh - 7rem);display:block}
+.mech .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.steps{position:relative;min-height:22rem}
+.step{position:absolute;inset:0;opacity:0;transform:translateY(18px);transition:opacity .6s var(--ease),transform .6s var(--ease);pointer-events:none}
+.step.on{opacity:1;transform:none;pointer-events:auto}
+.step h3{font-size:clamp(1.7rem,3.2vw,2.9rem);line-height:1.02;margin-bottom:1.2rem}
+.step .num{font-family:var(--fm);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--st);display:block;margin-bottom:1rem}
+.pips{display:flex;gap:.4rem;margin-bottom:1.1rem}.pips i{width:2.2rem;height:2px;background:rgba(245,240,232,.2)}.pips i.on{background:var(--crt)}
+.step p{font-size:clamp(1.15rem,1.4vw,1.38rem)}
+.step p.model,.model{font-family:var(--fm);font-size:.78rem;letter-spacing:.06em;line-height:1.7;color:var(--st);margin-top:1.4rem;text-transform:uppercase;max-width:30em}
+.glu{animation:fall 2.4s linear infinite}
+@keyframes fall{0%{transform:translateY(0);opacity:0}15%{opacity:1}80%{opacity:1}100%{transform:translateY(78px);opacity:0}}
+.svgt{font-family:var(--fm);font-size:15px;letter-spacing:.12em;fill:#8fb8d2;text-transform:uppercase}
+
+/* twist */
+.twist-grid{display:grid;grid-template-columns:clamp(5rem,14vw,12rem) minmax(0,1fr);gap:clamp(1.2rem,4vw,4rem)}
+.axis{position:sticky;top:14svh;height:72svh;align-self:start}
+.axis svg{height:100%;width:100%;overflow:visible}
+.twist-block{min-height:52svh;display:flex;flex-direction:column;justify-content:center}
+.twist-block h3{font-size:clamp(1.9rem,4.6vw,4rem);margin-bottom:1.4rem}
+.big{font-family:var(--fd);font-size:clamp(1.9rem,5vw,4.4rem);font-weight:700;letter-spacing:-.03em;line-height:1;max-width:none;margin-bottom:1.4rem;text-wrap:balance}
+.big em{font-style:italic;color:var(--crt)}
+
+/* outcome (light) */
+.light{background:var(--iv);color:var(--pr)}
+.light h2 em{color:var(--cr)}
+.light .label{color:var(--pr)}.light .label::before{background:var(--cr)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:clamp(2.5rem,5vw,4.5rem) 0;border-top:2px solid var(--pr)}
+.stat{padding:clamp(1.2rem,2.4vw,2rem) clamp(1rem,2vw,2rem) 0 0}
+.stat b{display:block;font-family:var(--fd);font-size:clamp(3.2rem,8.5vw,7.5rem);line-height:.85;letter-spacing:-.04em;color:var(--cr);font-variant-numeric:tabular-nums lining-nums}
+.stat span{display:block;font-family:var(--fm);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;margin-top:1rem;line-height:1.6;max-width:16em}
+.points{list-style:none;counter-reset:pt;margin-top:clamp(2rem,4vw,3.5rem);border-top:1px solid rgba(0,48,73,.25)}
+.points li{counter-increment:pt;display:grid;grid-template-columns:clamp(3rem,7vw,6rem) minmax(0,1fr);gap:1rem;padding:clamp(1.4rem,2.8vw,2.4rem) 0;border-bottom:1px solid rgba(0,48,73,.25)}
+.points li::before{content:'0' counter(pt);font-family:var(--fm);font-size:.78rem;letter-spacing:.16em;color:var(--cr);padding-top:.5rem}
+.points h3{font-size:clamp(1.4rem,2.8vw,2.3rem);letter-spacing:-.025em;line-height:1.08;margin-bottom:.7rem}
+.points p{font-size:clamp(1.15rem,1.35vw,1.32rem)}
+.teach{padding-top:0}
+.light ::selection{background:var(--cr);color:var(--iv)}
+
+/* signup + footer */
+.signup{background:var(--space);border-top:1px solid rgba(245,240,232,.12)}
+.signup .flabel{display:block;font-family:var(--fm);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--st);margin-top:2.2rem}
+.signup form{display:flex;gap:0;margin-top:.2rem;max-width:36rem;border-bottom:1px solid var(--iv);transition:border-color .3s}
+.signup input{flex:1;min-width:0;background:none;border:none;color:var(--iv);font-family:var(--fm);font-size:1rem;letter-spacing:.04em;padding:1rem 0;outline:none}
+.signup input::placeholder{color:rgba(245,240,232,.55)}
+.signup input:focus-visible{outline:none}
+.signup form:focus-within{border-color:var(--crt)}
+.signup button{background:none;border:none;color:var(--iv);font-family:var(--fm);font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;padding:1rem 0 1rem 1.2rem;min-height:44px;transition:color .2s,transform .3s var(--ease)}
+.signup button:hover{color:var(--crl);transform:translateX(.25rem)}.signup button:active{transform:none}
+#formMsg{font-family:var(--fm);font-size:.8rem;letter-spacing:.03em;color:var(--st);margin-top:1rem;min-height:1.4em}
+footer{background:#00060d;padding:clamp(3rem,6vw,5rem) var(--gut) 2.5rem calc(var(--gut) + var(--rail))}
+footer h2{font-family:var(--fm);font-weight:400;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--st);margin-bottom:1rem;line-height:1.5}
+footer p{font-size:1.08rem;line-height:1.6;opacity:.82;max-width:44em}
+footer .disc{font-family:var(--fm);font-size:.82rem;letter-spacing:.02em;line-height:1.75;color:var(--iv);opacity:.9;border:1px solid rgba(245,240,232,.25);padding:1rem 1.2rem;margin:2rem 0;max-width:48rem}
+footer .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;align-items:center;margin-top:2.5rem;font-family:var(--fm);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--iv)}
+footer .row span{opacity:.7}
+footer a{transition:color .2s}footer a:hover{color:var(--crl)}
+/* fact list */
+.facts{margin:2rem 0 0;max-width:48rem;border-top:1px solid rgba(245,240,232,.2);border-bottom:1px solid rgba(245,240,232,.2)}
+.facts summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:44px;padding:.9rem 0;font-family:var(--fm);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--iv)}
+.facts summary::-webkit-details-marker{display:none}
+.facts summary span{color:var(--st);letter-spacing:.04em;text-transform:none}
+.facts summary::after{content:'+';font-size:1.1rem;color:var(--sa);transition:transform .3s var(--ease)}
+.facts[open] summary::after{transform:rotate(45deg)}
+.facts-body{padding:0 0 1.6rem}
+.facts-body>p{font-size:1.02rem;margin-bottom:1rem}
+.facts h3{font-family:var(--fm);font-weight:400;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sa);margin:1.6rem 0 .6rem;line-height:1.4}
+.facts dl div{display:grid;grid-template-columns:3.2rem minmax(0,1fr);gap:.8rem;padding:.55rem 0;border-top:1px solid rgba(245,240,232,.1);scroll-margin-top:5rem}
+.facts dl div:target{background:rgba(224,38,58,.12)}
+.facts dt{font-family:var(--fm);font-size:.78rem;color:var(--st);padding-top:.15rem}
+.facts dd{font-size:1.02rem;line-height:1.5}
+sup.f a{color:inherit;text-decoration:none}sup.f a:hover{text-decoration:underline}
+#traceBtn{background:none;border:1px solid rgba(245,240,232,.3);color:var(--iv);font-family:var(--fm);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;padding:.8rem 1.1rem;min-height:44px;transition:border-color .2s,color .2s}
+#traceBtn:hover,#traceBtn[aria-pressed=true]{border-color:var(--crl);color:var(--crl)}#traceBtn:active{transform:translateY(1px)}
+
+@media(max-width:1099px){.nch{display:block}}
+@media(max-width:1024px){.nlinks{display:none}.hamburger{display:flex}
+  .mech-stick{grid-template-columns:1fr;grid-template-rows:auto 1fr;align-items:start;padding-top:4.8rem;gap:1.2rem}
+  .mech svg{max-height:50svh}
+  .steps{min-height:0;height:100%;max-width:38rem}
+  .svgt{font-size:19px;letter-spacing:.08em}
+}
+@media(max-width:768px){
+  .labs{grid-template-columns:1fr 1fr}.lab.wide{grid-column:span 2;grid-template-columns:1fr}.lab.txt{grid-column:span 2}.labs .lab:first-child{grid-column:span 2}
+  .ddx-cols{grid-template-columns:1fr;padding-left:0}
+  .ddx-item button{grid-template-columns:2.2rem 1fr auto}
+  .stats{grid-template-columns:1fr}.stat{padding-bottom:1.2rem;border-bottom:1px solid rgba(0,48,73,.2)}
+  .gcs{grid-template-columns:1fr}
+  .twist-block{min-height:44svh}
+  .twist-grid{grid-template-columns:3.2rem minmax(0,1fr);gap:1rem}
+  .mech svg{width:calc(100% + 2*var(--gut));max-width:none;max-height:none;margin-inline:calc(-1*var(--gut))}
+  .svgt{font-size:24px;letter-spacing:.06em}
+  .axis .svgt{font-size:22px!important}
+}
+/* short screens (landscape phones): unpin the mechanism and show all three steps in flow */
+@media(max-height:560px){
+  .mech{height:auto}
+  .mech-stick{position:static;height:auto;overflow:visible;padding-bottom:4rem}
+  .mech svg{max-height:none;max-width:30rem;margin-inline:auto}
+  .steps{height:auto}
+  .step{position:static;opacity:1;transform:none;pointer-events:auto;margin-bottom:2.2rem}
+}
+@media(prefers-reduced-motion:reduce){
+  .rv>.ln,.js h1 span{clip-path:none;transform:none;transition:none}
+  .js .course.live .beats li,.beats li span,.tape-track em{transition:none}
+  .js .hero-sub,.js .cue,.js .by{opacity:1;transition:none}
+  .ddx-item button .t,.ddx-item button .pm,.signup button{transition:none}
+  .cue i,.glu{animation:none}
+  .reveal h2 span b{transform:none;transition:none}
+  .ticks i{transition:none}
+  .step{transition:none}
+  .ddx-body,.ddx-body>div{transition:none}
+}
+/* temporary site gate (site pattern; remove with the rest of the site's gates) */
+#gate{position:fixed;inset:0;background:var(--space);z-index:10000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2rem;transition:opacity .6s,visibility .6s}
+#gate.gone{opacity:0;visibility:hidden;pointer-events:none}
+#gate-logo{font-family:var(--fd);font-size:clamp(2.4rem,6vw,4rem);font-weight:700;color:var(--iv);letter-spacing:-.04em}#gate-logo span{color:var(--crt)}
+#gate-sub{font-family:var(--fm);font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--st)}
+#gate-form{display:flex;flex-direction:column;align-items:center;gap:1rem;margin-top:1rem}
+#gate-input{background:transparent;border:none;border-bottom:1px solid rgba(245,240,232,.3);padding:.6rem 0;font-family:var(--fm);font-size:1rem;letter-spacing:.14em;color:var(--iv);text-align:center;width:220px;outline:none}#gate-input:focus{border-color:var(--crt)}
+#gate-btn{font-family:var(--fm);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--iv);background:none;border:1px solid rgba(245,240,232,.3);padding:.8rem 1.6rem;min-height:44px}#gate-btn:hover{border-color:var(--crt);color:var(--crt)}
+#gate-err{font-family:var(--fm);font-size:.78rem;letter-spacing:.1em;color:var(--crl);opacity:0;transition:opacity .3s}#gate-err.show{opacity:1}
+</style>
+<script src="/assets/theme.js"></script>
+<link rel="stylesheet" href="/assets/system.css">
+</head>
+<body>
+<div id="gate" role="dialog" aria-modal="true" aria-label="Mot de passe requis">
+  <div id="gate-logo">E<span>C</span></div>
+  <div id="gate-sub">Aperçu privé</div>
+  <div id="gate-form">
+    <label for="gate-input" style="position:absolute;left:-9999px">Mot de passe</label>
+    <input id="gate-input" type="password" placeholder="mot de passe" autocomplete="off">
+    <button id="gate-btn" type="button">Entrer</button>
+    <div id="gate-err" role="alert">Incorrect</div>
+  </div>
+</div>
+<a class="skip" href="#crisis">Aller au cas</a>
+<div id="prog" aria-hidden="true"></div>
+<div id="cur" aria-hidden="true"></div><div id="curR" aria-hidden="true"></div>
+
+<nav id="nav" aria-label="Site">
+  <a href="/" class="nlogo">Elliot Crooks</a>
+  <span class="nch" id="nch" aria-hidden="true"></span>
+  <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
+  <ul class="nlinks">
+    <li><a href="/cases/">Cases</a></li>
+    <li><a href="/about.html">About</a></li>
+    <li><a href="/research.html">Research</a></li>
+    <li><a href="/writing.html">Writing</a></li>
+    <li><a href="/contact.html">Contact</a></li>
+    <li><a href="/reads.html">Reads</a></li>
+    <li><a href="/fr/cases/" class="cur" aria-current="page">Français</a></li>
+  </ul>
+</nav>
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Menu">
+  <a href="/cases/">Cases</a><a href="/about.html">About</a><a href="/research.html">Research</a><a href="/writing.html">Writing</a><a href="/contact.html">Contact</a><a href="/reads.html">Reads</a><a href="/fr/cases/" aria-current="page">Français</a>
+  </div>
+
+<div class="rail" aria-label="Chapitres" role="navigation">
+  <ol>
+    <li><a href="#crisis">Présentation</a></li>
+    <li><a href="#rewind">Histoire</a></li>
+    <li><a href="#pause">Diagnostic différentiel</a></li>
+    <li><a href="#workup">Bilan</a></li>
+    <li><a href="#imaging">Imagerie</a></li>
+    <li><a href="#syndrome">Syndrome</a></li>
+    <li><a href="#reveal">Diagnostic</a></li>
+    <li><a href="#mechanism">Mécanisme</a></li>
+    <li><a href="#twist">La tumeur</a></li>
+    <li><a href="#outcome">Évolution</a></li>
+  </ol>
+</div>
+
+<main>
+<header class="hero" id="top">
+  <canvas id="heroTrace" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="label">Folie Lucide · Cas 01 · Neuropsychiatrie</div>
+    <h1><span>Psychose et crises convulsives</span><span>chez une étudiante de 21 ans</span></h1>
+    <p class="hero-sub">Une étudiante de 21 ans<sup class="f">F1 F2</sup>, des hallucinations, de l'agressivité<sup class="f">F7</sup> et <b>deux crises convulsives.</b><sup class="f">F9</sup> D'abord traitée pour une psychose aiguë.<sup class="f">F10 F11</sup></p>
+    <p class="by">Raconté par <a href="/about.html">Elliot Crooks, MD, PhD</a>, interne en psychiatrie, d'après <a href="#source">un cas clinique publié en accès libre</a>. <a href="/cases/01-anti-nmdar-teratoma/" hreflang="en" lang="en">Read in English</a></p>
+    <div class="cue"><i></i>Faire défiler</div>
+  </div>
+</header>
+
+<section id="crisis" data-ch>
+  <div class="wrap">
+    <h2 class="rv">Présentation</h2>
+    <p class="rv">Un hôpital de recours au Pakistan.<sup class="f">F5</sup> Elle arrive désorientée et agitée.<sup class="f">F12</sup> Aucun déficit neurologique focal.<sup class="f">F14</sup></p>
+    <p class="rv dim">Avant le transfert, elle a fait deux crises tonico-cloniques généralisées. On lui avait aussi donné des antipsychotiques, pour ce qu'on pensait être une psychose aiguë.<sup class="f">F9 F10</sup></p>
+    <div class="gcs rv" role="img" aria-label="Score de Glasgow 10 sur 15">
+      <div class="gcs-num">10<small>/15</small></div>
+      <div>
+        <div class="ticks" aria-hidden="true"></div>
+        <div class="cap">Score de Glasgow à l'arrivée · échelle de 3 à 15<sup class="f">F13</sup></div>
+      </div>
+    </div>
+    <p class="q rv">Des crises. Une vigilance abaissée. Devant une psychose récente, ce sont deux signaux d'alarme : autre chose la produit.<sup class="f">R1</sup> Mais quoi ?</p>
+  </div>
+</section>
+
+<section id="rewind" data-ch>
+  <div class="wrap">
+    <h2 class="rv">Histoire de la maladie</h2>
+    <p class="rv">Elle a 21 ans, elle est en licence, sans antécédent médical. Aucun antécédent psychiatrique, ni chez elle ni dans sa famille.<sup class="f">F1 F2 F3 F4</sup></p>
+    <div class="course" id="course">
+      <div class="tape" aria-hidden="true">
+        <div class="tape-read"><span class="tape-mode">Évolution</span><span class="tape-now">Arrivée · Glasgow 10</span></div>
+        <div class="tape-track"><i class="tape-fill"></i><em style="left:0" class="hit"></em><em style="left:40%" class="hit"></em><em style="left:75%" class="hit"></em><em style="left:100%" class="hit"></em><b class="tape-head"></b></div>
+      </div>
+      <ol class="beats">
+        <li class="hit"><span>D'abord</span><strong>Une céphalée intense.<sup class="f">F6</sup></strong></li>
+        <li class="hit"><span>Puis</span><strong>Une confusion qui s'aggrave. Des hallucinations. Un comportement agressif.<sup class="f">F7</sup></strong></li>
+        <li class="hit"><span>Puis</span><strong>Deux crises généralisées.<sup class="f">F9</sup></strong></li>
+      </ol>
+    </div>
+    <p class="rv dim">L'article ne précise pas de quelles hallucinations il s'agissait.<sup class="f">N1</sup> Nous ne le devinerons pas.</p>
+    <p class="q rv">Quelque part dans cette séquence, elle a été prise en charge comme une patiente psychiatrique.<sup class="f">F10 F11</sup> Quel diagnostic auriez-vous posé ?</p>
+  </div>
+</section>
+
+<section id="pause" class="pause" data-ch>
+  <div class="wrap">
+    <h2 class="rv">Diagnostic différentiel</h2>
+    <p class="rv">Classez-les avant d'ouvrir quoi que ce soit. Puis confrontez chaque hypothèse à ce que vous savez déjà.</p>
+    <div class="ddx rv">
+      <div class="ddx-item">
+        <button type="button" aria-expanded="false" aria-controls="dx1"><span class="n">A</span><span class="t">Trouble psychotique primaire</span><span class="pm" aria-hidden="true"></span></button>
+        <div class="ddx-body" id="dx1"><div><div class="ddx-cols">
+          <div><h3>Pour</h3><p>Des hallucinations et de l'agressivité à 21 ans.<sup class="f">F1 F7</sup> C'est pour cela qu'elle a d'abord été traitée.<sup class="f">F10</sup></p></div>
+          <div><h3>Contre</h3><p>Aucun antécédent psychiatrique.<sup class="f">F4</sup> Une céphalée intense en premier.<sup class="f">F6</sup> Deux crises.<sup class="f">F9</sup> Un Glasgow à 10.<sup class="f">F13</sup></p></div>
+        </div></div></div>
+      </div>
+      <div class="ddx-item">
+        <button type="button" aria-expanded="false" aria-controls="dx2"><span class="n">B</span><span class="t">Méningo-encéphalite infectieuse</span><span class="pm" aria-hidden="true"></span></button>
+        <div class="ddx-body" id="dx2"><div><div class="ddx-cols">
+          <div><h3>Pour</h3><p>Céphalée, confusion, crises.<sup class="f">F6 F7 F9</sup> Impossible de la manquer, et l'équipe n'a pas attendu : ceftriaxone et aciclovir d'emblée, à titre probabiliste.<sup class="f">F25</sup></p></div>
+          <div><h3>Question ouverte</h3><p>L'article ne donne pas les résultats infectieux.<sup class="f">N4</sup> Gardez cette hypothèse en suspens jusqu'au résultat de la ponction lombaire.</p></div>
+        </div></div></div>
+      </div>
+      <div class="ddx-item">
+        <button type="button" aria-expanded="false" aria-controls="dx3"><span class="n">C</span><span class="t">Une réaction aux antipsychotiques</span><span class="pm" aria-hidden="true"></span></button>
+        <div class="ddx-body" id="dx3"><div><div class="ddx-cols">
+          <div><h3>Pour</h3><p>Elle avait reçu des antipsychotiques.<sup class="f">F10</sup> Chez ces patientes, l'apparition d'une rigidité ou d'une instabilité végétative fait parfois évoquer un syndrome malin des neuroleptiques.<sup class="f">R4</sup></p></div>
+          <div><h3>Question ouverte</h3><p>L'article ne décrit ni rigidité, ni fièvre, ni signe végétatif.<sup class="f">N2 N7</sup> Rien ne plaide pour. Rien ne l'exclut.</p></div>
+        </div></div></div>
+      </div>
+      <div class="ddx-item">
+        <button type="button" aria-expanded="false" aria-controls="dx4"><span class="n">D</span><span class="t">Une épilepsie isolée</span><span class="pm" aria-hidden="true"></span></button>
+        <div class="ddx-body" id="dx4"><div><div class="ddx-cols">
+          <div><h3>Pour</h3><p>Deux crises généralisées, puis un Glasgow bas.<sup class="f">F9 F13</sup></p></div>
+          <div><h3>Contre</h3><p>La confusion et les hallucinations sont décrites avant les crises, après une céphalée.<sup class="f">F6 F7 F9</sup> Les crises semblent faire partie de la maladie, avec autre chose en dessous.</p></div>
+        </div></div></div>
+      </div>
+      <div class="ddx-item">
+        <button type="button" aria-expanded="false" aria-controls="dx5"><span class="n">E</span><span class="t">Encéphalite auto-immune</span><span class="pm" aria-hidden="true"></span></button>
+        <div class="ddx-body" id="dx5"><div><div class="ddx-cols">
+          <div><h3>Pour</h3><p>Une jeune femme. Une céphalée, puis une phase psychiatrique, puis des crises et une baisse de vigilance.<sup class="f">F1 F6 F7 F9 F13</sup> C'est l'ordre décrit pour un syndrome à anticorps en particulier.<sup class="f">B6</sup> Environ quatre malades sur cinq sont des femmes.<sup class="f">R4</sup></p></div>
+          <div><h3>Comment le prouver</h3><p>Les anticorps dans le LCR. La recherche dans le LCR est plus sensible que dans le sérum.<sup class="f">F38</sup></p></div>
+        </div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="workup" data-ch>
+  <div class="wrap">
+    <h2 class="rv">Bilan</h2>
+    <dl class="labs rv">
+      <div class="lab"><dt>Leucocytes</dt><dd><span class="flag" role="img" aria-label="élevé">H</span><span>29,8</span><small>G/L · 87 % de neutrophiles<sup class="f">F15</sup></small></dd></div>
+      <div class="lab"><dt>CRP</dt><dd><span class="flag" role="img" aria-label="élevée">H</span><span>7,8</span><small>mg/dL, soit 78 mg/L<sup class="f">F17</sup></small></dd></div>
+      <div class="lab"><dt>Kaliémie</dt><dd><span class="flag" role="img" aria-label="basse">B</span><span>2,7</span><small>mmol/L<sup class="f">F16</sup></small></dd></div>
+      <div class="lab"><dt>Cellules du LCR</dt><dd><span class="flag" role="img" aria-label="élevé">H</span><span>12</span><small>/mm³ · discrète pléiocytose lymphocytaire : plus de globules blancs que la normale dans le liquide céphalorachidien<sup class="f">F18</sup></small></dd></div>
+      <div class="lab"><dt>Protéinorachie</dt><dd><span class="flag" role="img" aria-label="élevée">H</span><span>0,68</span><small>g/L<sup class="f">F19</sup></small></dd></div>
+      <div class="lab txt"><dt>IRM cérébrale</dt><dd>Hypersignal T2-FLAIR, lobe temporal<sup class="f">F21</sup><small>Ses images sont dans la section suivante</small></dd></div>
+      <div class="lab wide">
+        <div><dt>EEG</dt><dd>Ralentissement diffus avec activité delta rythmique intermittente.<sup class="f">F22</sup><small>Une activité plus lente que la normale partout, avec des bouffées d'ondes très lentes et régulières. Illustration du tracé décrit, pas l'enregistrement de la patiente.</small></dd></div>
+        <canvas id="eegIll" role="img" aria-label="Illustration originale d'un tracé EEG ralenti avec des bouffées intermittentes d'ondes delta rythmiques"></canvas>
+      </div>
+    </dl>
+    <p class="rv">Elle reçoit des bolus de méthylprednisolone IV, 1 g par jour pendant 5 jours, en plus des anti-infectieux probabilistes.<sup class="f">F24 F25</sup></p>
+    <p class="q rv">Des chiffres anormaux qui ne nomment pas la maladie. Un seul résultat le fera.</p>
+  </div>
+</section>
+
+
+<section id="imaging" data-ch>
+  <div class="wrap">
+    <h2 class="rv">Neuro-imagerie</h2>
+    <p>Son IRM cérébrale, telle que les auteurs l'ont publiée.<sup class="f">I1</sup> Regardez avant de lire les repères : où est le signal anormal, et de quelle séquence s'agit-il ?</p>
+    <div class="scans">
+      <figure class="scan">
+        <div class="scan-img">
+          <img src="/cases/01-anti-nmdar-teratoma/mri-brain-dwi.jpg" width="800" height="773" alt="IRM cérébrale de la patiente, coupe axiale passant par les lobes temporaux et le mésencéphale, issue de l'article publié" loading="lazy" decoding="async">
+          <svg viewBox="0 0 800 773" aria-hidden="true">
+            <text class="side" x="14" y="392">D</text><text class="side" x="772" y="392">G</text>
+            <g class="ann">
+              <ellipse class="mk-l" cx="196" cy="338" rx="48" ry="82"/>
+              <g class="mk-n"><circle cx="122" cy="252" r="15"/><text x="122" y="252">1</text></g>
+              <ellipse class="mk-l" cx="374" cy="338" rx="62" ry="60"/>
+              <g class="mk-n"><circle cx="374" cy="262" r="15"/><text x="374" y="262">2</text></g>
+            </g>
+          </svg>
+        </div>
+        <div class="scan-bar"><span class="scan-seq">Sa propre IRM · axiale · publiée comme T2-FLAIR</span><button class="scan-tog" type="button" data-off="Afficher les repères" data-on="Masquer les repères">Afficher les repères</button></div>
+        <figcaption>
+          <ol class="scan-key">
+            <li><span class="n">1</span><span>Une bande d'hypersignal le long du cortex d'un lobe temporal.<sup class="f">F21 I1</sup></span></li>
+            <li><span class="n">2</span><span>Le mésencéphale, pour s'orienter. Comparez son gris au repère 1.<sup class="f">I1</sup></span></li>
+          </ol>
+          <p class="scan-cred">Image : Moin-Ud-Din-Arshad M, et al. <cite>Annals of Medicine and Surgery</cite> 2026, figure 1, <a href="https://creativecommons.org/licenses/by/4.0/deed.fr" rel="noopener">CC BY 4.0</a>. Recadrée pour retirer le texte de la console. Les lettres D et G et les repères numérotés sont de nous.</p>
+        </figcaption>
+      </figure>
+    </div>
+    <div class="read">
+      <div><h3>Comment la lire</h3><p>On regarde une coupe axiale comme si l'on se tenait aux pieds de la patiente : sa droite est à votre gauche. L'image publiée porte son R (droite) sur le bord gauche.<sup class="f">G1 I1</sup> En T2-FLAIR, le liquide autour du cerveau est rendu noir, et un tissu qui contient trop d'eau, par œdème, inflammation ou cicatrice, apparaît blanc.<sup class="f">G2</sup> Le repère 1 est dans le lobe temporal, la partie du système limbique qui sert la mémoire et les émotions.<sup class="f">F21</sup></p></div>
+      <div><h3>Deux problèmes d'étiquette</h3><p>Le texte de la console imprimé sur l'image publiée désigne une séquence de diffusion (ep2d_diff, une image de diffusion « trace »), pas un FLAIR.<sup class="f">I1</sup> En diffusion, un hypersignal peut traduire une eau qui ne circule plus librement, comme dans un AVC ou une crise prolongée, ou simplement un fort signal T2 qui « transparaît ». Seule la cartographie ADC correspondante permet de trancher, et l'article n'en montre pas.<sup class="f">G3</sup> L'article donne aussi un côté différent dans le texte et dans la légende : nous n'en affirmons aucun.<sup class="f">F21</sup></p></div>
+      <div><h3>Pourquoi c'est important ici</h3><p>Un hypersignal temporal interne figure sur une liste publiée de signaux d'alarme qui doivent faire rechercher des anticorps devant une psychose récente.<sup class="f">R1</sup></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="syndrome" data-ch>
+  <div class="wrap">
+    <h2 class="rv">Syndrome clinique</h2>
+    <p>Avant le résultat des anticorps, rassemblez les données objectives. Un seul processus doit expliquer un début psychiatrique, des crises, un Glasgow à 10, un LCR inflammatoire, un EEG ralenti et un lobe temporal en hypersignal.</p>
+    <ul class="syn" aria-label="Ses données objectives, regroupées">
+      <li><span class="c">Évolution clinique</span><span class="sv ab"><i class="y"></i><span>Céphalée, puis confusion, hallucinations et agressivité, puis deux crises généralisées. Glasgow 10/15 à l'arrivée.<sup class="f">F6 F7 F9 F13</sup></span></span></li>
+      <li><span class="c">LCR</span><span class="sv ab"><i class="y"></i><span>12 éléments/mm³, lymphocytaires, protéinorachie 0,68 g/L : une inflammation à l'intérieur du système nerveux central.<sup class="f">F18 F19</sup></span></span></li>
+      <li><span class="c">EEG</span><span class="sv ab"><i class="y"></i><span>Ralentissement diffus avec delta rythmique : c'est tout le cerveau qui fonctionne mal, pas un foyer.<sup class="f">F22</sup></span></span></li>
+      <li><span class="c">IRM</span><span class="sv ab"><i class="y"></i><span>Hypersignal temporal, là où le processus est le plus visible.<sup class="f">F21</sup></span></span></li>
+      <li><span class="c">Déficit focal</span><span class="sv"><i class="n"></i><span>Aucun à l'arrivée.<sup class="f">F14</sup></span></span></li>
+      <li><span class="c">Infection exclue</span><span class="sv"><i class="u"></i><span>Non rapporté. Ceftriaxone et aciclovir ont été donnés en attendant.<sup class="f">N4 F25</sup></span></span></li>
+    </ul>
+    <h3 class="syn-h">Face aux critères publiés</h3>
+    <p>Les critères de consensus de 2016 pour une encéphalite auto-immune possible demandent trois choses : un début rapide, en moins de trois mois, de troubles de la mémoire, d'une altération de la conscience ou de symptômes psychiatriques ; au moins un élément parmi un signe focal récent, des crises inexpliquées, plus de cinq éléments par mm³ dans le LCR ou une IRM évocatrice d'encéphalite ; enfin, l'exclusion raisonnable des autres causes.<sup class="f">R7</sup> Elle remplit les deux premiers en quelques semaines, avec trois des quatre éléments.<sup class="f">D1 F9 F18 F21</sup> Le troisième n'est pas documenté dans l'article.<sup class="f">N4</sup></p>
+    <div class="verdict"><b>Syndrome : une encéphalite aiguë, à prédominance limbique, avec des arguments pour une cause immunitaire.</b> Elle rend compte de la phase psychiatrique, des crises, de la baisse de vigilance, du LCR, de l'EEG et de l'IRM. Elle n'explique pas les 29,8 G/L de leucocytes, la CRP ni la kaliémie à 2,7, et l'article n'en propose aucune explication.<sup class="f">F15 F16 F17 N9</sup></div>
+    <p class="q rv">Une encéphalite, donc. Mais contre quoi son système immunitaire se retourne-t-il ?</p>
+  </div>
+</section>
+
+<section id="reveal" class="reveal" data-ch>
+  <div class="wrap">
+    <h2 id="revealH"><span><b>Diagnostic : encéphalite à anticorps anti-récepteurs NMDA</b></span></h2>
+    <p class="rv">Retrouvés dans son liquide céphalorachidien.<sup class="f">F20</sup> C'est une encéphalite à anticorps anti-récepteurs NMDA : son système immunitaire fabrique des anticorps contre un récepteur dont ses propres neurones dépendent.<sup class="f">B1</sup></p>
+    <p class="rv">Les hallucinations étaient les vrais symptômes d'une vraie maladie du cerveau. C'est l'étiquette qui était fausse.<sup class="f">F11</sup></p>
+    <ul class="syn" aria-label="Les critères de 2016 appliqués à son cas">
+      <li><span class="c">Encéphalite auto-immune possible</span><span class="sv ab"><i class="y"></i><span>Critères remplis sur la clinique, avant tout résultat d'anticorps.<sup class="f">R7 D1</sup></span></span></li>
+      <li><span class="c">Encéphalite anti-NMDA probable</span><span class="sv ab"><i class="y"></i><span>Il faut quatre groupes de symptômes sur six, ou trois avec un tératome, et un EEG ou un LCR anormal.<sup class="f">R8</sup> Elle en a trois : troubles du comportement, crises, baisse de vigilance. Langage, mouvements anormaux et signes végétatifs ne sont pas rapportés.<sup class="f">F7 F9 F13 N1 N2</sup> Le tératome, découvert ensuite, complète le tableau.<sup class="f">F23 F30</sup></span></span></li>
+      <li><span class="c">Certaine</span><span class="sv ab"><i class="y"></i><span>Des IgG dirigées contre la sous-unité GluN1 dans le LCR, avec au moins un groupe de symptômes.<sup class="f">R8 F20 B1</sup></span></span></li>
+    </ul>
+    <p class="rv">Son IRM était anormale. Dans la revue citée par l'article, l'IRM cérébrale est normale chez la moitié des malades : une IRM normale n'aurait donc rien exclu.<sup class="f">R10</sup></p>
+  </div>
+</section>
+
+<section id="mechanism" class="mech" data-ch aria-label="Mécanisme">
+  <div class="mech-stick">
+    <h2 class="vh">Mécanisme</h2>
+    <svg viewBox="0 0 800 680" role="img" aria-labelledby="mechT mechD">
+      <title id="mechT">Schéma d'anticorps qui retirent les récepteurs NMDA d'une synapse</title>
+      <desc id="mechD">Schéma original. Le glutamate traverse une synapse vers cinq récepteurs NMDA. Des anticorps se fixent sur les récepteurs. Selon le modèle dominant, les récepteurs liés sont internalisés et le signal s'affaiblit.</desc>
+      <path d="M232 0 L232 118 Q232 236 400 236 Q568 236 568 118 L568 0 Z" fill="#003049" fill-opacity=".7" stroke="#669bbc" stroke-width="2.5"/>
+      <g fill="none" stroke="#C9B99A" stroke-width="2">
+        <circle cx="300" cy="132" r="17"/><circle cx="352" cy="176" r="17"/><circle cx="412" cy="150" r="17"/><circle cx="462" cy="188" r="17"/><circle cx="502" cy="126" r="17"/>
+      </g>
+      <g fill="#C9B99A">
+        <circle cx="295" cy="128" r="3.5"/><circle cx="305" cy="137" r="3.5"/><circle cx="348" cy="172" r="3.5"/><circle cx="357" cy="181" r="3.5"/><circle cx="408" cy="146" r="3.5"/><circle cx="417" cy="155" r="3.5"/><circle cx="458" cy="184" r="3.5"/><circle cx="467" cy="193" r="3.5"/><circle cx="498" cy="122" r="3.5"/><circle cx="507" cy="131" r="3.5"/>
+      </g>
+      <text class="svgt" x="400" y="52" text-anchor="middle">Terminaison présynaptique</text>
+      <g fill="#C9B99A">
+        <circle class="glu" cx="318" cy="248" r="6"/><circle class="glu" cx="362" cy="254" r="6" style="animation-delay:-.7s"/><circle class="glu" cx="404" cy="250" r="6" style="animation-delay:-1.3s"/><circle class="glu" cx="446" cy="256" r="6" style="animation-delay:-1.9s"/><circle class="glu" cx="486" cy="248" r="6" style="animation-delay:-.4s"/>
+      </g>
+      <text class="svgt" x="592" y="216" style="fill:#C9B99A">Glutamate</text>
+      <rect x="0" y="384" width="800" height="296" fill="#003049" fill-opacity=".34"/>
+      <rect x="0" y="350" width="800" height="34" fill="#669bbc" fill-opacity=".2"/>
+      <line x1="0" y1="350" x2="800" y2="350" stroke="#669bbc" stroke-width="2.5"/>
+      <line x1="0" y1="384" x2="800" y2="384" stroke="#669bbc" stroke-width="2.5"/>
+      <g id="lipids" fill="#669bbc" fill-opacity=".55"></g>
+      <g id="endo" opacity="0" fill="#000d1a" fill-opacity=".5" stroke="#8fb8d2" stroke-width="2" stroke-dasharray="6 7">
+        <circle cx="280" cy="478" r="62"/><circle cx="400" cy="478" r="62"/><circle cx="520" cy="478" r="62"/>
+      </g>
+      <g id="recs"></g>
+      <g id="abs"></g>
+      <text class="svgt" x="778" y="584" text-anchor="end">Neurone postsynaptique</text>
+      <g id="sig">
+        <text class="svgt" x="22" y="660">Signal</text>
+        <path id="sigPath" d="" fill="none" stroke="#F5F0E8" stroke-width="3" stroke-linejoin="round"/>
+      </g>
+    </svg>
+    <div class="steps" aria-live="off">
+      <div class="step on">
+        <span class="num">08 · Mécanisme · 1 sur 3</span>
+        <div class="pips" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+        <h3>Les récepteurs NMDA à la synapse</h3>
+        <p>Les récepteurs NMDA se trouvent à la synapse et répondent au glutamate. Ils participent à la plasticité synaptique, à la mémoire et au comportement.<sup class="f">B0</sup></p>
+        <p class="model">Schéma original. Pas à l'échelle.</p>
+      </div>
+      <div class="step">
+        <span class="num">08 · Mécanisme · 2 sur 3</span>
+        <div class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></div>
+        <h3>Les anticorps se fixent sur la sous-unité NR1</h3>
+        <p>Les anticorps visent une partie du récepteur, la sous-unité NR1 (GluN1), et s'y fixent depuis l'extérieur de la cellule.<sup class="f">B1</sup></p>
+      </div>
+      <div class="step">
+        <span class="num">08 · Mécanisme · 3 sur 3</span>
+        <div class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></div>
+        <h3>La perte des récepteurs, selon le modèle dominant</h3>
+        <p>Selon le modèle dominant, les récepteurs liés sont internalisés dans le neurone. Moins de récepteurs en surface, une transmission glutamatergique plus faible.<sup class="f">B1</sup></p>
+        <p class="model">Le modèle dominant, issu du laboratoire. Non mesuré chez cette patiente.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="twist" data-ch>
+  <div class="twist-grid">
+    <div class="axis" aria-hidden="true">
+      <svg viewBox="0 0 120 600" preserveAspectRatio="xMidYMid meet">
+        <path d="M60 30 C60 180 60 300 60 470 Q60 540 84 556" fill="none" stroke="rgba(245,240,232,.16)" stroke-width="1.5"/>
+        <path id="axisPath" d="M60 30 C60 180 60 300 60 470 Q60 540 84 556" fill="none" stroke="#E0263A" stroke-width="2" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+        <circle cx="60" cy="24" r="9" fill="none" stroke="#F5F0E8" stroke-width="1.5"/>
+        <text class="svgt" x="60" y="6" text-anchor="middle" style="font-size:11px">Cerveau</text>
+        <circle id="ovRing" cx="88" cy="560" r="9" fill="none" stroke="#E0263A" stroke-width="1.5" opacity="0"/>
+        <circle id="ovDot" cx="88" cy="560" r="5" fill="#E0263A" opacity="0"/>
+        <text id="ovTxt" class="svgt" x="60" y="592" text-anchor="middle" style="font-size:11px;fill:#E0263A" opacity="0">Ovaire gauche</text>
+      </svg>
+    </div>
+    <div class="wrap">
+      <div class="twist-block">
+        <h2 class="rv">Une réponse lente au traitement</h2>
+        <p class="rv">Au bout d'une semaine, l'amélioration reste modeste.<sup class="f">F26</sup></p>
+        <p class="rv">On commence des échanges plasmatiques. Ils s'arrêtent après trois séances, à cause d'une infection sur cathéter.<sup class="f">F27</sup></p>
+        <p class="q rv">Le traitement est en route. Pourquoi s'améliore-t-elle si lentement ?</p>
+      </div>
+      <div class="twist-block">
+        <p class="big rv">Une IRM pelvienne trouve une masse ovarienne.</p>
+        <p class="rv">L'IRM pelvienne montre une masse kystique de l'ovaire gauche, compatible avec un tératome.<sup class="f">F23</sup></p>
+        <figure class="scan rv" style="margin-top:1.5rem">
+          <div class="scan-img">
+            <img src="/cases/01-anti-nmdar-teratoma/mri-pelvis-t2.jpg" width="800" height="722" alt="IRM pelvienne de la patiente, coupe coronale pondérée T2, issue de l'article publié" loading="lazy" decoding="async">
+            <svg viewBox="0 0 800 722" aria-hidden="true">
+              <text class="side" x="14" y="300">D</text><text class="side" x="772" y="300">G</text>
+              <g class="ann">
+                <ellipse class="mk-l" cx="516" cy="210" rx="66" ry="60"/>
+                <g class="mk-n"><circle cx="610" cy="150" r="15"/><text x="610" y="150">1</text></g>
+                <circle class="mk-l" cx="140" cy="512" r="72"/>
+                <g class="mk-n"><circle cx="140" cy="420" r="15"/><text x="140" y="420">2</text></g>
+              </g>
+            </svg>
+          </div>
+          <div class="scan-bar"><span class="scan-seq">Sa propre IRM · coronale · T2</span><button class="scan-tog" type="button" data-off="Afficher les repères" data-on="Masquer les repères">Afficher les repères</button></div>
+          <figcaption>
+            <ol class="scan-key">
+              <li><span class="n">1</span><span>Notre lecture de la masse : une formation arrondie à sa gauche, au contenu liquidien et hétérogène. L'article ne la repère pas sur l'image ; ce repère est le nôtre.<sup class="f">F23 I2</sup></span></li>
+              <li><span class="n">2</span><span>Sa tête fémorale droite, pour s'orienter.<sup class="f">G1</sup></span></li>
+            </ol>
+            <p>En T2, le liquide est blanc. Les tératomes contiennent le plus souvent de la graisse, que l'on prouve en T1 ou avec suppression de graisse ; l'article ne montre que cette image.<sup class="f">G4 I2</sup></p>
+            <p class="scan-cred">Image : Moin-Ud-Din-Arshad M, et al. <cite>Annals of Medicine and Surgery</cite> 2026, figure 2, <a href="https://creativecommons.org/licenses/by/4.0/deed.fr" rel="noopener">CC BY 4.0</a>. Recadrée pour retirer le texte de la console. Lettres et repères de notre fait.</p>
+          </figcaption>
+        </figure>
+      </div>
+      <div class="twist-block">
+        <h3 class="rv">Pourquoi un tératome compte</h3>
+        <p class="rv">Un tératome peut contenir du tissu nerveux porteur de récepteurs NMDA.<sup class="f">B5</sup> Dans une série, les 25 tératomes examinés exprimaient tous ce récepteur.<sup class="f">R6</sup> Selon le modèle dominant, c'est ce tissu qui déclenche la réponse immunitaire, et le cerveau se retrouve pris dans l'attaque.<sup class="f">B5</sup></p>
+        <p class="rv dim">L'article ne donne pas l'histologie de sa tumeur.<sup class="f">N3</sup> Dans son cas, le lien est une déduction des auteurs à partir du tableau.<sup class="f">F32</sup></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="outcome" class="light on-light" data-ch>
+  <div class="wrap">
+    <h2 class="rv">Traitement et évolution</h2>
+    <p class="rv">Le tératome est retiré chirurgicalement.<sup class="f">F28</sup> Suivent une deuxième cure de bolus de corticoïdes sur 5 jours, puis une décroissance de prednisolone par voie orale.<sup class="f">F29</sup></p>
+    <p class="rv">La vigilance et la parole reviennent peu à peu. Les hallucinations disparaissent.<sup class="f">F31</sup></p>
+    <div class="stats">
+      <div class="stat rv"><b>28</b><span>Jours d'hospitalisation avant la sortie<sup class="f">F33</sup></span></div>
+      <div class="stat rv d1"><b>1</b><span>Mois jusqu'au contrôle : récupération neurologique et psychiatrique complète<sup class="f">F34</sup></span></div>
+      <div class="stat rv d2"><b>0</b><span>Rechute à ce contrôle. Elle avait repris ses études<sup class="f">F35</sup></span></div>
+    </div>
+    <p class="rv">Affect, mémoire et marche étaient normaux.<sup class="f">F34</sup> Le suivi de l'article s'arrête à un mois ; notre récit aussi.<sup class="f">F35</sup></p>
+  </div>
+</section>
+
+<section class="light on-light teach" aria-labelledby="teachH">
+  <div class="wrap">
+    <div class="label rv">Points clés</div>
+    <h2 class="rv" id="teachH">Points clés</h2>
+    <ol class="points">
+      <li class="rv"><div><h3>Des crises au cours d'une psychose : signal d'alarme.</h3><p>Les auteurs veulent que l'encéphalite auto-immune figure au diagnostic différentiel de toute psychose récente avec crises chez une jeune femme.<sup class="f">F36</sup> Une cohorte de 100 patients qu'ils citent classe parmi les drapeaux rouges, qui doivent faire rechercher des anticorps : les crises, un LCR lymphocytaire sans infection, un hypersignal temporal à l'IRM ou un EEG ralenti. Céphalée et baisse de vigilance sont des drapeaux jaunes.<sup class="f">R1</sup> Elle avait des crises, un LCR lymphocytaire, un hypersignal temporal, un EEG ralenti, une céphalée et un Glasgow à 10.<sup class="f">F6 F9 F13 F18 F21 F22</sup> L'article ne donne pas ses résultats infectieux.<sup class="f">N4</sup></p></div></li>
+      <li class="rv"><div><h3>Le diagnostic est dans le LCR.</h3><p>La recherche d'anticorps est plus sensible dans le LCR que dans le sérum.<sup class="f">F38</sup> Les anticorps peuvent n'être présents que dans le LCR : la même cohorte plaide donc pour ponctionner facilement devant une psychose récente.<sup class="f">R2</sup> Là où le test est difficile à obtenir, le retard s'allonge.<sup class="f">F39</sup></p></div></li>
+      <li class="rv"><div><h3>Chercher la tumeur.</h3><p>Les auteurs plaident pour une imagerie pelvienne chez toute femme en âge de procréer qui présente une psychose ou des crises récentes, même sans symptôme pelvien.<sup class="f">F37</sup> Dans la revue qu'ils citent, 80 % des malades opérées de leur tumeur s'amélioraient nettement après le traitement de première ligne, contre 48 % des malades sans tumeur.<sup class="f">R5</sup> Elle s'est améliorée après l'exérèse.<sup class="f">F32</sup> Un cas ne prouve pas la causalité.</p></div></li>
+      <li class="rv"><div><h3>La psychiatrie la voit souvent en premier.</h3><p>Elle a reçu des antipsychotiques pour une psychose présumée.<sup class="f">F10</sup> Le diagnostic est venu du LCR.<sup class="f">F20</sup> C'est classique : beaucoup de malades sont d'abord vues par un psychiatre, 40 % dans une cohorte.<sup class="f">R3 R4</sup> Sa guérison a demandé la psychiatrie, la neurologie et la gynécologie ensemble.<sup class="f">F40</sup></p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- Newsletter signup: hidden until a provider is connected. Remove the hidden attribute to show it. -->
+<section class="signup" aria-labelledby="signH" hidden>
+  <div class="wrap">
+    <div class="label">Folie Lucide</div>
+    <h2 id="signH" style="font-size:clamp(2rem,4.6vw,4rem)">Un cas par semaine.</h2>
+    <p>Un vrai cas publié, raconté comme une histoire, avec le raisonnement. Par e-mail.</p>
+    <label for="email" class="flabel">Adresse e-mail</label>
+    <form id="signForm" novalidate>
+      <input id="email" type="email" name="email" placeholder="vous@exemple.fr" autocomplete="email" inputmode="email" spellcheck="false" aria-describedby="formMsg" required>
+      <button type="submit">S'abonner</button>
+    </form>
+    <div id="formMsg" role="status" aria-live="polite"></div>
+  </div>
+</section>
+</main>
+
+<footer id="source">
+  <h2>Source</h2>
+  <p>Moin-Ud-Din-Arshad M, Akram MB, Darwesh R, et al. Anti-NMDA receptor encephalitis from ovarian teratoma and mimicking psychosis: a report of a patient from a tertiary center in Pakistan. <cite>Annals of Medicine and Surgery</cite>. 2026;88(5):2897-2900. <a href="https://doi.org/10.1097/MS9.0000000000004441" rel="noopener">doi:10.1097/MS9.0000000000004441</a>. Accès libre, CC BY 4.0.</p>
+  <p style="margin-top:1rem">Les points clés s'appuient aussi sur deux articles cités par l'auteur du cas : Dalmau J, et al. <cite>Lancet Neurology</cite>. 2011;10(1):63-74. <a href="https://doi.org/10.1016/S1474-4422(10)70253-2" rel="noopener">doi:10.1016/S1474-4422(10)70253-2</a>. Herken J, Prüss H. <cite>Frontiers in Psychiatry</cite>. 2017;8:25. <a href="https://doi.org/10.3389/fpsyt.2017.00025" rel="noopener">doi:10.3389/fpsyt.2017.00025</a>.</p>
+  <p style="margin-top:1rem">Les faits viennent de l'article publié et sont racontés avec nos propres mots, directement en français. Les deux IRM sont les figures des auteurs, réutilisées sous licence CC BY 4.0, recadrées, avec nos repères. Le tracé d'EEG et le schéma du mécanisme sont des schémas originaux, pas des données de la patiente. Critères diagnostiques : Graus F, et al. <cite>Lancet Neurology</cite>. 2016;15(4):391-404. <a href="https://doi.org/10.1016/S1474-4422(15)00401-9" rel="noopener">doi:10.1016/S1474-4422(15)00401-9</a>. Aucun nom ni détail n'a été ajouté ou modifié ; la patiente n'est pas nommée dans la source.</p>
+  <details class="facts" id="facts">
+    <summary>Chaque fait de cette page, tracé <span>65 lignes</span></summary>
+    <div class="facts-body">
+      <p>Chaque code renvoie à une ligne de notre fiche de faits pour ce cas. Les faits du cas viennent de l'article ; les lignes de contexte sont formulées comme l'article les formule ; rien de ce qui figure sous « ce que l'article ne dit pas » n'est affirmé sur cette page.</p>
+      <h3>Tiré de l'article</h3>
+      <dl>
+        <div id="fact-F1"><dt>F1</dt><dd>Femme de 21 ans.</dd></div>
+        <div id="fact-F2"><dt>F2</dt><dd>Étudiante en licence.</dd></div>
+        <div id="fact-F3"><dt>F3</dt><dd>Sans antécédent médical.</dd></div>
+        <div id="fact-F4"><dt>F4</dt><dd>Aucun antécédent psychiatrique personnel ou familial.</dd></div>
+        <div id="fact-F5"><dt>F5</dt><dd>Prise en charge dans un hôpital de recours au Pakistan.</dd></div>
+        <div id="fact-F6"><dt>F6</dt><dd>La maladie commence par une céphalée intense.</dd></div>
+        <div id="fact-F7"><dt>F7</dt><dd>La céphalée est suivie d'une confusion croissante, d'hallucinations et d'un comportement agressif.</dd></div>
+        <div id="fact-F9"><dt>F9</dt><dd>Deux crises tonico-cloniques généralisées avant le transfert vers l'hôpital de recours.</dd></div>
+        <div id="fact-F10"><dt>F10</dt><dd>Avant le transfert, elle a reçu des antipsychotiques pour une psychose aiguë présumée.</dd></div>
+        <div id="fact-F11"><dt>F11</dt><dd>Les auteurs parlent d'un premier diagnostic erroné de maladie psychiatrique primaire, qui a retardé le traitement.</dd></div>
+        <div id="fact-F12"><dt>F12</dt><dd>À l'arrivée : désorientée et agitée.</dd></div>
+        <div id="fact-F13"><dt>F13</dt><dd>À l'arrivée : score de Glasgow 10/15.</dd></div>
+        <div id="fact-F14"><dt>F14</dt><dd>À l'arrivée : aucun déficit neurologique focal.</dd></div>
+        <div id="fact-F15"><dt>F15</dt><dd>Leucocytes 29,8 G/L, 87 % de neutrophiles (hyperleucocytose selon l'article).</dd></div>
+        <div id="fact-F16"><dt>F16</dt><dd>Kaliémie 2,7 mmol/L (hypokaliémie selon l'article).</dd></div>
+        <div id="fact-F17"><dt>F17</dt><dd>CRP 7,8 mg/dL (élevée selon l'article).</dd></div>
+        <div id="fact-F18"><dt>F18</dt><dd>LCR : 12 éléments/µL, discrète pléiocytose lymphocytaire.</dd></div>
+        <div id="fact-F19"><dt>F19</dt><dd>Protéinorachie 68 mg/dL (élevée selon l'article).</dd></div>
+        <div id="fact-F20"><dt>F20</dt><dd>Anticorps IgG anti-récepteurs NMDA positifs dans le LCR ; c'est ce résultat qui a établi le diagnostic.</dd></div>
+        <div id="fact-F21"><dt>F21</dt><dd>IRM cérébrale : hypersignal T2-FLAIR du lobe temporal.</dd></div>
+        <div id="fact-F22"><dt>F22</dt><dd>EEG : ralentissement diffus avec activité delta rythmique intermittente.</dd></div>
+        <div id="fact-F23"><dt>F23</dt><dd>IRM pelvienne : masse annexielle kystique gauche compatible avec un tératome.</dd></div>
+        <div id="fact-F24"><dt>F24</dt><dd>Méthylprednisolone IV 1 g/j pendant 5 jours.</dd></div>
+        <div id="fact-F25"><dt>F25</dt><dd>Ceftriaxone et aciclovir donnés de façon probabiliste.</dd></div>
+        <div id="fact-F26"><dt>F26</dt><dd>Légère amélioration après une semaine ; ailleurs, les auteurs parlent d'une réponse partielle à l'immunothérapie initiale.</dd></div>
+        <div id="fact-F27"><dt>F27</dt><dd>Échanges plasmatiques commencés puis arrêtés après trois séances à cause d'une infection sur cathéter.</dd></div>
+        <div id="fact-F28"><dt>F28</dt><dd>Exérèse chirurgicale du tératome.</dd></div>
+        <div id="fact-F29"><dt>F29</dt><dd>Après la chirurgie : deuxième cure de corticoïdes sur 5 jours, puis décroissance de prednisolone orale.</dd></div>
+        <div id="fact-F30"><dt>F30</dt><dd>Séquence cohérente dans tout l'article : résultat des anticorps et première immunothérapie, puis IRM pelvienne, puis chirurgie, puis nette amélioration.</dd></div>
+        <div id="fact-F31"><dt>F31</dt><dd>Vigilance et parole s'améliorent progressivement ; les hallucinations disparaissent.</dd></div>
+        <div id="fact-F32"><dt>F32</dt><dd>Les auteurs attribuent la nette amélioration à l'exérèse de la tumeur après une réponse partielle à l'immunothérapie. C'est leur interprétation d'une seule patiente.</dd></div>
+        <div id="fact-F33"><dt>F33</dt><dd>Sortie en état stable après 28 jours d'hospitalisation.</dd></div>
+        <div id="fact-F34"><dt>F34</dt><dd>Au contrôle à un mois : récupération neurologique et psychiatrique complète ; affect, mémoire et marche normaux.</dd></div>
+        <div id="fact-F35"><dt>F35</dt><dd>Au contrôle, elle avait repris ses études et n'avait pas rechuté. Le suivi ne dure qu'un mois.</dd></div>
+        <div id="fact-F36"><dt>F36</dt><dd>Les auteurs : l'encéphalite auto-immune doit figurer au diagnostic différentiel d'une psychose récente avec crises chez la jeune femme.</dd></div>
+        <div id="fact-F37"><dt>F37</dt><dd>Les auteurs plaident pour une imagerie pelvienne chez les femmes en âge de procréer avec psychose ou crises récentes, même sans symptôme pelvien.</dd></div>
+        <div id="fact-F38"><dt>F38</dt><dd>Les auteurs : la recherche d'anticorps est plus sensible dans le LCR que dans le sérum.</dd></div>
+        <div id="fact-F39"><dt>F39</dt><dd>Les auteurs soulignent l'accès limité aux tests d'anticorps dans les pays à ressources limitées comme cause de retard.</dd></div>
+        <div id="fact-F40"><dt>F40</dt><dd>Prise en charge par la psychiatrie, la neurologie et la gynécologie.</dd></div>
+      </dl>
+      <h3>Contexte, tel que l'article le présente</h3>
+      <dl>
+        <div id="fact-B0"><dt>B0</dt><dd>Les récepteurs NMDA modulent la plasticité synaptique, la mémoire et le comportement.</dd></div>
+        <div id="fact-B1"><dt>B1</dt><dd>Les anticorps visent la sous-unité NR1 (GluN1) du récepteur NMDA. Modèle dominant : internalisation des récepteurs induite par les anticorps, avec baisse de la transmission NMDA.</dd></div>
+        <div id="fact-B5"><dt>B5</dt><dd>Un tératome peut contenir du tissu nerveux exprimant des récepteurs NMDA. Modèle dominant : ce tissu déclenche la réponse immunitaire. Non établi chez cette patiente.</dd></div>
+        <div id="fact-B6"><dt>B6</dt><dd>Évolution en phases : prodrome, phase psychiatrique, phase neurologique (crises, dyskinésies, instabilité végétative, troubles de la conscience), récupération. Description générale, pas l'évolution de cette patiente.</dd></div>
+      </dl>
+      <h3>Tiré des articles cités et des critères diagnostiques</h3>
+      <dl>
+        <div id="fact-R1"><dt>R1</dt><dd>Herken et Prüss 2017, cohorte de 100 patients. Drapeaux rouges devant une psychose récente, qui doivent faire rechercher des anticorps : crises ; LCR lymphocytaire ou bandes oligoclonales sans argument pour une infection ; hypersignaux temporaux internes à l'IRM ; EEG ralenti ou épileptique. Drapeaux jaunes : baisse de vigilance, céphalée.</dd></div>
+        <div id="fact-R2"><dt>R2</dt><dd>Herken et Prüss 2017. Les anticorps anti-NMDA peuvent n'être présents que dans le LCR ; les auteurs plaident pour un seuil bas de ponction devant une psychose récente.</dd></div>
+        <div id="fact-R3"><dt>R3</dt><dd>Herken et Prüss 2017. 21 des 53 patients porteurs d'anticorps anti-NMDA (40 %) ont été vus d'abord par un psychiatre.</dd></div>
+        <div id="fact-R4"><dt>R4</dt><dd>Dalmau et al. 2011. Environ 80 % des malades sont des femmes. Beaucoup sont vues d'abord par un psychiatre et reçoivent des antipsychotiques ; si apparaissent ensuite rigidité ou instabilité végétative, on peut évoquer un syndrome malin des neuroleptiques.</dd></div>
+        <div id="fact-R5"><dt>R5</dt><dd>Dalmau et al. 2011. Nette amélioration après le traitement de première ligne chez 80 % des malades opérées de leur tumeur, contre 48 % des malades sans tumeur.</dd></div>
+        <div id="fact-R7"><dt>R7</dt><dd>Graus et al. 2016. Encéphalite auto-immune possible : début rapide (moins de 3 mois) de troubles de la mémoire de travail, d'une altération de la conscience ou de symptômes psychiatriques ; au moins un élément parmi signe focal récent, crises non expliquées par une épilepsie connue, pléiocytose du LCR (plus de 5 éléments/mm³), IRM évocatrice d'encéphalite ; exclusion raisonnable des autres causes.</dd></div>
+        <div id="fact-R8"><dt>R8</dt><dd>Graus et al. 2016. Encéphalite anti-NMDA probable : début rapide d'au moins quatre groupes sur six (comportement ou cognition ; langage ; crises ; mouvements anormaux, dyskinésies ou rigidité ; baisse de la conscience ; dysautonomie ou hypoventilation centrale), avec EEG anormal ou pléiocytose ou bandes oligoclonales, ou trois groupes avec un tératome. Certaine : au moins un groupe et des IgG anti-GluN1, recherchées de préférence dans le LCR, après exclusion des autres causes.</dd></div>
+        <div id="fact-R10"><dt>R10</dt><dd>Dalmau et al. 2011. L'IRM cérébrale est normale chez 50 % des malades ; chez les autres, on peut voir des hypersignaux T2 ou FLAIR des hippocampes, du cortex cérébral ou cérébelleux et d'autres régions.</dd></div>
+        <div id="fact-R6"><dt>R6</dt><dd>Dalmau et al. 2011. Les tératomes de 25 patientes ont été examinés ; tous exprimaient des récepteurs NMDA. Au laboratoire, les anticorps entraînent une perte réversible des récepteurs de surface.</dd></div>
+      </dl>
+      <h3>Images et nos lectures</h3>
+      <dl>
+        <div id="fact-I1"><dt>I1</dt><dd>Figure 1 de l'article : coupe cérébrale axiale passant par les lobes temporaux et le mésencéphale, légendée T2-FLAIR. Le texte de la console imprimé sur l'image désigne une séquence de diffusion (ep2d_diff). L'image porte R (droite) à gauche de l'observateur.</dd></div>
+        <div id="fact-I2"><dt>I2</dt><dd>Figure 2 de l'article : coupe pelvienne coronale pondérée T2 (texte de console : t2_tse_cor), légendée masse annexielle kystique gauche compatible avec un tératome. La formation repérée est notre lecture ; les auteurs ne l'ont pas repérée.</dd></div>
+        <div id="fact-D1"><dt>D1</dt><dd>Notre déduction : les deux décomptes de jours de l'article avant le transfert diffèrent, mais restent tous deux de l'ordre de quelques semaines ; le critère de début en moins de trois mois est donc rempli dans les deux cas.</dd></div>
+      </dl>
+      <h3>Radiologie générale, hors article</h3>
+      <dl>
+        <div id="fact-G1"><dt>G1</dt><dd>Convention radiologique : en coupe axiale et coronale, la droite du patient est à gauche de l'observateur.</dd></div>
+        <div id="fact-G2"><dt>G2</dt><dd>Le FLAIR est une séquence pondérée T2 où le signal de l'eau libre est annulé ; un tissu qui contient plus d'eau (œdème, inflammation, gliose) apparaît en hypersignal.</dd></div>
+        <div id="fact-G3"><dt>G3</dt><dd>En diffusion, un hypersignal peut traduire une diffusion restreinte ou un effet de transparence T2 ; la cartographie du coefficient apparent de diffusion (ADC) permet de trancher.</dd></div>
+        <div id="fact-G4"><dt>G4</dt><dd>En T2, le liquide est en hypersignal. Les tératomes kystiques matures contiennent le plus souvent de la graisse, confirmée en T1 ou avec suppression de graisse.</dd></div>
+      </dl>
+      <h3>Ce que l'article ne dit pas</h3>
+      <dl>
+        <div id="fact-N1"><dt>N1</dt><dd>Non rapporté : le type ou le contenu des hallucinations, un délire, une catatonie ou des mouvements anormaux.</dd></div>
+        <div id="fact-N2"><dt>N2</dt><dd>Non rapporté : constantes vitales, signes végétatifs, passage en réanimation.</dd></div>
+        <div id="fact-N3"><dt>N3</dt><dd>Non rapporté : l'histologie de la tumeur. Le diagnostic de tératome repose sur l'imagerie.</dd></div>
+        <div id="fact-N4"><dt>N4</dt><dd>Non rapporté : anticorps sériques, titres, bandes oligoclonales, résultats infectieux.</dd></div>
+        <div id="fact-N9"><dt>N9</dt><dd>Non rapporté : la cause de l'hyperleucocytose, de la CRP élevée ou de l'hypokaliémie.</dd></div>
+        <div id="fact-N7"><dt>N7</dt><dd>Non rapporté : quel antipsychotique a été donné, ni aucune réaction à celui-ci.</dd></div>
+      </dl>
+    </div>
+  </details>
+  <div class="disc">À visée pédagogique uniquement. Ceci n'est pas un avis médical. Cette page ne diagnostique ni ne traite aucune maladie. Si vous êtes inquiet pour votre santé ou celle d'un proche, consultez un médecin.</div>
+  <div class="row">
+    <button id="traceBtn" type="button" aria-pressed="false">Afficher la traçabilité</button>
+    <a href="/fr/cases/">Tous les cas en français</a> · <a href="/cases/01-anti-nmdar-teratoma/" hreflang="en" lang="en">English</a>
+    <span>Elliot Crooks · elliotcrooks.com · © 2026</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+'use strict';
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
+const smooth=t=>{t=clamp(t);return t*t*(3-2*t)};
+const NS='http://www.w3.org/2000/svg';
+const el=(n,a,p)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);p&&p.appendChild(e);return e};
+
+/* temporary gate, same key and storage as the rest of the site */
+(function(){const PASS='elliot',g=$('#gate'),i=$('#gate-input'),b=$('#gate-btn'),er=$('#gate-err');const bg=[...document.body.children].filter(e=>e!==g&&e.tagName!=='SCRIPT');const enter=()=>requestAnimationFrame(()=>requestAnimationFrame(()=>document.body.classList.add('in')));let ok=false;try{ok=sessionStorage.getItem('ec_auth')==='1'}catch(e){}if(ok){g.classList.add('gone');enter();return;}bg.forEach(e=>e.inert=true);function go(){if(i.value===PASS){try{sessionStorage.setItem('ec_auth','1')}catch(e){}g.classList.add('gone');bg.forEach(e=>e.inert=false);enter();}else{er.classList.add('show');i.value='';i.focus();setTimeout(()=>er.classList.remove('show'),2000);}}b.addEventListener('click',go);i.addEventListener('keydown',e=>{if(e.key==='Enter')go();});i.focus();})();
+
+/* cursor */
+if(matchMedia('(pointer:fine)').matches&&!RM){const cur=$('#cur'),ring=$('#curR');let mx=-99,my=-99,rx=-99,ry=-99;document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cur.style.left=mx+'px';cur.style.top=my+'px'},{passive:true});(function aR(){rx+=(mx-rx)*.14;ry+=(my-ry)*.14;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(aR)})();document.addEventListener('mouseover',e=>{ring.classList.toggle('h',!!e.target.closest('a,button,input'))});}
+
+/* menu */
+const hb=$('#hamburger'),dr=$('#drawer');function menu(o){hb.classList.toggle('open',o);dr.classList.toggle('open',o);hb.setAttribute('aria-expanded',o);hb.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu');document.body.style.overflow=o?'hidden':'';[$('main'),$('footer'),$('.rail')].forEach(e=>e.inert=o);if(o)dr.querySelector('a').focus();}
+hb.addEventListener('click',()=>menu(!dr.classList.contains('open')));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dr.classList.contains('open')){menu(false);hb.focus();}});
+
+/* GCS ticks */
+const tk=$('.ticks');for(let i=0;i<13;i++){const t=document.createElement('i');if(i<8)t.className='lit';/* 13 steps = scores 3..15; 8 lit = 3..10 */t.style.transitionDelay=(i*55)+'ms';tk.appendChild(t);}
+
+/* reveal on scroll + count-up */
+function count(n){const to=parseFloat(n.dataset.count),dec=+n.dataset.dec||0;if(RM){n.textContent=to.toFixed(dec);return;}const t0=performance.now(),D=1100;(function f(t){const p=clamp((t-t0)/D),e=1-Math.pow(1-p,3);n.textContent=(to*e).toFixed(dec);if(p<1)requestAnimationFrame(f)})(t0);}
+const io=new IntersectionObserver(es=>{es.forEach(x=>{if(!x.isIntersecting)return;x.target.classList.add('on');$$('[data-count]',x.target).forEach(count);io.unobserve(x.target);})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+$$('h2.rv,.big.rv').forEach(h=>{const l=document.createElement('span');l.className='ln';while(h.firstChild)l.appendChild(h.firstChild);h.appendChild(l);});
+$$('.rv,#revealH').forEach(e=>io.observe(e));
+
+/* differential accordions */
+$$('.ddx-item button').forEach(b=>b.addEventListener('click',()=>{const it=b.parentElement,o=!it.classList.contains('open');it.classList.toggle('open',o);b.setAttribute('aria-expanded',o);}));
+
+/* hero trace: decorative, original */
+(function(){const c=$('#heroTrace'),x=c.getContext('2d');let W,H,dpr,t=0,vis=true;
+function size(){dpr=Math.min(devicePixelRatio||1,2);W=c.offsetWidth;H=c.offsetHeight;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0);if(RM)draw();}
+const rows=[{y:.16,a:.55,c:'102,155,188',o:.55,s:1.0},{y:.34,a:1,c:'224,38,58',o:.9,s:1.35},{y:.52,a:.7,c:'102,155,188',o:.5,s:.8},{y:.7,a:.45,c:'201,185,154',o:.34,s:1.15}];
+function v(px,r,i){const u=px*.012+t*r.s+i*9.1;const burst=Math.pow(Math.max(0,Math.sin(u*.11+i*2.3)),6);const spike=Math.sin(u*3.1)*Math.sin(u*1.27+1)*burst*3.2;const base=Math.sin(u*.55)*.5+Math.sin(u*1.9+i)*.22;return (base+spike)*r.a;}
+function draw(){x.clearRect(0,0,W,H);const amp=Math.min(H*.06,46);rows.forEach((r,i)=>{x.beginPath();for(let px=0;px<=W;px+=3){const y=H*r.y+v(px,r,i)*amp;px?x.lineTo(px,y):x.moveTo(px,y);}x.strokeStyle='rgba('+r.c+','+r.o+')';x.lineWidth=i===1?2:1.3;x.stroke();});}
+function loop(){if(vis){t+=.035;draw();}requestAnimationFrame(loop);}
+size();addEventListener('resize',size,{passive:true});addEventListener('orientationchange',size,{passive:true});
+new IntersectionObserver(e=>{vis=e[0].isIntersecting}).observe(c);
+if(RM){t=4;draw();}else loop();})();
+
+/* EEG illustration: slow background + intermittent rhythmic delta runs. Synthetic. */
+(function(){const c=$('#eegIll'),x=c.getContext('2d');let W,H,dpr,t=0,vis=false;
+function size(){dpr=Math.min(devicePixelRatio||1,2);W=c.offsetWidth;H=c.offsetHeight;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0);draw();}
+function f(s){const env=smooth((Math.sin(s*.42)-.25)*2.2);const delta=Math.sin(s*5.2)*env;const bg=Math.sin(s*2.1+1.3)*.32+Math.sin(s*3.7)*.16+Math.sin(s*11)*.05;return delta*.95+bg*(1-env*.6);}
+function draw(){x.clearRect(0,0,W,H);x.strokeStyle='rgba(102,155,188,.18)';x.lineWidth=1;for(let g=0;g<=W;g+=W/12){x.beginPath();x.moveTo(g,0);x.lineTo(g,H);x.stroke();}
+[.3,.7].forEach((ry,i)=>{x.beginPath();for(let px=0;px<=W;px+=2){const y=H*ry+f(px/W*14+t+i*.35)*H*.14;px?x.lineTo(px,y):x.moveTo(px,y);}x.strokeStyle=i?'rgba(245,240,232,.55)':'rgba(245,240,232,.9)';x.lineWidth=1.4;x.stroke();});}
+function loop(){if(vis){t+=.012;draw();}requestAnimationFrame(loop);}
+size();addEventListener('resize',size,{passive:true});
+new IntersectionObserver(e=>{vis=e[0].isIntersecting}).observe(c);
+if(!RM)loop();})();
+
+/* mechanism scene */
+const RX=[160,280,400,520,640],INT=[1,2,3];
+const recs=$('#recs'),abs=$('#abs'),lip=$('#lipids'),recEls=[],abEls=[];
+for(let lx=9;lx<800;lx+=13){if(RX.some(cx=>Math.abs(lx-cx)<30))continue;el('circle',{cx:lx,cy:357,r:3.2},lip);el('circle',{cx:lx,cy:377,r:3.2},lip);}
+RX.forEach((cx,i)=>{const g=el('g',{},recs);el('rect',{x:cx-23,y:316,width:20,height:100,rx:10,fill:'#F5F0E8'},g);el('rect',{x:cx+3,y:316,width:20,height:100,rx:10,fill:'#F5F0E8'},g);el('rect',{x:cx-3,y:330,width:6,height:72,rx:3,fill:'#000d1a','fill-opacity':.55},g);recEls.push(g);
+const a=el('g',{opacity:0},abs);el('path',{d:'M0 -22 L0 18 M0 18 L-14 48 M0 18 L14 48',fill:'none',stroke:'#E0263A','stroke-width':6,'stroke-linecap':'round','stroke-linejoin':'round'},a);abEls.push(a);});
+const sigPath=$('#sigPath'),endo=$('#endo'),steps=$$('.step'),mech=$('#mechanism');
+function sig(a){let d='';for(let px=150;px<=778;px+=6){const u=(px-150)/628;const y=654-Math.max(0,Math.sin(u*Math.PI*7))**3*42*a;d+=(px===150?'M':'L')+px+' '+y.toFixed(1);}sigPath.setAttribute('d',d);}
+function mechDraw(p){const b=smooth((p-.66)/.26);
+RX.forEach((cx,i)=>{const a=smooth((p-.3-i*.025)/.22);const sx=cx+(i%2?110:-110)*(1-a),sy=266-250*(1-a);const down=INT.includes(i)?112*b:0;
+abEls[i].setAttribute('transform','translate('+sx.toFixed(1)+','+(sy+down).toFixed(1)+') rotate('+((i%2?32:-32)*(1-a)).toFixed(1)+')');abEls[i].setAttribute('opacity',(a*(INT.includes(i)?1-.3*b:1)).toFixed(2));
+recEls[i].setAttribute('transform','translate(0,'+down.toFixed(1)+')');recEls[i].setAttribute('opacity',INT.includes(i)?(1-.5*b).toFixed(2):1);});
+endo.setAttribute('opacity',b.toFixed(2));sig(1-.72*b);
+const s=p<.28?0:p<.64?1:2;steps.forEach((e,i)=>e.classList.toggle('on',i===s));}
+
+/* twist axis */
+const axisPath=$('#axisPath'),twist=$('#twist'),ovR=$('#ovRing'),ovD=$('#ovDot'),ovT=$('#ovTxt');
+function twistDraw(){const r=twist.getBoundingClientRect(),vh=innerHeight;const p=clamp((vh*.55-r.top)/(r.height*.62));axisPath.setAttribute('stroke-dashoffset',(1-p).toFixed(3));const k=smooth((p-.93)/.07);ovD.setAttribute('opacity',k);ovT.setAttribute('opacity',k);ovR.setAttribute('opacity',k*.7);ovR.setAttribute('r',9+k*7);}
+
+/* course tape */
+const course=$('#course'),fill=$('.tape-fill',course),head=$('.tape-head',course),track=$('.tape-track',course),tks=$$('.tape-track em',course),bl=$$('.beats li',course),tMode=$('.tape-mode',course),tNow=$('.tape-now',course);
+const TK=[0,.4,.75,1],NOW=['Céphalée intense','Confusion · hallucinations · agressivité','Deux crises','Arrivée · Glasgow 10'];
+let tW=track.clientWidth,lastP=-1;
+function courseSet(p,rew){if(Math.abs(p-lastP)<.0005&&!rew===!courseSet.r)return;lastP=p;courseSet.r=rew;fill.style.transform='scaleX('+p.toFixed(4)+')';head.style.transform='translateX('+(p*tW).toFixed(1)+'px)';let top=0;TK.forEach((k,i)=>{const h=p>=k-.001;tks[i].classList.toggle('hit',h);if(bl[i])bl[i].classList.toggle('hit',h);if(h)top=i;});const m=rew?'Retour en arrière':'Évolution',n=NOW[top];if(tMode.textContent!==m)tMode.textContent=m;if(tNow.textContent!==n)tNow.textContent=n;}
+function courseDraw(){if(RM)return;const vh=innerHeight,r=course.getBoundingClientRect();
+const u=clamp((vh*.95-r.top)/(vh*.35));if(u<1){courseSet(1-smooth(u),u>0);return;}
+const ys=bl.map(li=>{const b=li.getBoundingClientRect();return b.top+b.height*.5});const last=bl[bl.length-1].getBoundingClientRect();ys.push(last.bottom+vh*.06);
+const L=vh*.58;let f=0;for(let i=0;i<TK.length-1;i++){if(L<=ys[i])break;f=TK[i]+(TK[i+1]-TK[i])*clamp((L-ys[i])/(ys[i+1]-ys[i]));}
+courseSet(f,false);}
+if(!RM)course.classList.add('live');addEventListener('resize',()=>{tW=track.clientWidth;lastP=-1;courseDraw()},{passive:true});
+
+/* scroll loop */
+const prog=$('#prog'),chs=$$('[data-ch]'),links=$$('.rail a'),nch=$('#nch');let tick=false;
+function onScroll(){tick=false;const vh=innerHeight,max=document.documentElement.scrollHeight-vh;prog.style.transform='scaleX('+clamp(scrollY/max)+')';
+const r=mech.getBoundingClientRect(),span=r.height-vh;mechDraw(span>40?clamp(-r.top/span):clamp((vh*.7-r.top)/(r.height*.6)));twistDraw();courseDraw();
+let cur=-1;chs.forEach((c,i)=>{if(c.getBoundingClientRect().top<vh*.5)cur=i});const nt=cur<0?'':String(cur+1).padStart(2,'0')+' · '+links[cur].textContent;if(nch.textContent!==nt)nch.textContent=nt;links.forEach((l,i)=>{l.classList.toggle('on',i===cur);if(i===cur)l.setAttribute('aria-current','true');else l.removeAttribute('aria-current')});}
+addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});addEventListener('resize',()=>{onScroll();if(innerWidth>1024&&dr.classList.contains('open'))menu(false)},{passive:true});onScroll();
+
+/* signup: not connected in this draft */
+$('#signForm').addEventListener('submit',e=>{e.preventDefault();const m=$('#formMsg'),i=$('#email');const ok=i.checkValidity();i.setAttribute('aria-invalid',!ok);m.textContent=ok?'Page de travail : la lettre n\'est pas encore branchée. Rien n\'a été envoyé ni enregistré.':'Saisissez une adresse e-mail valide, par exemple nom@exemple.fr.';if(!ok)i.focus();});
+
+/* fact trace */
+const tb=$('#traceBtn');function setTrace(o){document.body.classList.toggle('trace',o);tb.setAttribute('aria-pressed',o);tb.textContent=o?'Masquer la traçabilité':'Afficher la traçabilité';}
+$$('sup.f').forEach(sp=>{sp.innerHTML=sp.textContent.trim().split(/\s+/).map(c=>'<a href="#fact-'+c+'">'+c+'</a>').join(' ')});
+document.addEventListener('click',e=>{const a=e.target.closest('sup.f a');if(a)$('#facts').open=true;});
+if(/^#fact-/.test(location.hash))$('#facts').open=true;
+tb.addEventListener('click',()=>setTrace(!document.body.classList.contains('trace')));if(/[?&]trace=1/.test(location.search))setTrace(true);
+})();
+</script>
+<script src="/assets/rad.js" defer></script>
+</body>
+</html>

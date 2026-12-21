@@ -13,16 +13,20 @@ import json, re, html, pathlib, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 NAV = [("Cases", "/cases/"), ("About", "/about.html"), ("Research", "/research.html"),
-       ("Writing", "/writing.html"), ("Contact", "/contact.html"), ("Reads", "/reads.html")]
+       ("Writing", "/writing.html"), ("Contact", "/contact.html"), ("Reads", "/reads.html"),
+       ("Français", "/fr/cases/")]
 
 def pages():
     for p in sorted(ROOT.glob("*.html")): yield p
     yield from sorted(ROOT.glob("cases/index.html"))
     yield from sorted(ROOT.glob("cases/*/index.html"))
+    yield from sorted(ROOT.glob("fr/cases/index.html"))
+    yield from sorted(ROOT.glob("fr/cases/*/index.html"))
 
 def current(p):
     rel = p.relative_to(ROOT).as_posix()
     if rel.startswith("cases/"): return "/cases/"
+    if rel.startswith("fr/"): return "/fr/cases/"
     return "/" + rel if rel != "index.html" else None
 
 def nav_html(cur, cls):
@@ -53,7 +57,7 @@ changed = []
 for p in pages():
     s0 = s = p.read_text()
     cur = current(p)
-    cls = "cur" if p.relative_to(ROOT).as_posix().startswith("cases/") else "active-link"
+    cls = "cur" if p.relative_to(ROOT).as_posix().startswith(("cases/", "fr/")) else "active-link"
     if '/assets/theme.js' not in s and '/assets/system.css' in s:
         s = s.replace('<link rel="stylesheet" href="/assets/system.css">', '<script src="/assets/theme.js"></script>\n<link rel="stylesheet" href="/assets/system.css">', 1)
     s = re.sub(r'<ul class="nlinks">.*?</ul>', lambda m: nav_html(cur, cls), s, count=1, flags=re.S)
@@ -79,6 +83,20 @@ for p in pages():
         </a>
       </li>''' for c in reversed(cases))
         s = block(s, "cases:list", items)
+    if p.relative_to(ROOT).as_posix() == "fr/cases/index.html":
+        frc = [c for c in cases if c.get("fr")]
+        items = "\n".join(f'''      <li class="case">
+        <a href="/fr/cases/{c["slug"]}/">
+          <span class="n">{c["n"]}</span>{thumb(dict(c, alt=c["fr"].get("alt", c.get("alt", ""))))}
+          <div>
+            <h2>{e(c["fr"]["title"])}</h2>
+            <p>{e(c["fr"]["blurb"])}</p>
+            <div class="meta">{e(c["fr"]["meta"])}</div>{credit(dict(c, credit=c["fr"].get("credit", c.get("credit", ""))))}
+          </div>
+          <span class="go">Lire</span>
+        </a>
+      </li>''' for c in reversed(frc))
+        s = block(s, "cases:fr", items)
     if s != s0:
         p.write_text(s); changed.append(p.relative_to(ROOT).as_posix())
 print("updated:", ", ".join(changed) or "nothing")
