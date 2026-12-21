@@ -57,5 +57,15 @@
     "image": "/cases/05-bromism-ai-advice/sodium-bromide.jpg",
     "alt": "A small heap of white sodium bromide crystals in a glass dish",
     "credit": "Photo of a laboratory sample: Walkerma, Wikimedia Commons, public domain"
+  },
+  {
+    "n": "06",
+    "slug": "06-ai-chatbot-psychosis",
+    "title": "Delusions after sleepless nights with a chatbot",
+    "blurb": "After a 36-hour sleep deficit on call, she asks a chatbot whether her dead brother left an AI version of himself. After another sleepless night with it, she is admitted.",
+    "meta": "Innovations in Clinical Neuroscience, 2025 · free on PMC",
+    "image": "/cases/06-ai-chatbot-psychosis/eliza.png",
+    "alt": "A text-terminal conversation with ELIZA, an early chatbot",
+    "credit": "Screenshot of ELIZA, not her chatbot: Wikimedia Commons, public domain"
   }
 ]
