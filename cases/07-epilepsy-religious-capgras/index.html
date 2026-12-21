@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add('js')</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Silent Lesion, case 07. A man in his seventies with epilepsy since childhood locks himself in the bathroom, sure his wife is the Devil. A scroll-through case retold from a published open-access report.">
+<meta name="theme-color" content="#000d1a">
+<meta name="robots" content="noindex">
+<title>Case 07: Religious delusions in a man with lifelong epilepsy. Silent Lesion, Elliot Crooks</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23000d1a'/><text y='72' x='50' text-anchor='middle' font-size='54' font-family='serif' fill='%23940000' font-weight='bold'>EC</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400;1,700&family=DM+Mono:wght@400;500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.className='js'</script>
+<style>
+/* ---------- tokens: site DESIGN.md colour roles + one type scale ---------- */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --space:#000d1a;--pr:#003049;--iv:#F5F0E8;--st:#669bbc;--sa:#C9B99A;
+  --signal:#E0263A;--signal-paper:#940000;--signal-hover:#F2596B;--ink-2:#C4CDD4;--paper-ink-2:#33505F;
+  --line:rgba(245,240,232,.16);--line-2:rgba(245,240,232,.3);
+  --fd:'Libre Baskerville',Georgia,serif;--fb:'Cormorant Garamond',Georgia,serif;--fm:'DM Mono',ui-monospace,monospace;
+  /* six sizes, used everywhere */
+  --t-label:.8rem;                       /* mono labels, axis ticks */
+  --t-data:clamp(.95rem,1vw,1.02rem);    /* mono values */
+  --t-small:clamp(1.15rem,1.25vw,1.25rem);/* rows, captions */
+  --t-body:clamp(1.28rem,1.5vw,1.45rem); /* reading text */
+  --t-h3:clamp(1.45rem,2.3vw,2rem);
+  --t-h2:clamp(2.3rem,5vw,4.4rem);
+  --t-h1:clamp(3.1rem,9.5vw,7.6rem);
+  --gut:clamp(1.25rem,5vw,4.5rem);--rail:0px;--ease:cubic-bezier(.16,1,.3,1)
+}
+html{-webkit-text-size-adjust:100%;scrollbar-color:var(--st) var(--space);font-synthesis:none}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+::selection{background:var(--signal);color:#fff}
+[id]{scroll-margin-top:4.5rem}
+body{background:var(--space);color:var(--iv);font-family:var(--fb);font-weight:500;overflow-x:hidden;caret-color:var(--signal)}
+a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1px}
+:focus-visible{outline:2px solid var(--st);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--iv);color:var(--pr);padding:.95rem 1.1rem;font-family:var(--fm);font-size:var(--t-label);z-index:1000}
+.skip:focus{left:0}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* cursor (site pattern, fine pointers only) */
+#cur,#curR{display:none}
+@media(pointer:fine) and (prefers-reduced-motion:no-preference){body,a,button,input{cursor:none}#cur{display:block;position:fixed;width:7px;height:7px;background:var(--signal);border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%)}#curR{display:block;position:fixed;width:30px;height:30px;border:1px solid rgba(102,155,188,.6);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:width .25s,height .25s,border-color .25s}#curR.h{width:52px;height:52px;border-color:var(--signal)}}
+
+/* nav (site pattern) */
+nav{position:fixed;top:0;left:0;right:0;z-index:300;display:flex;justify-content:space-between;align-items:center;padding:.45rem clamp(1.25rem,4vw,3.5rem);background:rgba(0,13,26,.94);backdrop-filter:blur(14px)}
+.nlogo{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.2em;text-transform:uppercase;color:var(--iv);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.nlinks{display:flex;gap:2.2rem;list-style:none;align-items:center}
+.nlinks a{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);text-decoration:none;transition:color .2s;position:relative;padding:.3rem 0}
+.nlinks a::after{content:'';position:absolute;bottom:-2px;left:0;width:0;height:1px;background:var(--iv);transition:width .3s}
+.nlinks a:hover,.nlinks a.cur{color:var(--iv)}.nlinks a.cur::after,.nlinks a:hover::after{width:100%}
+.nch{display:none;font-family:var(--fm);font-size:var(--t-label);letter-spacing:.1em;text-transform:uppercase;color:var(--st);margin-left:auto;margin-right:.6rem}
+.hamburger{display:none;flex-direction:column;justify-content:center;align-items:center;gap:5px;background:none;border:none;z-index:400;width:44px;height:44px}
+.hamburger span{display:block;width:22px;height:1.5px;background:var(--iv);transition:transform .3s,opacity .3s}
+.hamburger.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}.hamburger.open span:nth-child(2){opacity:0}.hamburger.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+.drawer{position:fixed;inset:0;background:var(--space);z-index:350;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2.2rem;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+.drawer.open{opacity:1;visibility:visible}
+.drawer a{font-family:var(--fd);font-size:clamp(2rem,7vw,3.2rem);color:var(--iv);text-decoration:none;font-style:italic}
+#prog{position:fixed;top:0;left:0;height:2px;width:100%;background:var(--st);transform-origin:0 50%;transform:scaleX(0);z-index:500}
+
+/* chapter rail */
+.rail{display:none}
+@media(min-width:1180px){
+  :root{--rail:10.5rem}
+  .rail{display:block;position:fixed;left:clamp(1.25rem,3vw,3rem);top:50%;transform:translateY(-50%);z-index:200}
+  .rail ol{list-style:none;display:flex;flex-direction:column;gap:.1rem}
+  .rail a{display:flex;align-items:center;gap:.7rem;padding:.34rem 0;font-family:var(--fm);font-size:var(--t-label);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--ink-2);transition:color .25s}
+  .rail a::before{content:'';width:.9rem;height:1px;background:currentColor;transition:width .45s var(--ease)}
+  .rail a:hover{color:var(--iv)}
+  .rail a.on{color:var(--iv)}.rail a.on::before{width:2rem}
+  .rail.paper a{color:var(--paper-ink-2)}.rail.paper a.on{color:var(--pr)}
+}
+
+/* ---------- type ---------- */
+h1,h2,h3{font-family:var(--fd);font-weight:700;letter-spacing:-.03em;line-height:1.02;text-wrap:balance}
+h2{font-size:var(--t-h2);margin-bottom:clamp(1.6rem,3vw,2.6rem);max-width:16ch}
+h3{font-size:var(--t-h3);letter-spacing:-.02em;line-height:1.12;margin-bottom:.8rem}
+h1 em{font-style:italic;color:var(--signal)}
+h2 em{font-style:italic;color:var(--st)}
+p{font-size:var(--t-body);line-height:1.55;max-width:34em;text-wrap:pretty}
+p+p{margin-top:1.15rem}
+.sec{color:var(--ink-2)}
+.q{font-family:var(--fd);font-style:italic;font-weight:400;font-size:var(--t-h3);line-height:1.35;margin-top:clamp(2.4rem,5vw,4rem);max-width:24em;padding-top:1.1rem;border-top:1px solid var(--line-2)}
+.mono{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.1em;text-transform:uppercase;color:var(--st);line-height:1.6}
+sup.f{display:none;font-family:var(--fm);font-size:.75rem;letter-spacing:.04em;color:var(--st);margin-left:.25em;vertical-align:super;line-height:0;font-style:normal;font-weight:400}
+.trace sup.f{display:inline}
+sup.f a{color:inherit;text-decoration:none}sup.f a:hover{text-decoration:underline}
+
+section{position:relative;padding:clamp(5rem,10vw,9rem) var(--gut) clamp(5rem,10vw,9rem) calc(var(--gut) + var(--rail))}
+.wrap{max-width:1080px}
+.rv>.ln{display:block;clip-path:inset(0 -5% 100% -5%);transform:translateY(.28em);transition:clip-path 1.1s var(--ease),transform 1.1s var(--ease)}
+.rv.on>.ln{clip-path:inset(-12% -5% -30% -5%);transform:none}
+
+/* ---------- hero ---------- */
+.hero{min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:clamp(1.5rem,4vw,4rem);padding:7rem var(--gut) clamp(4rem,8vw,6.5rem) calc(var(--gut) + var(--rail))}
+h1{font-size:var(--t-h1);line-height:.94;letter-spacing:-.04em;margin-bottom:clamp(1.4rem,3vw,2.4rem)}
+h1 span{display:block}
+.js h1 span{clip-path:inset(0 -5% 100% -5%);transform:translateY(.3em);transition:clip-path 1.2s var(--ease),transform 1.2s var(--ease)}
+.js h1 span:nth-child(2){transition-delay:.16s}
+.js .in h1 span{clip-path:inset(-12% -5% -30% -5%);transform:none}
+.hero-sub{font-family:var(--fd);font-style:italic;font-weight:400;font-size:var(--t-h3);line-height:1.45;max-width:24em}
+.by{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.03em;line-height:1.7;color:var(--ink-2);margin-top:1.4rem;max-width:34rem}
+.js .hero-sub,.js .by,.js .cu{opacity:0;transition:opacity 1s ease .7s}
+.js .in .hero-sub,.js .in .by,.js .in .cu{opacity:1}
+/* element tile: Cu, from the periodic table. Factual, not decorative chrome. */
+.cu{width:clamp(8.5rem,17vw,13rem);aspect-ratio:1;border:1.5px solid var(--iv);display:grid;grid-template-rows:auto 1fr auto;padding:clamp(.7rem,1.4vw,1rem);font-family:var(--fm);color:var(--iv)}
+.cu .z{font-size:var(--t-data)}
+.cu .s{font-family:var(--fd);font-weight:700;font-size:clamp(3.4rem,7.5vw,5.8rem);letter-spacing:-.04em;line-height:1;align-self:center}
+.cu .n{font-size:var(--t-label);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);line-height:1.5}
+
+/* ---------- course tape (rewind) ---------- */
+.beats{list-style:none;margin:clamp(2rem,4vw,3.2rem) 0;border-top:1px solid var(--line)}
+.beats li{display:grid;grid-template-columns:clamp(5.5rem,11vw,9.5rem) minmax(0,1fr);gap:1rem;align-items:baseline;padding:clamp(1.2rem,2.4vw,2rem) 0;border-bottom:1px solid var(--line)}
+.beats .when{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.12em;text-transform:uppercase;color:var(--st);line-height:1.5}
+.beats .what{font-family:var(--fd);font-size:var(--t-h3);line-height:1.3;letter-spacing:-.02em}
+.beats .what small{display:block;font-family:var(--fb);font-size:var(--t-small);letter-spacing:0;line-height:1.5;color:var(--ink-2);margin-top:.5rem}
+.beats li.turn .what{color:var(--iv)}
+.beats li.turn .when{color:var(--signal-hover)}
+
+/* ---------- findings marker (shared by exam rows, labs, imaging) ---------- */
+.mk{flex:none;width:.72rem;height:.72rem;display:inline-block;border-radius:50%;margin-top:.48em}
+.mk.ab{background:var(--signal)}
+.mk.ok{border:1.5px solid var(--ink-2)}
+.mk.nr{border:1.5px dashed rgba(196,205,212,.55)}
+.legend{display:flex;flex-wrap:wrap;gap:.6rem 1.6rem;font-family:var(--fm);font-size:var(--t-label);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+.legend span{display:inline-flex;align-items:center;gap:.55rem}.legend .mk{margin-top:0}
+
+/* ---------- exam: ROS / PE / MSE ---------- */
+.exam-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1.2rem 2rem;margin:clamp(2rem,4vw,3rem) 0 1.2rem}
+.tabs{display:flex;border-bottom:1px solid var(--line-2);overflow-x:auto;scrollbar-width:none}
+.tabs button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:baseline;gap:.6rem;padding:1rem 1.4rem 1rem 0;margin-right:1.4rem;min-height:48px;font-family:var(--fd);font-size:var(--t-small);color:var(--ink-2);border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap;transition:color .2s,border-color .2s}
+.tabs button .c{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.06em;color:var(--signal-hover)}
+.tabs button[aria-selected=true]{color:var(--iv);border-color:var(--iv)}
+.tabs button:hover{color:var(--iv)}
+.tabs button:focus-visible{outline:2px solid var(--st);outline-offset:-2px}
+.panel{padding-top:.4rem}
+.panel h3{margin:1.6rem 0 .6rem}
+.no-js .panel[hidden]{display:block}
+.rows{list-style:none}
+.rows li{display:grid;grid-template-columns:minmax(7rem,12rem) minmax(0,1fr);gap:.4rem clamp(1rem,3vw,2.5rem);padding:1rem 0;border-bottom:1px solid var(--line)}
+.rows .sys{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.1em;text-transform:uppercase;color:var(--st);padding-top:.3rem;line-height:1.5}
+.rows .fx{display:flex;flex-direction:column;gap:.5rem}
+.fd{display:flex;gap:.75rem;font-size:var(--t-small);line-height:1.45}
+.fd.ab{color:var(--signal-hover)}
+.fd.ok{color:var(--iv)}
+.fd.nr{color:var(--ink-2);font-style:italic}
+.fd .after{display:none}
+.post .fd .before{display:none}.post .fd .after{display:inline}
+.fd .chg{font-family:var(--fm);font-style:normal;font-size:var(--t-label);letter-spacing:.08em;text-transform:uppercase;color:var(--st);margin-left:.4rem;white-space:nowrap}
+.post .fd.flip{color:var(--iv)}.post .fd.flip .mk{background:none;border:1.5px solid var(--ink-2)}
+
+/* lorazepam switch */
+.lzp{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.lzp button{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:.9rem;min-height:48px;padding:.55rem 1.1rem .55rem .6rem;border:1px solid var(--line-2);border-radius:999px;font-family:var(--fm);font-size:var(--t-label);letter-spacing:.1em;text-transform:uppercase;color:var(--iv);transition:border-color .2s}
+.lzp button:hover{border-color:var(--iv)}
+.lzp button:focus-visible{outline:2px solid var(--st);outline-offset:3px}
+.lzp .track{width:2.8rem;height:1.5rem;border-radius:999px;background:rgba(245,240,232,.14);position:relative;transition:background .3s}
+.lzp .track::after{content:'';position:absolute;top:.2rem;left:.2rem;width:1.1rem;height:1.1rem;border-radius:50%;background:var(--iv);transition:transform .35s var(--ease)}
+.lzp button[aria-pressed=true] .track{background:var(--st)}
+.lzp button[aria-pressed=true] .track::after{transform:translateX(1.3rem)}
+.lzp .state{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+
+/* ---------- pause / differential ---------- */
+.pause{background:var(--pr)}
+.pause .mono,.pause sup.f{color:var(--sa)}
+.ddx{margin-top:clamp(2rem,4vw,3.2rem);border-top:1px solid var(--line-2)}
+.ddx-item{border-bottom:1px solid var(--line-2)}
+.ddx-item button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:2.6rem 1fr auto;gap:1rem;align-items:baseline;padding:clamp(1.05rem,2vw,1.5rem) 0;font-family:var(--fd);font-size:var(--t-h3);letter-spacing:-.015em;line-height:1.2;color:var(--iv)}
+.ddx-item button:focus-visible{outline:2px solid var(--sa);outline-offset:3px}
+.ddx-item button .n{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.12em;color:var(--sa)}
+.ddx-item button .t{transition:transform .45s var(--ease)}
+.ddx-item button .pm{position:relative;width:1rem;height:1rem;align-self:center;color:var(--sa);transition:transform .45s var(--ease)}
+.ddx-item button .pm::before,.ddx-item button .pm::after{content:'';position:absolute;left:0;right:0;top:50%;height:1.5px;margin-top:-.75px;background:currentColor}
+.ddx-item button .pm::after{transform:rotate(90deg)}
+.ddx-item button[aria-expanded=true] .pm{transform:rotate(45deg)}
+@media(hover:hover){.ddx-item button:hover .t{transform:translateX(.35rem)}}
+.ddx-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.2,.7,.2,1)}
+.ddx-body>div{overflow:hidden;visibility:hidden;transition:visibility .45s}
+.ddx-item.open .ddx-body{grid-template-rows:1fr}
+.ddx-item.open .ddx-body>div{visibility:visible}
+.ddx-cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1rem,3vw,3rem);padding:0 0 clamp(1.3rem,2.4vw,2rem) 3.6rem}
+.ddx-cols h3{font-family:var(--fm);font-weight:400;font-size:var(--t-label);letter-spacing:.14em;text-transform:uppercase;color:var(--sa);margin-bottom:.5rem}
+.ddx-cols p{font-size:var(--t-small);line-height:1.5}
+
+/* ---------- labs on a shared ×ULN axis ---------- */
+.labs{margin:clamp(2rem,4vw,3rem) 0}
+.lab-head,.lab{display:grid;grid-template-columns:minmax(9rem,13rem) minmax(7.5rem,9rem) minmax(0,1fr);gap:0 clamp(.8rem,2vw,1.8rem);align-items:center}
+.lab-head{padding-bottom:.6rem;border-bottom:1px solid var(--line-2)}
+.lab-head .mono{font-size:.75rem}
+.axis-ticks{position:relative;height:1.2rem}
+.axis-ticks span{position:absolute;transform:translateX(-50%);font-family:var(--fm);font-size:.75rem;color:var(--ink-2);top:0}
+.lab{padding:1rem 0;border-bottom:1px solid var(--line)}
+.lab .nm{font-family:var(--fd);font-size:var(--t-small);line-height:1.25}
+.lab .nm small{display:block;font-family:var(--fm);font-size:.75rem;letter-spacing:.02em;color:var(--ink-2);margin-top:.25rem}
+.lab .val{font-family:var(--fm);font-size:var(--t-data);font-weight:500;font-variant-numeric:tabular-nums;display:flex;align-items:baseline;gap:.5rem;flex-wrap:wrap}
+.lab .val.hi,.lab .val.lo{color:var(--signal-hover)}
+.lab .val .u{font-weight:400;font-size:.75rem;color:var(--ink-2)}
+.flag{display:inline-grid;place-items:center;min-width:1.5rem;height:1.5rem;padding:0 .3rem;border:1.5px solid var(--signal);color:var(--signal-hover);font-family:var(--fm);font-weight:500;font-size:.78rem;line-height:1}
+.bar{position:relative;height:2.2rem}
+.bar .track{position:absolute;left:0;right:0;top:50%;height:1px;background:var(--line-2)}
+.bar .norm{position:absolute;top:calc(50% - .55rem);height:1.1rem;background:rgba(102,155,188,.28);border-left:1px solid var(--st);border-right:1px solid var(--st)}
+.bar .norm.soft{background:repeating-linear-gradient(90deg,rgba(102,155,188,.28) 0 2px,transparent 2px 5px);border-left:none}
+.bar .grid{position:absolute;top:15%;bottom:15%;width:1px;background:rgba(245,240,232,.08)}
+.bar .dot{position:absolute;top:50%;width:.95rem;height:.95rem;margin:-.475rem 0 0 -.475rem;border-radius:50%;background:var(--signal);box-shadow:0 0 0 3px var(--space)}
+.bar .ghost{position:absolute;top:50%;width:.8rem;height:.8rem;margin:-.4rem 0 0 -.4rem;border-radius:50%;border:1.5px solid var(--ink-2);background:var(--space)}
+.bar .x{position:absolute;top:-.15rem;font-family:var(--fm);font-size:.75rem;color:var(--signal-hover);white-space:nowrap;transform:translateX(-50%)}
+.bar .x.r{transform:translateX(calc(-100% + .4rem))}.bar .x.l{transform:translateX(-.4rem)}
+.lab-note{display:flex;flex-wrap:wrap;gap:.5rem 1.6rem;margin-top:1rem;font-family:var(--fm);font-size:.75rem;letter-spacing:.04em;color:var(--ink-2);line-height:1.6}
+.lab-note span{display:inline-flex;align-items:center;gap:.5rem}
+.lab-note .sw{display:inline-block;width:1.4rem;height:.7rem;background:rgba(102,155,188,.28);border-left:1px solid var(--st);border-right:1px solid var(--st)}
+.lab-note .g{display:inline-block;width:.7rem;height:.7rem;border-radius:50%;border:1.5px solid var(--ink-2)}
+.lab-note .d{display:inline-block;width:.75rem;height:.75rem;border-radius:50%;background:var(--signal)}
+.lab.text .txt{grid-column:2 / -1;font-size:var(--t-small);line-height:1.45;display:flex;gap:.75rem}
+.lab.text .txt.ab{color:var(--signal-hover)}
+
+/* ---------- figures (one component for every image) ---------- */
+.figs{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.5rem);margin:clamp(2.4rem,5vw,4rem) 0}
+figure{border:1px solid var(--line-2);display:flex;flex-direction:column;min-width:0}
+figure .art{aspect-ratio:4/3;display:grid;place-items:center;background:#00070f;overflow:hidden}
+figure .art svg,figure .art img{width:100%;height:100%;object-fit:contain;display:block}
+figure .art img{object-fit:cover}
+figcaption{padding:1rem 1.1rem 1.2rem;border-top:1px solid var(--line-2);display:flex;flex-direction:column;gap:.55rem}
+figcaption .t{font-family:var(--fd);font-size:var(--t-small);line-height:1.35}
+figcaption .t .fd{font-family:var(--fb)}
+figcaption .k{font-family:var(--fm);font-size:.75rem;letter-spacing:.02em;line-height:1.6;color:var(--ink-2)}
+figcaption .k b{font-weight:500;color:var(--iv);text-transform:uppercase;letter-spacing:.1em}
+.svgt{font-family:var(--fm);font-size:13px;letter-spacing:.08em;fill:#C4CDD4;text-transform:uppercase}
+
+/* ---------- reveal ---------- */
+.reveal{min-height:100svh;display:flex;align-items:center;background:radial-gradient(120% 80% at 80% 20%,#062238 0%,var(--space) 60%)}
+.reveal h2{font-size:clamp(3rem,10vw,8.4rem);line-height:.92;max-width:none}
+.reveal h2 span{display:block;overflow:hidden;padding-bottom:.08em}
+.reveal h2 span b{display:block;font-weight:700}
+.js .reveal h2 span b{transform:translateY(135%);transition:transform 1.2s var(--ease)}
+.reveal h2 span:nth-child(2) b{font-style:italic;color:var(--signal)}
+.js .reveal h2 span:nth-child(2) b{transition-delay:.45s}
+.js .reveal h2.on span b{transform:none}
+.criteria{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line-2);margin-top:clamp(2rem,4vw,3rem)}
+.criteria li{padding:1.1rem 1.1rem 1.2rem 0;border-bottom:1px solid var(--line-2);font-size:var(--t-small);line-height:1.4;display:flex;gap:.7rem}
+.criteria-total{display:flex;align-items:baseline;gap:1rem;margin-top:1.4rem;flex-wrap:wrap}
+.criteria-total .nocap{text-transform:none;letter-spacing:.02em}
+.criteria-total b{font-family:var(--fm);font-weight:500;font-size:var(--t-h3);font-variant-numeric:tabular-nums}
+
+/* ---------- mechanism (the page's one authored scroll moment) ---------- */
+.mech{padding:0;height:330svh}
+.mech-stick{position:sticky;top:0;height:100svh;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(1.5rem,3.5vw,4rem);align-items:center;padding:5rem var(--gut) 1.5rem calc(var(--gut) + var(--rail));overflow:hidden}
+.mech svg{width:100%;height:auto;max-height:calc(100svh - 7rem);display:block}
+.steps{position:relative;min-height:24rem}
+.step{position:absolute;inset:0;opacity:0;transform:translateY(16px);transition:opacity .6s var(--ease),transform .6s var(--ease);pointer-events:none}
+.step.on{opacity:1;transform:none;pointer-events:auto}
+.pips{display:flex;gap:.4rem;margin-bottom:1.2rem}.pips i{width:2.2rem;height:2px;background:rgba(245,240,232,.2)}.pips i.on{background:var(--iv)}
+.step p{font-size:var(--t-small)}
+.step .mono{margin-top:1.3rem;display:block}
+.m-g{transition:opacity .6s var(--ease)}
+.cuP{transition:transform 1s var(--ease),opacity .6s}
+
+/* ---------- twist: pedigree ---------- */
+.ped{margin:clamp(2rem,4vw,3rem) 0;max-width:62rem}
+.ped svg{width:100%;height:auto;display:block}
+.ped .k{display:flex;flex-wrap:wrap;gap:.5rem 1.6rem;margin-top:1rem;font-family:var(--fm);font-size:.75rem;letter-spacing:.04em;color:var(--ink-2)}
+.big{font-family:var(--fd);font-size:var(--t-h2);font-weight:700;letter-spacing:-.03em;line-height:1.02;max-width:16ch;margin:clamp(3rem,6vw,5rem) 0 1.4rem;text-wrap:balance}
+.big em{font-style:italic;color:var(--st)}
+
+/* ---------- paper sections ---------- */
+.paper{background:var(--iv);color:var(--pr)}
+.paper .sec{color:var(--paper-ink-2)}
+.paper h2 em{color:var(--pr)}
+.paper .mono{color:var(--paper-ink-2)}
+.paper sup.f{color:var(--pr)}
+.paper ::selection{background:var(--signal-paper);color:var(--iv)}
+.ledger{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:clamp(2.2rem,4.5vw,4rem) 0;border-top:2px solid var(--pr)}
+.ledger li{padding:1.2rem 1.6rem 1.4rem 0;display:flex;flex-direction:column;gap:.6rem}
+.ledger b{font-family:var(--fm);font-weight:500;font-size:var(--t-data);letter-spacing:.06em;text-transform:uppercase;color:var(--signal-paper)}
+.ledger b.n{color:var(--pr)}
+.ledger span{font-size:var(--t-small);line-height:1.45}
+.points{list-style:none;counter-reset:pt;margin-top:clamp(2rem,4vw,3rem);border-top:1px solid rgba(0,48,73,.25)}
+.points li{counter-increment:pt;display:grid;grid-template-columns:clamp(2.6rem,6vw,5rem) minmax(0,1fr);gap:1rem;padding:clamp(1.4rem,2.6vw,2.2rem) 0;border-bottom:1px solid rgba(0,48,73,.25)}
+.points li::before{content:counter(pt);font-family:var(--fm);font-size:var(--t-data);color:var(--signal-paper);padding-top:.3rem}
+.points p{font-size:var(--t-small)}
+.teach{padding-top:0}
+
+/* ---------- footer ---------- */
+footer{background:#00060d;padding:clamp(3rem,6vw,5rem) var(--gut) 2.5rem calc(var(--gut) + var(--rail))}
+footer h2{font-family:var(--fm);font-weight:400;font-size:var(--t-label);letter-spacing:.16em;text-transform:uppercase;color:var(--st);margin-bottom:1rem;line-height:1.5;max-width:none}
+footer p{font-size:var(--t-small);line-height:1.6;color:var(--ink-2);max-width:46em}
+footer p+p{margin-top:1rem}
+footer .disc{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.02em;line-height:1.75;color:var(--iv);border:1px solid var(--line-2);padding:1rem 1.2rem;margin:2rem 0;max-width:48rem}
+footer .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;align-items:center;margin-top:2.5rem;font-family:var(--fm);font-size:var(--t-label);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2)}
+footer a{transition:color .2s}footer a:hover{color:var(--signal-hover)}
+.facts{margin:2rem 0 0;max-width:48rem;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:44px;padding:.9rem 0;font-family:var(--fm);font-size:var(--t-label);letter-spacing:.1em;text-transform:uppercase;color:var(--iv)}
+.facts summary::-webkit-details-marker{display:none}
+.facts summary span{color:var(--st);letter-spacing:.04em;text-transform:none}
+.facts summary::after{content:'+';font-size:1.1rem;color:var(--sa);transition:transform .3s var(--ease)}
+.facts[open] summary::after{transform:rotate(45deg)}
+.facts-body{padding:0 0 1.6rem}
+.facts h3{font-family:var(--fm);font-weight:400;font-size:var(--t-label);letter-spacing:.14em;text-transform:uppercase;color:var(--sa);margin:1.6rem 0 .6rem;line-height:1.4}
+.facts dl div{display:grid;grid-template-columns:3.2rem minmax(0,1fr);gap:.8rem;padding:.55rem 0;border-top:1px solid rgba(245,240,232,.1);scroll-margin-top:5rem}
+.facts dl div:target{background:rgba(224,38,58,.14)}
+.facts dt{font-family:var(--fm);font-size:var(--t-label);color:var(--st);padding-top:.15rem}
+.facts dd{font-size:1.06rem;line-height:1.5;color:var(--ink-2)}
+#traceBtn{background:none;border:1px solid var(--line-2);color:var(--iv);font-family:var(--fm);font-size:var(--t-label);letter-spacing:.14em;text-transform:uppercase;padding:.8rem 1.1rem;min-height:44px;transition:border-color .2s,color .2s;cursor:pointer}
+#traceBtn:hover,#traceBtn[aria-pressed=true]{border-color:var(--signal-hover);color:var(--signal-hover)}
+
+/* ---------- responsive ---------- */
+@media(max-width:1179px){.nch{display:block}}
+@media(max-width:1024px){.nlinks{display:none}.hamburger{display:flex}
+  .mech-stick{grid-template-columns:1fr;grid-template-rows:auto 1fr;align-items:start;padding-top:4.6rem;gap:1rem}
+  .mech svg{max-height:48svh}
+  .steps{min-height:0;height:100%;max-width:38rem}
+  .criteria{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .hero{grid-template-columns:1fr;align-items:end}
+  .cu{order:-1;width:7.5rem}
+  .rows li{grid-template-columns:1fr;gap:.35rem}
+  .rows .sys{padding-top:0}
+  .lab-head{display:none}
+  .lab{grid-template-columns:minmax(0,1fr) auto;row-gap:.5rem}
+  .lab .bar{grid-column:1 / -1}
+  .lab.text .txt{grid-column:1 / -1}
+  .figs{grid-template-columns:1fr}
+  .ddx-cols{grid-template-columns:1fr;padding-left:0}
+  .ddx-item button{grid-template-columns:2rem 1fr auto}
+  .ledger{grid-template-columns:1fr}.ledger li{border-bottom:1px solid rgba(0,48,73,.2)}
+  .criteria{grid-template-columns:1fr}
+  .beats li{grid-template-columns:1fr;gap:.4rem}
+  .svgt{font-size:17px}
+}
+@media(max-height:560px){
+  .mech{height:auto}
+  .mech-stick{position:static;height:auto;overflow:visible;padding-bottom:4rem}
+  .steps{height:auto}
+  .step{position:static;opacity:1;transform:none;pointer-events:auto;margin-bottom:2rem}
+}
+@media(prefers-reduced-motion:reduce){
+  .rv>.ln,.js h1 span{clip-path:none;transform:none;transition:none}
+  .js .hero-sub,.js .by,.js .cu{opacity:1;transition:none}
+  .js .reveal h2 span b{transform:none;transition:none}
+  .step,.m-g,.cuP,.ddx-body,.ddx-body>div,.ddx-item button .t,.ddx-item button .pm,.lzp .track,.lzp .track::after,.tabs button{transition:none}
+}
+/* newsletter signup (Interictal): hidden until a provider is connected, same as case 01 */
+.signup{border-top:1px solid var(--line)}
+.signup .flabel{display:block;font-family:var(--fm);font-size:var(--t-label);letter-spacing:.12em;text-transform:uppercase;color:var(--st);margin-top:2rem}
+.signup form{display:flex;margin-top:.2rem;max-width:36rem;border-bottom:1px solid var(--iv)}
+.signup form:focus-within{border-color:var(--signal)}
+.signup input{flex:1;min-width:0;background:none;border:none;color:var(--iv);font-family:var(--fm);font-size:1rem;padding:1rem 0;outline:none}
+.signup input::placeholder{color:var(--ink-2)}
+.signup button{background:none;border:none;color:var(--iv);font-family:var(--fm);font-size:var(--t-label);letter-spacing:.14em;text-transform:uppercase;padding:1rem 0 1rem 1.2rem;min-height:44px}
+.signup button:hover{color:var(--signal-hover)}
+/* temporary site gate (site pattern; remove with the rest of the site's gates) */
+#gate{position:fixed;inset:0;background:var(--space);z-index:10000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2rem;transition:opacity .6s,visibility .6s}
+#gate.gone{opacity:0;visibility:hidden;pointer-events:none}
+#gate-logo{font-family:var(--fd);font-size:clamp(2.4rem,6vw,4rem);font-weight:700;color:var(--iv);letter-spacing:-.04em}#gate-logo span{color:var(--signal)}
+#gate-sub{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.18em;text-transform:uppercase;color:var(--st)}
+#gate-form{display:flex;flex-direction:column;align-items:center;gap:1rem;margin-top:1rem}
+#gate-input{background:transparent;border:none;border-bottom:1px solid var(--line-2);padding:.6rem 0;font-family:var(--fm);font-size:1rem;letter-spacing:.14em;color:var(--iv);text-align:center;width:220px;outline:none}#gate-input:focus{border-color:var(--signal)}
+#gate-btn{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.2em;text-transform:uppercase;color:var(--iv);background:none;border:1px solid var(--line-2);padding:.8rem 1.6rem;min-height:44px}#gate-btn:hover{border-color:var(--signal);color:var(--signal-hover)}
+#gate-err{font-family:var(--fm);font-size:var(--t-label);letter-spacing:.1em;color:var(--signal-hover);opacity:0;transition:opacity .3s}#gate-err.show{opacity:1}
+
+/* ---- case 07 page additions (DESIGN.md v2) ---- */
+.cu .s{font-family:var(--fm)!important;font-weight:500}
+.scanpair{display:grid;grid-template-columns:1fr 1fr;gap:1rem;max-width:46rem;margin:clamp(1.6rem,3vw,2.4rem) 0}
+.scanpair .scan figcaption p{font-size:var(--t-small);line-height:1.55}
+.scans{max-width:46rem}.scans.two .scan{max-width:none}
+.scanrow{margin:0}
+@media(max-width:640px){.scanpair{grid-template-columns:1fr}}
+.bar .dot.ok{background:var(--text)!important}
+.lab-note+p{margin-top:1.4rem}
+.gap{font-family:var(--fm);font-size:clamp(1.4rem,1rem + 1.6vw,2.2rem);font-variant-numeric:tabular-nums;margin:1.2rem 0 .4rem;letter-spacing:.02em}
+.gap-k{font-size:var(--t-small);color:var(--ink-2);margin:0 0 1rem}
+.scan.photo{max-width:24rem}
+.steps-list li::before{color:var(--ink-2)}
+.twist-h{font-family:var(--fb);font-size:var(--t-h3);font-weight:700;margin:2.2rem 0 .4rem}
+.svgt{font-family:var(--fb);font-weight:600;letter-spacing:.06em}
+.mech svg .svgt{font-size:22px;letter-spacing:0;text-transform:none;fill:#EEE9E1}
+@media(max-width:768px){.mech svg .svgt{font-size:30px}}
+.cu{font-family:var(--fb)}.cu .s{font-family:var(--fb);font-weight:700;font-size:clamp(2.4rem,4.6vw,3.6rem);letter-spacing:.02em}
+.figs.one{grid-template-columns:minmax(0,30rem)}
+.figs.scan .art{aspect-ratio:1/1;background:#000}.figs.scan .art img{object-fit:contain}
+.portrait{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:1.2rem;align-items:start;margin:1.8rem 0 1.2rem;max-width:44rem;border:0}
+.portrait figcaption{border:0;padding:0;gap:0}
+@media(max-width:768px){.portrait{grid-template-columns:5.5rem minmax(0,1fr)}.portrait img{width:5.5rem}}
+.portrait img{width:7rem;height:auto;border:1px solid var(--line-2);filter:grayscale(1)}
+.portrait .t{display:block;font-size:var(--t-small);line-height:1.5}
+.portrait .k{display:block;margin-top:.6rem;font-size:var(--t-label);color:var(--ink-2);letter-spacing:.02em}
+.scan figcaption p{font-size:var(--t-small);line-height:1.55}
+.scans{max-width:46rem}.scans.two .scan{max-width:none}
+.scanrow{margin:clamp(1.6rem,3vw,2.4rem) 0;max-width:46rem}
+.fd.rd>span{font-weight:400}
+.zoom{display:block;cursor:zoom-in}
+.synth-sum{font-size:var(--t-body);font-weight:600;line-height:1.5;margin:1.2rem 0 0;max-width:44rem}
+.scanrow .art{aspect-ratio:auto;background:#000}.scanrow .art img{width:100%;height:auto;object-fit:contain}
+.scanrow.small{max-width:26rem}
+.synth-h{font-family:var(--fb);font-size:var(--t-h3);font-weight:700;margin:2.2rem 0 .8rem}
+.synth{width:100%;border-collapse:collapse;font-size:var(--t-small);line-height:1.5}
+.synth th{text-align:left;font-size:var(--t-label);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);font-weight:600;padding:.5rem .8rem .5rem 0;border-bottom:1px solid var(--line-2)}
+.synth td{vertical-align:top;padding:.8rem .8rem .8rem 0;border-bottom:1px solid var(--line)}
+.synth td:first-child{width:52%}
+.synth b{font-weight:700}
+@media(max-width:640px){.synth thead{display:none}.synth tr{display:block;padding:.6rem 0;border-bottom:1px solid var(--line)}.synth td{display:block;width:auto!important;border:0;padding:.2rem 0}}
+.steps-list{margin-top:1rem}
+.panel-note{font-size:var(--t-small);color:var(--ink-2);margin:0 0 .6rem}
+.fd .chg{font-family:var(--fb);font-weight:600}
+.ledger b,.tabs button .c{font-family:var(--fb);font-weight:700;letter-spacing:.06em}
+.post .fd.up{color:var(--text)}
+.post .fd.up .mk{background:var(--signal);border:0}
+.post .fd.up>span:last-child{font-weight:600}
+</style>
+<script src="/assets/theme.js"></script>
+<link rel="stylesheet" href="/assets/system.css">
+</head>
+<body>
+<div id="gate" role="dialog" aria-modal="true" aria-label="Password required">
+  <div id="gate-logo">E<span>C</span></div>
+  <div id="gate-sub">Private preview</div>
+  <div id="gate-form">
+    <label for="gate-input" class="vh">Password</label>
+    <input id="gate-input" type="password" placeholder="password" autocomplete="off">
+    <button id="gate-btn" type="button">Enter</button>
+    <div id="gate-err" role="alert">Incorrect</div>
+  </div>
+</div>
+<a class="skip" href="#crisis">Skip to the case</a>
+<div id="prog" aria-hidden="true"></div>
+<div id="cur" aria-hidden="true"></div><div id="curR" aria-hidden="true"></div>
+
+<nav id="nav" aria-label="Site">
+  <a href="/" class="nlogo">Elliot Crooks</a>
+  <span class="nch" id="nch" aria-hidden="true"></span>
+  <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
+  <ul class="nlinks">
+    <li><a href="/cases/" class="cur" aria-current="page">Cases</a></li>
+    <li><a href="/about.html">About</a></li>
+    <li><a href="/research.html">Research</a></li>
+    <li><a href="/writing.html">Writing</a></li>
+    <li><a href="/contact.html">Contact</a></li>
+    <li><a href="/reads.html">Reads</a></li>
+    <li><a href="/fr/cases/">Français</a></li>
+  </ul>
+</nav>
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Menu">
+  <a href="/cases/" aria-current="page">Cases</a><a href="/about.html">About</a><a href="/research.html">Research</a><a href="/writing.html">Writing</a><a href="/contact.html">Contact</a><a href="/reads.html">Reads</a><a href="/fr/cases/">Français</a>
+  </div>
+
+<div class="rail" id="rail" aria-label="Chapters" role="navigation">
+  <ol>
+    <li><a href="#crisis">Presentation</a></li>
+    <li><a href="#rewind">History</a></li>
+    <li><a href="#exam">Exam</a></li>
+    <li><a href="#workup">Workup</a></li>
+    <li><a href="#pause">Differential</a></li>
+    <li><a href="#reveal">Diagnosis</a></li>
+    <li><a href="#mechanism">Mechanism</a></li>
+    <li><a href="#outcome">Outcome</a></li>
+  </ol>
+</div>
+
+<main>
+<header class="hero" id="top">
+  <div>
+    <h1><span>Religious delusions in a man</span><span>with lifelong epilepsy</span></h1>
+    <p class="hero-sub">A man in his seventies, with seizures since he was 10, locks himself in the bathroom. He is sure his wife is the Devil and is trying to hurt him and the family.<sup class="f">F1 F8 F39</sup></p>
+    <p class="by">Silent Lesion, case 07. Retold by <a href="/about.html">Elliot Crooks, MD, PhD</a>, psychiatry resident, from <a href="#source">an open-access case report</a>.</p>
+  </div>
+  <div class="cu" role="img" aria-label="Mattis Dementia Rating Scale: 137 out of 144 in 2015, 113 out of 144 in 2019">
+    <span class="z">Mattis DRS-2, of 144</span><span class="s">137 → 113</span><span class="n">2015 to 2019</span>
+  </div>
+</header>
+
+<section id="crisis" data-ch>
+  <div class="wrap">
+    <h2 class="rv">Presentation</h2>
+    <p>Fall 2019. A man in his seventies with epilepsy since childhood is back in hospital.<sup class="f">F1 F8 F38</sup> He tried to leave home alone, in cold weather, without a coat. His paranoid delusions and agitation have grown, and they get worse in the evening, so he cannot sleep.<sup class="f">F38</sup> He locked himself in the bathroom, convinced that his wife was the Devil and was trying to hurt him and the family. He has stopped wearing his glasses, believing God will cure his vision.<sup class="f">F39</sup></p>
+    <p class="sec">A month earlier, his family had reported a decline in his function, more confusion and delusions of grandeur. Video-EEG then found no seizures, and he was started on quetiapine for the delusions.<sup class="f">F35 F36 F37</sup></p>
+    <p class="q">A lifelong epilepsy, years of religious delusions, and now this. Seizures, psychosis or dementia?</p>
+  </div>
+</section>
+
+<section id="rewind" data-ch>
+  <div class="wrap">
+    <h2 class="rv">History</h2>
+    <p>He was born in New York City in the 1940s, into a Jewish family.<sup class="f">F1 F2</sup> As a child he had a presumed infectious encephalitis, and his seizures began at 10, with a mild left leg weakness that later resolved.<sup class="f">F7 F8</sup> He finished high school, worked in retail sales and, as an adult, ran two marathons.<sup class="f">F3 F8</sup></p>
+    <ol class="beats">
+      <li><span class="when">His 40s</span><span class="what">Paranoid delusions begin.<small>His family notices them, along with intermittent trouble sleeping. He has no psychiatric care until his 60s.<sup class="f">F9</sup></small></span></li>
+      <li><span class="when">2003</span><span class="what">He leaves his job and is hospitalized.<small>He says he retired; his family says he was fired for declining performance.<sup class="f">F4</sup> He spends three weeks in hospital for suicidal ideation, then starts outpatient psychiatry and psychotherapy.<sup class="f">F9</sup></small></span></li>
+      <li class="turn"><span class="when">Years before 2014</span><span class="what">A revelation in front of a painting.<small>Looking at a painting of the Virgin Mary in a local church, he has a revelation and converts to Catholicism. From then on he feels a guardian angel constantly with him, guiding him.<sup class="f">F11</sup> Later he stops psychotherapy, saying the guardian angel has taken over, and reports talking with the angel and with God.<sup class="f">F16</sup> He changes psychiatrists, believing one was against him because of his conversion.<sup class="f">F17</sup></small></span></li>
+      <li><span class="when">2014</span><span class="what">His first neurology evaluation.<small>The behavioral change had begun years earlier, with the conversion.<sup class="f">F10</sup> Religion and his final arrangements strain the family. The differential: an interictal personality disorder, a psychotic process, or early dementia.<sup class="f">F12</sup></small></span></li>
+      <li><span class="when">2015</span><span class="what">Postictal psychosis, then depression.<small>In the summer, a psychosis after seizures, made worse by levetiracetam.<sup class="f">F19</sup> In the fall, depressive symptoms, loss of interest and frequent thoughts about dying.<sup class="f">F20</sup></small></span></li>
+    </ol>
+    <p class="sec">He takes aripiprazole, valproic acid and escitalopram, as prescribed.<sup class="f">F18</sup> His seizures have been of two kinds since childhood: focal seizures that spread to both sides with stiffening and jerking, none in a decade, and focal seizures with impaired awareness a few times a month, when he is not aware of what is happening and describes his mind as vibrating.<sup class="f">F14</sup></p>
+  </div>
+</section>
+
+<section id="exam" data-ch>
+  <div class="wrap">
+    <h2 class="rv">Examination</h2>
+    <p>No single visit in the report has a full mental status exam; these rows collect what it gives for 2014-2015 and for 2019. Anything it leaves out is marked, not filled in.<sup class="f">N1</sup></p>
+    <div class="exam-top">
+      <div class="legend" aria-label="Legend">
+        <span><i class="mk ab"></i>Abnormal</span>
+        <span><i class="mk ok"></i>Normal or denied</span>
+        <span><i class="mk nr"></i>Not reported</span>
+      </div>
+      <div class="lzp">
+        <button type="button" id="lzpBtn" aria-pressed="false" aria-describedby="lzpState"><span class="track" aria-hidden="true"></span>Show 2019</button>
+        <span class="state" id="lzpState" aria-live="polite">Showing: 2014-2015</span>
+      </div>
+    </div>
+
+    <div class="exam" id="examBox">
+      <div class="tabs" role="tablist" aria-label="Examination sections">
+        <button role="tab" id="t-mse" aria-controls="p-mse" aria-selected="true">Mental status <span class="c" data-count="p-mse"></span></button>
+        <button role="tab" id="t-pe" aria-controls="p-pe" aria-selected="false" tabindex="-1">Physical exam <span class="c" data-count="p-pe"></span></button>
+        <button role="tab" id="t-ros" aria-controls="p-ros" aria-selected="false" tabindex="-1">Review of systems <span class="c" data-count="p-ros"></span></button>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-mse" aria-labelledby="t-mse" tabindex="0">
+        <ul class="rows">
+          <li><span class="sys">Appearance</span><div class="fx"><span class="fd nr"><i class="mk nr"></i><span>Not reported.<sup class="f">N1</sup></span></span></div></li>
+          <li><span class="sys">Behavior</span><div class="fx"><span class="fd ab"><i class="mk ab"></i><span><span class="before">Appears depressed during testing.<sup class="f">F32</sup></span><span class="after">Agitated, yelling threats at the Devil. Tries to put a cross on a chain into his mouth.<sup class="f">F41</sup><span class="chg">changed</span></span></span></span></div></li>
+          <li><span class="sys">Mood</span><div class="fx"><span class="fd ab"><i class="mk ab"></i><span>Fall 2015: depressive symptoms, loss of interest, frequent thoughts about dying.<sup class="f">F20</sup> Not described in 2019.</span></span></div></li>
+          <li><span class="sys">Thought process</span><div class="fx"><span class="fd ab"><i class="mk ab"></i><span><span class="before">Perseverates on religious content.<sup class="f">F32</sup></span><span class="after">Disorganized.<sup class="f">F42</sup><span class="chg">changed</span></span></span></span></div></li>
+          <li><span class="sys">Thought content</span><div class="fx"><span class="fd ab"><i class="mk ab"></i><span><span class="before">A guardian angel always with him; he talks with the angel and with God. A psychiatrist is against him because of his conversion.<sup class="f">F11 F16 F17</sup></span><span class="after">His wife is the Devil, trying to hurt him and the family, and has been replaced by an evil double. God will cure his vision. Delusions of grandeur.<sup class="f">F39 F41 F35</sup><span class="chg">changed</span></span></span></span></div></li>
+          <li><span class="sys">Perception</span><div class="fx"><span class="fd ok"><i class="mk ok"></i><span>2019: no hallucinations reported on direct questioning; his family is unsure.<sup class="f">F39</sup></span></span></div></li>
+          <li><span class="sys">Orientation, cognition</span><div class="fx"><span class="fd ab"><i class="mk ab"></i><span><span class="before">Average general ability, with deficits in memory, processing speed and flexibility.<sup class="f">F27 F28</sup></span><span class="after">Disoriented; cannot say why he is in hospital.<sup class="f">F40</sup><span class="chg">changed</span></span></span></span></div></li>
+          <li><span class="sys">Insight and judgment</span><div class="fx"><span class="fd nr"><i class="mk nr"></i><span>Not reported.<sup class="f">N1</sup></span></span></div></li>
+        </ul>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-pe" aria-labelledby="t-pe" tabindex="0" hidden>
+        <ul class="rows">
+          <li><span class="sys">Vision</span><div class="fx"><span class="fd ab"><i class="mk ab"></i><span>Blind in the right eye from glaucoma; in 2019, poor vision put down to worsening glaucoma.<sup class="f">F13 F40</sup></span></span></div></li>
+          <li><span class="sys">Hearing</span><div class="fx"><span class="fd ab"><i class="mk ab"></i><span>Sensorineural hearing loss in both ears.<sup class="f">F13</sup></span></span></div></li>
+          <li><span class="sys">Neurological exam</span><div class="fx"><span class="fd nr"><i class="mk nr"></i><span>Not reported for 2019. The childhood left leg weakness had resolved.<sup class="f">N2 F8</sup></span></span></div></li>
+          <li><span class="sys">Vital signs</span><div class="fx"><span class="fd nr"><i class="mk nr"></i><span>Not reported.<sup class="f">N2</sup></span></span></div></li>
+        </ul>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-ros" aria-labelledby="t-ros" tabindex="0" hidden>
+        <ul class="rows">
+          <li><span class="sys">Seizures</span><div class="fx"><span class="fd ab"><i class="mk ab"></i><span><span class="before">Two to four focal seizures with impaired awareness a month in 2014.<sup class="f">F15</sup></span><span class="after">No increase in seizures.<sup class="f">F35</sup><span class="chg">changed</span></span></span></span></div></li>
+          <li><span class="sys">Sleep</span><div class="fx"><span class="fd ab"><i class="mk ab"></i><span><span class="before">Intermittent trouble sleeping since his 40s.<sup class="f">F9</sup></span><span class="after">Agitation in the evening keeps him from sleeping.<sup class="f">F38</sup><span class="chg">changed</span></span></span></span></div></li>
+          <li><span class="sys">Falls</span><div class="fx"><span class="fd ab"><i class="mk ab"></i><span>Frequent, with fractures of the left clavicle and several ribs.<sup class="f">F13</sup></span></span></div></li>
+          <li><span class="sys">Other conditions</span><div class="fx"><span class="fd ab"><i class="mk ab"></i><span>Hypertension, osteoporosis.<sup class="f">F13</sup></span></span></div></li>
+          <li><span class="sys">Family history</span><div class="fx"><span class="fd ab"><i class="mk ab"></i><span>Father: heart disease, depression, suicidal ideation. A maternal cousin: suicidal ideation. Brother: a muscular disorder.<sup class="f">F21</sup></span></span></div></li>
+          <li><span class="sys">Everything else</span><div class="fx"><span class="fd nr"><i class="mk nr"></i><span>Not reported.<sup class="f">N3</sup></span></span></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="workup" data-ch>
+  <div class="wrap">
+    <h2 class="rv">Workup</h2>
+    <p>His 2014 MRI, 2015 video-EEG and 2015 neuropsychological testing set the baseline. His own MRI cannot be shown here, because the report's licence does not allow its figures to be reused, so the image below is an example from another patient.</p>
+    <div class="labs" role="table" aria-label="Brain imaging and EEG, 2014 to 2015">
+      <div class="lab text" role="row"><span class="nm" role="rowheader">MRI 2014: right hippocampus</span><span class="txt ab" role="cell"><i class="mk ab"></i><span>Atrophy and abnormal signal, with slight atrophy of the right mammillary body: mesial temporal sclerosis.<sup class="f">F24</sup></span></span></div>
+      <div class="lab text" role="row"><span class="nm" role="rowheader">MRI: right back of the brain</span><span class="txt ab" role="cell"><i class="mk ab"></i><span>An old right posterior cerebral artery stroke in the parieto-occipital region, unchanged since imaging in 2007.<sup class="f">F25</sup></span></span></div>
+      <div class="lab text" role="row"><span class="nm" role="rowheader">MRI: elsewhere</span><span class="txt ab" role="cell"><i class="mk ab"></i><span>Cortical atrophy at the back of both hemispheres, on moderate global atrophy; mild progression of small vessel disease in the deep white matter.<sup class="f">F26</sup></span></span></div>
+      <div class="lab text" role="row"><span class="nm" role="rowheader">Video-EEG 2015</span><span class="txt ab" role="cell"><i class="mk ab"></i><span>Three seizures with impaired awareness and automatic mouth movements, starting over the right temporal region and the posterior quadrant.<sup class="f">F22</sup> Between seizures: right temporal sharp discharges and slowing.<sup class="f">F23</sup></span></span></div>
+    </div>
+
+    <figure class="scan" style="max-width:30rem">
+      <div class="scan-img">
+        <img src="hippocampal-sclerosis-example.jpg" width="750" height="756" alt="Coronal MRI of another patient. An arrow on the image's left points to the right hippocampus, which is smaller than the left. Both are ringed and numbered." loading="lazy" decoding="async">
+        <svg viewBox="0 0 750 756" aria-hidden="true">
+          <text class="side" x="14" y="420" style="font-size:30px">R</text><text class="side" x="716" y="420" style="font-size:30px">L</text>
+          <ellipse class="mk-l" cx="272" cy="374" rx="36" ry="25"/>
+          <g class="mk-n"><circle cx="222" cy="418" r="24"/><text x="222" y="418" style="font-size:28px">1</text></g>
+          <ellipse class="mk-l" cx="515" cy="376" rx="36" ry="25"/>
+          <g class="mk-n"><circle cx="566" cy="420" r="24"/><text x="566" y="420" style="font-size:28px">2</text></g>
+        </svg>
+      </div>
+      <div class="scan-bar"><span class="scan-seq">Another patient, not him · coronal MRI</span></div>
+      <figcaption>
+        <ol class="scan-key">
+          <li><span class="n">1</span><span>The right hippocampus, at the authors' arrow: smaller than the left.<sup class="f">E1</sup></span></li>
+          <li><span class="n">2</span><span>The left hippocampus, for comparison.<sup class="f">E1</sup></span></li>
+        </ol>
+        <p>What right mesial temporal sclerosis can look like. His own 2014 MRI showed right hippocampal atrophy with abnormal signal.<sup class="f">F24</sup></p>
+        <p class="scan-cred">Image: Alemam S, et al. <cite>Cureus</cite> 2023, figure 1, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>. The arrow is the authors'; the R and L letters and numbered rings are ours.</p>
+      </figcaption>
+    </figure>
+    <div class="read">
+      <div><h3>How to read it</h3><p>This is a coronal, front-on slice. The authors' legend says the arrowed hippocampus is the right one, so the patient's right is on your left. Compare ring 1 with ring 2: the right side is smaller.<sup class="f">E1</sup></p></div>
+    </div>
+
+    <h3 class="synth-h">Neuropsychological testing, winter 2015</h3>
+    <div class="labs" role="table" aria-label="Neuropsychological testing, 2015">
+      <div class="lab text" role="row"><span class="nm" role="rowheader">Overall</span><span class="txt" role="cell"><i class="mk ok"></i><span>Average general intellectual ability, no general decline.<sup class="f">F27</sup> Mattis DRS-2 137 of 144, verbal index 95, digit span and letter fluency normal.<sup class="f">F31</sup></span></span></div>
+      <div class="lab text" role="row"><span class="nm" role="rowheader">Memory</span><span class="txt ab" role="cell"><i class="mk ab"></i><span>Below norms: list learning (scaled score 4), list recall and recognition (below the 2nd percentile), story recall (4). Delayed memory index 56.<sup class="f">F30</sup></span></span></div>
+      <div class="lab text" role="row"><span class="nm" role="rowheader">Speed, reasoning</span><span class="txt ab" role="cell"><i class="mk ab"></i><span>Below norms: coding (3), Trail Making A (5) and B (2, at 300 seconds), matrix reasoning (T 32).<sup class="f">F30</sup> The card-sorting test was stopped for conceptual difficulty and perseveration.<sup class="f">F29</sup></span></span></div>
+      <div class="lab text" role="row"><span class="nm" role="rowheader">Language</span><span class="txt ab" role="cell"><i class="mk ab"></i><span>Below norms: semantic fluency (3 and 4).<sup class="f">F30</sup></span></span></div>
+      <div class="lab text" role="row"><span class="nm" role="rowheader">Visual and spatial</span><span class="txt" role="cell"><i class="mk ok"></i><span>Relative strengths; line orientation at the 51st to 75th percentile.<sup class="f">F28 F31</sup></span></span></div>
+      <div class="lab text" role="row"><span class="nm" role="rowheader">Personality inventory</span><span class="txt ab" role="cell"><i class="mk ab"></i><span>MMPI-2-RF high on thought dysfunction (T 74), demoralization (T 77) and ideas of persecution (T 70), read as a mood disorder with delusional features.<sup class="f">F33</sup></span></span></div>
+    </div>
+    <p class="sec">Diagnosis in 2015: mild neurocognitive disorder. The memory and word-retrieval pattern looked more like Alzheimer's disease than frontotemporal dementia. Testing was complicated by his poor vision, hearing loss and mood.<sup class="f">F34</sup></p>
+
+    <h3 class="synth-h">Fall 2019</h3>
+    <div class="labs" role="table" aria-label="Tests in 2019">
+      <div class="lab text" role="row"><span class="nm" role="rowheader">Video-EEG</span><span class="txt ab" role="cell"><i class="mk ab"></i><span>No seizures, clinical or subclinical. Bursts of frontal rhythmic slowing; right occipital and right temporal slowing; right temporal sharp waves, and left temporal sharp waves that increase in sleep.<sup class="f">F36</sup></span></span></div>
+      <div class="lab text" role="row"><span class="nm" role="rowheader">Head CT</span><span class="txt" role="cell"><i class="mk ok"></i><span>No acute process.<sup class="f">F40</sup></span></span></div>
+      <div class="lab text" role="row"><span class="nm" role="rowheader">Mattis DRS-2</span><span class="txt ab" role="cell"><i class="mk ab"></i><span>113 of 144, down from 137 in 2015 and below the dementia cutoff. Testing was limited by disorganized thinking, hearing loss and poor vision.<sup class="f">F42</sup></span></span></div>
+      <div class="lab text" role="row"><span class="nm" role="rowheader">Blood tests</span><span class="txt" role="cell"><i class="mk nr"></i><span>Not reported.<sup class="f">N4</sup></span></span></div>
+    </div>
+  </div>
+</section>
+
+<section id="pause" class="pause" data-ch>
+  <div class="wrap">
+    <h2 class="rv">Differential diagnosis</h2>
+    <p>Rank them before you open anything. Then test each one against what you know.</p>
+    <div class="ddx">
+      <div class="ddx-item">
+        <button type="button" aria-expanded="false" aria-controls="dx1"><span class="n">A</span><span class="t">Seizures or a postictal psychosis</span><span class="pm" aria-hidden="true"></span></button>
+        <div class="ddx-body" id="dx1"><div><div class="ddx-cols">
+          <div><h3>Fits</h3><p>Lifelong right temporal lobe epilepsy, and a postictal psychosis in 2015.<sup class="f">F44 F19</sup></p></div>
+          <div><h3>Does not fit</h3><p>His family reports no increase in seizures, and video-EEG captures none, clinical or subclinical.<sup class="f">F35 F36</sup></p></div>
+        </div></div></div>
+      </div>
+      <div class="ddx-item">
+        <button type="button" aria-expanded="false" aria-controls="dx2"><span class="n">B</span><span class="t">A psychosis of epilepsy between seizures</span><span class="pm" aria-hidden="true"></span></button>
+        <div class="ddx-body" id="dx2"><div><div class="ddx-cols">
+          <div><h3>Fits</h3><p>Years of delusions, and a 2014 differential that already included an interictal personality disorder and a psychotic process.<sup class="f">F9 F12 F16</sup></p></div>
+          <div><h3>How to weigh it</h3><p>By 2019 he is also disoriented, and his test scores have fallen.<sup class="f">F40 F42</sup></p></div>
+        </div></div></div>
+      </div>
+      <div class="ddx-item">
+        <button type="button" aria-expanded="false" aria-controls="dx3"><span class="n">C</span><span class="t">An acute medical cause of confusion</span><span class="pm" aria-hidden="true"></span></button>
+        <div class="ddx-body" id="dx3"><div><div class="ddx-cols">
+          <div><h3>Fits</h3><p>Disoriented, and worse in the evening.<sup class="f">F40 F38</sup></p></div>
+          <div><h3>How to weigh it</h3><p>Head CT shows no acute process.<sup class="f">F40</sup> No blood tests are reported.<sup class="f">N4</sup></p></div>
+        </div></div></div>
+      </div>
+      <div class="ddx-item">
+        <button type="button" aria-expanded="false" aria-controls="dx4"><span class="n">D</span><span class="t">Frontotemporal dementia</span><span class="pm" aria-hidden="true"></span></button>
+        <div class="ddx-body" id="dx4"><div><div class="ddx-cols">
+          <div><h3>Fits</h3><p>It can bring religious change.<sup class="f">F49 B4</sup></p></div>
+          <div><h3>Does not fit</h3><p>In the authors' view, his age at onset and his test profile fit Alzheimer's disease better.<sup class="f">F49</sup></p></div>
+        </div></div></div>
+      </div>
+      <div class="ddx-item">
+        <button type="button" aria-expanded="false" aria-controls="dx5"><span class="n">E</span><span class="t">Dementia of the Alzheimer's type, with delusions</span><span class="pm" aria-hidden="true"></span></button>
+        <div class="ddx-body" id="dx5"><div><div class="ddx-cols">
+          <div><h3>Fits</h3><p>The 2015 memory pattern, and a Mattis score that falls below the dementia cutoff by 2019.<sup class="f">F34 F42</sup></p></div>
+          <div><h3>How to weigh it</h3><p>No genetic or biomarker testing is reported.<sup class="f">N6</sup> His scans show posterior cortical atrophy, but his strong visual skills do not fit that syndrome.<sup class="f">F47 F34</sup></p></div>
+        </div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reveal" class="reveal" data-ch>
+  <div class="wrap">
+    <h2 id="revealH"><span><b>Diagnosis: dementia with religious</b></span><span><b>and Capgras delusions</b></span></h2>
+    <p>In hospital, he comes to believe that his wife has been replaced by an evil double, which the authors describe as a Capgras feature.<sup class="f">F41</sup> His Mattis score is now below the dementia cutoff.<sup class="f">F42</sup> The authors call the progression new: a religious conversion, then dementia with religious delusions, in right temporal lobe epilepsy.<sup class="f">F50 F44</sup></p>
+    <ul class="criteria" aria-label="Key findings">
+      <li><i class="mk ab"></i>Right temporal epilepsy<sup class="f">F44</sup></li>
+      <li><i class="mk ab"></i>Right-sided brain damage<sup class="f">F24 F25</sup></li>
+      <li><i class="mk ab"></i>Cognitive decline<sup class="f">F42</sup></li>
+      <li><i class="mk ab"></i>Capgras delusion<sup class="f">F41</sup></li>
+    </ul>
+    <div class="criteria-total"><b>−24</b><span class="nocap">points on the Mattis DRS-2 in four years, from 137 to 113 of 144<sup class="f">F42</sup></span></div>
+    <h3 class="synth-h">How the findings fit together</h3>
+    <table class="synth">
+      <thead><tr><th scope="col">Finding</th><th scope="col">What it points to</th></tr></thead>
+      <tbody>
+        <tr><td>Seizures since 10; seizures starting over the right temporal region; right hippocampal atrophy.<sup class="f">F8 F22 F24</sup></td><td><b>Right temporal lobe epilepsy</b> with mesial temporal sclerosis.<sup class="f">F44 F24</sup></td></tr>
+        <tr><td>An old right posterior stroke; cortical atrophy at the back of both hemispheres.<sup class="f">F25 F26</sup></td><td><b>Damage weighted to the back of the right hemisphere.</b> Right parieto-occipital and frontal abnormalities fit what is reported in organic delusions, Capgras included.<sup class="f">F47</sup></td></tr>
+        <tr><td>Language problems; frontal and left-sided EEG changes over time.<sup class="f">F45 F36</sup></td><td><b>Spread from right-sided to two-sided dysfunction.</b><sup class="f">F45</sup></td></tr>
+        <tr><td>Memory and word-retrieval deficits in 2015; Mattis 113 in 2019; disoriented.<sup class="f">F34 F42 F40</sup></td><td><b>Dementia,</b> closer to Alzheimer's disease than frontotemporal dementia in the authors' reading.<sup class="f">F49</sup></td></tr>
+        <tr><td>His wife is the Devil and an evil double.<sup class="f">F39 F41</sup></td><td><b>A Capgras delusion with religious content,</b> which the authors think carried over from his earlier delusions.<sup class="f">F48</sup></td></tr>
+        <tr><td>Hearing loss and poor vision, which came after the conversion.<sup class="f">F46</sup></td><td><b>Added load:</b> likely contributors to the dementia and to his vulnerability to psychosis.<sup class="f">F46</sup></td></tr>
+      </tbody>
+    </table>
+    <p class="synth-sum">In the authors' reading, dysfunction that began on the right spread to both sides, and the religious themes of his earlier delusions carried into the new ones.<sup class="f">F45 F48</sup></p>
+  </div>
+</section>
+
+<section id="mechanism" data-ch>
+  <div class="wrap">
+    <h2 class="rv">Mechanism</h2>
+    <p>The ancient Greeks called epilepsy the Sacred Disease.<sup class="f">B1</sup> Most people with epilepsy hold religious beliefs and practices much like anyone else's.<sup class="f">B2</sup> What follows are models and hypotheses, not established fact.</p>
+    <ol class="points steps-list">
+      <li><div><h3>Religious experience can ride on seizures.</h3><p>Religious experiences are linked to epilepsy during, after and between seizures, mostly in a small group with temporal lobe epilepsy.<sup class="f">R1</sup> During seizures they are rare, at 0.4 to 3.1 percent of focal epilepsy in literature surveys, and they predominate in right temporal lobe epilepsy.<sup class="f">R2 R3</sup> Many epilepsy-related conversions happened after seizures.<sup class="f">R4</sup> No one knows whether he had seizures at the time of his conversion; the authors suggest it may have come during a seizure or after a cluster.<sup class="f">F43 N5</sup></p></div></li>
+      <li><div><h3>Experience and conviction may sit in different places.</h3><p>The leading model separates the ecstatic experience, tied to the right temporal lobe, from lasting belief and conviction, tied to the right frontal lobe, with the limbic system often proposed.<sup class="f">R6</sup> Patients with epilepsy and hyperreligiosity have more postictal psychoses and more dysfunction on both sides of the brain.<sup class="f">B5</sup></p></div></li>
+      <li><div><h3>Capgras: a right-sided lesion, a left-sided story.</h3><p>When Capgras comes from neurological disease, the lesions are usually in both frontal lobes, the right hemisphere, or both.<sup class="f">R7</sup> In the leading model, right and frontal damage strips the feeling of familiarity from what is seen and weakens self-monitoring; the left hemisphere then invents an explanation, an impostor or double.<sup class="f">R8 R9</sup></p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="outcome" class="paper" data-ch>
+  <div class="wrap">
+    <h2 class="rv">Treatment and outcome</h2>
+    <ul class="ledger">
+      <li><b class="n">Fall 2019</b><span>Quetiapine is started for the delusions.<sup class="f">F37</sup> Whether it helped is not reported.<sup class="f">N9</sup></span></li>
+      <li><b class="n">A month later</b><span>Readmitted with more paranoia and agitation.<sup class="f">F38</sup></span></li>
+      <li><b class="n">Discharge</b><span>Transferred to psychiatry for medication changes, then discharged to subacute rehabilitation.<sup class="f">F42</sup> Nothing later is reported.<sup class="f">N8</sup></span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="paper teach" aria-labelledby="teachH">
+  <div class="wrap">
+    <h2 class="rv" id="teachH">Teaching points</h2>
+    <ol class="points">
+      <li><div><h3>Time religious experiences against seizures.</h3><p>They can occur during, after or between seizures, mainly in temporal lobe epilepsy.<sup class="f">R1</sup> After seizures they occur in 1.3 percent of all people with epilepsy and 2.2 percent of those with temporal lobe epilepsy.<sup class="f">R4</sup></p></div></li>
+      <li><div><h3>Postictal psychosis is part of the picture.</h3><p>In one study of religious ideation in temporal lobe epilepsy, 27 percent of cases occurred during postictal psychosis.<sup class="f">B3</sup> He had one in 2015.<sup class="f">F19</sup></p></div></li>
+      <li><div><h3>Look for hidden seizures, then look past them.</h3><p>His team used video-EEG to look for subclinical seizures and found none; his test scores showed a cognitive decline instead.<sup class="f">F35 F36 F42</sup></p></div></li>
+      <li><div><h3>Capgras from a lesion points right or frontal.</h3><p>Neurological Capgras usually comes with bifrontal or right-hemisphere lesions.<sup class="f">R7</sup> His damage fits that pattern, in the authors' reading.<sup class="f">F47</sup></p></div></li>
+      <li><div><h3>Count the senses.</h3><p>The authors think his hearing loss and poor vision added to the dementia and to his vulnerability to psychosis.<sup class="f">F46</sup></p></div></li>
+    </ol>
+  </div>
+</section>
+<!-- Newsletter signup: hidden until a provider is connected. Remove the hidden attribute to show it. -->
+<section class="signup" aria-labelledby="signH" hidden>
+  <div class="wrap">
+    <h2 id="signH">Interictal.</h2>
+    <p>One published case a week, told as a story, with the reasoning shown. By email.</p>
+    <label for="email" class="flabel">Email address</label>
+    <form id="signForm" novalidate onsubmit="return false">
+      <input id="email" type="email" name="email" placeholder="you@example.com" autocomplete="email" inputmode="email" spellcheck="false" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer id="source">
+  <h2>Source</h2>
+  <p>Barr WB, Liu A, Laduke C, Nadkarni S, Devinsky O. Religious conversion in an older male with longstanding epilepsy. <cite>Epilepsy &amp; Behavior Reports</cite>. 2022;18:100524. <a href="https://doi.org/10.1016/j.ebr.2022.100524" rel="noopener">doi:10.1016/j.ebr.2022.100524</a>. PMID 35528136. Open access, CC BY-NC-ND 4.0.</p>
+  <p>Mechanism and teaching points draw on two reviews the report cites (abstracts): Devinsky O, Lai G. <cite>Epilepsy Behav</cite>. 2008;12(4):636-43, <a href="https://doi.org/10.1016/j.yebeh.2007.11.011" rel="noopener">doi:10.1016/j.yebeh.2007.11.011</a>. Devinsky O. <cite>Neurology</cite>. 2009;72(1):80-7, <a href="https://doi.org/10.1212/01.wnl.0000338625.47892.74" rel="noopener">doi:10.1212/01.wnl.0000338625.47892.74</a>.</p>
+  <p>Example image of another patient: Alemam S, Bokhari SA, Al Ammour S, Hussein B. <cite>Cureus</cite>. 2023;15(11):e49623, <a href="https://doi.org/10.7759/cureus.49623" rel="noopener">doi:10.7759/cureus.49623</a>, CC BY 4.0.</p>
+  <p>Facts are from the published report, retold in original words. Its licence forbids adaptation, so his own MRI and the report's tables are not reproduced; test scores are listed from the printed numbers. Nothing was dramatized; the report does not name him, and neither does this page.</p>
+  <details class="facts" id="facts">
+    <summary>Every fact on this page, traced <span data-factcount>70 lines</span></summary>
+    <div class="facts-body">
+      <!--FACTS-->
+      <h3>From the case report</h3>
+      <dl>
+              <div id="fact-F1"><dt>F1</dt><dd>Man, 75 at the time of the report (abstract). Born and raised in New York City in the 1940s, with two parents and a brother.</dd></div>
+              <div id="fact-F2"><dt>F2</dt><dd>Jewish family with Eastern European ancestry; English spoken at home.</dd></div>
+              <div id="fact-F3"><dt>F3</dt><dd>Struggled in school (no learning or attention disorder reported); completed high school; career in retail sales.</dd></div>
+              <div id="fact-F4"><dt>F4</dt><dd>Said he &quot;retired&quot; in 2003; his family said he was fired for declining performance.</dd></div>
+              <div id="fact-F7"><dt>F7</dt><dd>No birth complication. Presumed infectious encephalitis in childhood, possibly with polio; he himself recalled mumps and a &quot;vaccination&quot; that made him very ill.</dd></div>
+              <div id="fact-F8"><dt>F8</dt><dd>Seizures from age 10, with mild left leg weakness that later resolved. Ran two marathons as an adult.</dd></div>
+              <div id="fact-F9"><dt>F9</dt><dd>Family reported intermittent sleep disturbance and paranoid delusions from his 40s; no psychiatric care until his 60s, when he was hospitalized for 3 weeks in 2003 for suicidal ideation after losing his job; then outpatient psychiatry and psychotherapy.</dd></div>
+              <div id="fact-F10"><dt>F10</dt><dd>First neurology evaluation 2014. Behavioral change had begun 5-10 years earlier with a religious conversion.</dd></div>
+              <div id="fact-F11"><dt>F11</dt><dd>Raised Jewish; converted to Catholicism after a revelation while looking at a painting of the Virgin Mary in a local church. Since then he felt a guardian angel constantly with him, guiding him.</dd></div>
+              <div id="fact-F12"><dt>F12</dt><dd>Episodes of suicidal ideation and paranoia were also reported. 2014 differential: interictal personality disorder, a psychotic process, or early dementia. Family stress around religion and his final arrangements.</dd></div>
+              <div id="fact-F13"><dt>F13</dt><dd>Medical history: hypertension, osteoporosis, bilateral sensorineural hearing loss, glaucoma with blindness in the right eye; frequent falls with fractures of the left clavicle and several ribs.</dd></div>
+              <div id="fact-F14"><dt>F14</dt><dd>Seizure types since childhood: focal to bilateral tonic-clonic (none in a decade) and focal impaired awareness seizures, a few times a month, which he described as not being aware of what was happening and his mind &quot;vibrating&quot;.</dd></div>
+              <div id="fact-F15"><dt>F15</dt><dd>Previously treated successfully with several antiseizure drugs including phenobarbital and phenytoin. In 2014: 2-4 focal impaired awareness seizures a month.</dd></div>
+              <div id="fact-F16"><dt>F16</dt><dd>Stopped psychotherapy after two years once the &quot;guardian angel took over&quot;; reported ongoing communication with the angel and with God.</dd></div>
+              <div id="fact-F17"><dt>F17</dt><dd>Believed a psychiatrist was against him because of the conversion, and changed providers.</dd></div>
+              <div id="fact-F18"><dt>F18</dt><dd>Medications: aripiprazole, valproic acid, escitalopram (adherent).</dd></div>
+              <div id="fact-F19"><dt>F19</dt><dd>Postictal psychosis in summer 2015, made worse by levetiracetam.</dd></div>
+              <div id="fact-F20"><dt>F20</dt><dd>Fall 2015: depressive symptoms, loss of interest, frequent thoughts about dying.</dd></div>
+              <div id="fact-F21"><dt>F21</dt><dd>Family history: heart disease (father), depression (father), suicidal ideation (father and a maternal cousin), a &quot;muscular disorder&quot; (brother).</dd></div>
+              <div id="fact-F22"><dt>F22</dt><dd>Video-EEG monitoring 2015: three seizures with impaired awareness and oral automatisms; onset right temporal region and posterior quadrant.</dd></div>
+              <div id="fact-F23"><dt>F23</dt><dd>Interictal EEG: right temporal sharp discharges, focal attenuation, delta slowing over the right temporal region.</dd></div>
+              <div id="fact-F24"><dt>F24</dt><dd>MRI 2014: right hippocampal atrophy and abnormal signal, slight right mammillary body atrophy: mesial temporal sclerosis.</dd></div>
+              <div id="fact-F25"><dt>F25</dt><dd>MRI: chronic encephalomalacia, atrophy and gliosis in the right parieto-occipital region, consistent with an old right posterior cerebral artery territory infarct, present before 2007 imaging and unchanged.</dd></div>
+              <div id="fact-F26"><dt>F26</dt><dd>MRI: bilateral parieto-occipital focal cortical atrophy on moderate global atrophy; mild progression of nonspecific deep white matter change consistent with chronic small vessel disease.</dd></div>
+              <div id="fact-F27"><dt>F27</dt><dd>Average general intellectual ability; no general cognitive decline.</dd></div>
+              <div id="fact-F28"><dt>F28</dt><dd>Deficits: working memory, processing speed, cognitive flexibility, problem solving, naming, semantic fluency, episodic memory. Relative strengths: visual and spatial functions.</dd></div>
+              <div id="fact-F29"><dt>F29</dt><dd>Wisconsin Card Sorting (64-card) stopped for conceptual difficulty and perseveration.</dd></div>
+              <div id="fact-F30"><dt>F30</dt><dd>Selected scores flagged below norms (&gt;1.5 SD): RBANS list learning ss 4; RBANS semantic fluency ss 4; RBANS coding ss 3; list recall &lt;2nd percentile; list recognition &lt;2nd percentile; story recall ss 4; Trail Making A ss 5; Trail Making B ss 2 (300 s); semantic fluency ss 3; WASI matrix reasoning T 32. RBANS delayed memory index SS 56; RBANS total SS 74.</dd></div>
+              <div id="fact-F31"><dt>F31</dt><dd>Normal-range examples: TOPF SS 90; WASI verbal index SS 95; Mattis DRS-2 total 137 (ss 10); digit span (WAIS-IV) ss 8; letter fluency ss 10; picture naming 26-50th percentile; line orientation 51-75th percentile.</dd></div>
+              <div id="fact-F32"><dt>F32</dt><dd>Behavior in testing: appeared depressed; perseverated on religious content.</dd></div>
+              <div id="fact-F33"><dt>F33</dt><dd>MMPI-2-RF flagged high: infrequent responses T 83, emotional/internalizing dysfunction T 71, thought dysfunction T 74, demoralization T 77, ideas of persecution T 70, aberrant experiences T 66. Profile read as mood disorder with delusional features; endorsed paranoid delusion and thought broadcasting items.</dd></div>
+              <div id="fact-F34"><dt>F34</dt><dd>Diagnosis: mild neurocognitive disorder. Memory and semantic retrieval pattern read as more consistent with Alzheimer&#x27;s disease than frontotemporal dementia; strong visuospatial skills read as inconsistent with posterior cortical atrophy (the syndrome). Testing was complicated by vision and hearing loss and by mood.</dd></div>
+              <div id="fact-F35"><dt>F35</dt><dd>Readmitted for video-EEG to look for subclinical seizures; family reported functional decline, more confusion, delusions of grandeur; meds taken as prescribed; no increase in seizures.</dd></div>
+              <div id="fact-F36"><dt>F36</dt><dd>Video-EEG: no clinical or subclinical seizures; frontal intermittent rhythmic delta activity; right occipital and right temporal polymorphic slowing; right temporal sharp waves awake and asleep; sleep-potentiated left temporal sharp waves.</dd></div>
+              <div id="fact-F37"><dt>F37</dt><dd>Started quetiapine for delusions.</dd></div>
+              <div id="fact-F38"><dt>F38</dt><dd>One month later, back in hospital: tried to leave home alone in cold weather without a coat; more paranoid delusions and agitation; worse in the evening, preventing sleep.</dd></div>
+              <div id="fact-F39"><dt>F39</dt><dd>Locked himself in the bathroom believing his wife was the Devil and trying to hurt him and the family. Stopped wearing glasses, believing God would cure his vision. Family unsure about hallucinations; none reported on direct questioning.</dd></div>
+              <div id="fact-F40"><dt>F40</dt><dd>Exam: disoriented; could not say why he was in hospital. Poor vision attributed to worsening glaucoma. Head CT: no acute process.</dd></div>
+              <div id="fact-F41"><dt>F41</dt><dd>In hospital: increasing agitation, yelling threats at the Devil; tried to put a cross on a chain into his mouth. Capgras features: believed his wife had been replaced by an &quot;evil doppelganger&quot;.</dd></div>
+              <div id="fact-F42"><dt>F42</dt><dd>Repeat testing limited by disorganized thinking, hearing loss and poor vision. Mattis DRS fell from 137/144 (2015) to 113/144, below the dementia cutoff. Transferred to psychiatry for medication changes; discharged to subacute rehabilitation.</dd></div>
+              <div id="fact-F43"><dt>F43</dt><dd>Seizure activity at the time of the conversion is unknown; the authors suggest it may have arisen during a seizure or after a seizure cluster, as in other cases. Hypothesis.</dd></div>
+              <div id="fact-F44"><dt>F44</dt><dd>EEG supported right temporal lobe epilepsy. A decline in work and mood coincided with more frequent seizures.</dd></div>
+              <div id="fact-F45"><dt>F45</dt><dd>Over time, language problems and left-sided and bilateral frontal EEG changes appeared: progression from right-sided to bilateral dysfunction.</dd></div>
+              <div id="fact-F46"><dt>F46</dt><dd>Hearing loss and poor vision developed after the conversion and likely added to the dementia and to vulnerability to psychosis.</dd></div>
+              <div id="fact-F47"><dt>F47</dt><dd>The imaging showed posterior cortical atrophy, but the clinical picture was atypical for the PCA syndrome; right parieto-occipital and frontal abnormalities fit what is reported in organic delusions including Capgras.</dd></div>
+              <div id="fact-F48"><dt>F48</dt><dd>The religious content of the Capgras delusion likely carried over from his earlier delusions.</dd></div>
+              <div id="fact-F49"><dt>F49</dt><dd>FTD can bring religious change (Geschwind syndrome features), but age of onset and test profile fit Alzheimer&#x27;s disease better.</dd></div>
+              <div id="fact-F50"><dt>F50</dt><dd>Novel feature per the authors: progression from religious conversion to dementia with religious delusions.</dd></div>
+            </dl>
+      <h3>Background, as the case authors state it</h3>
+      <dl>
+              <div id="fact-B1"><dt>B1</dt><dd>The ancient Greeks called epilepsy the Sacred Disease; several prophets and religious founders had seizures (Devinsky &amp; Lai 2008; Trimble &amp; Freeman 2006).</dd></div>
+              <div id="fact-B2"><dt>B2</dt><dd>Overall, people with epilepsy hold religious practices and beliefs similar to those without epilepsy.</dd></div>
+              <div id="fact-B3"><dt>B3</dt><dd>In one study of religious ideation in TLE, 27% of cases occurred during postictal psychosis (Ogata &amp; Miyakawa 1998).</dd></div>
+              <div id="fact-B4"><dt>B4</dt><dd>Hyperreligiosity also occurs in frontotemporal dementia.</dd></div>
+              <div id="fact-B5"><dt>B5</dt><dd>Patients with epilepsy and hyperreligiosity have more postictal psychoses and bilateral cerebral dysfunction (Trimble &amp; Freeman 2006).</dd></div>
+            </dl>
+      <h3>From reviews the report cites</h3>
+      <dl>
+              <div id="fact-R1"><dt>R1</dt><dd>(Devinsky et al. 2008) Religious experiences are linked to epilepsy during (ictal), after (postictal) and between (interictal) seizures, especially in a small group with temporal lobe epilepsy.</dd></div>
+              <div id="fact-R2"><dt>R2</dt><dd>(Devinsky et al. 2008) Ictal religious experiences: 0.4-3.1% of partial epilepsy patients in literature surveys; religious auras in 3.9% of epilepsy patients.</dd></div>
+              <div id="fact-R3"><dt>R3</dt><dd>(Devinsky et al. 2008) Ictal religious experiences predominate in right temporal lobe epilepsy; postictal and interictal ones occur most in TLE with bilateral foci.</dd></div>
+              <div id="fact-R4"><dt>R4</dt><dd>(Devinsky et al. 2008) Postictal religious experiences: 1.3% of all epilepsy patients, 2.2% of TLE patients. Many epilepsy-related conversions happened postictally.</dd></div>
+              <div id="fact-R6"><dt>R6</dt><dd>(Devinsky et al. 2008) A neurological mechanism most likely plays a large role, with the limbic system often proposed; the leading model splits ecstatic experience (right temporal) from ongoing belief and conviction (right frontal). Model.</dd></div>
+              <div id="fact-R7"><dt>R7</dt><dd>(Devinsky et al. 2009) When Capgras and reduplicative paramnesia come from neurological disease, lesions are usually bifrontal and/or right hemispheric.</dd></div>
+              <div id="fact-R8"><dt>R8</dt><dd>(Devinsky et al. 2009) Proposed dual mechanism: right hemisphere and frontal damage impairs self-monitoring and the attaching of emotional familiarity to what is seen; the released left hemisphere supplies false explanations, and its habit of sorting into two categories invents a double or impostor. The leading model, not established fact.</dd></div>
+              <div id="fact-R9"><dt>R9</dt><dd>(Devinsky et al. 2009) Summary line: the lesion is on the right, but the left hemisphere is the one deluded. (Paraphrase only.)</dd></div>
+            </dl>
+      <h3>Example images of other patients</h3>
+      <dl>
+              <div id="fact-E1"><dt>E1</dt><dd>Alemam S, Bokhari SA, Al Ammour S, Hussein B. A case of treatment-resistant schizophrenia with mesial temporal sclerosis: a case report. Cureus 2023;15(11):e49623. doi:10.7759/cureus.49623. PMID 38161891, PMC10755633. CC BY 4.0 (PMC open-access licence code). Figure 1, a coronal FLAIR MRI: the authors&#x27; legend says it shows the right hippocampus smaller than the left; their arrow sits on the image&#x27;s left side. Their text: brain MRI with decreased right hippocampal volume and right mesial temporal sclerosis. Not cited by the case report.</dd></div>
+            </dl>
+      <h3>What the report does not say</h3>
+      <dl>
+              <div id="fact-N1"><dt>N1</dt><dd>Full MSE at any single visit: appearance, speech, affect, thought process, insight and judgment are not described as such. Reported pieces: disoriented (F40), agitation (F41), delusions (F39, F41), depressed appearance and perseveration in 2015 (F32), hallucinations not reported on questioning (F39).</dd></div>
+              <div id="fact-N2"><dt>N2</dt><dd>Physical exam beyond vision: no vitals, no neurological exam findings in 2019 (old left leg weakness resolved, F8).</dd></div>
+              <div id="fact-N3"><dt>N3</dt><dd>ROS: only sleep disturbance (F38), hearing and vision loss (F13), falls (F13) are reported.</dd></div>
+              <div id="fact-N4"><dt>N4</dt><dd>Blood tests, valproate level, B12, thyroid, infection screen: none reported.</dd></div>
+              <div id="fact-N5"><dt>N5</dt><dd>Seizure activity at the time of the conversion (F43).</dd></div>
+              <div id="fact-N6"><dt>N6</dt><dd>Genetic or biomarker testing for Alzheimer&#x27;s disease.</dd></div>
+              <div id="fact-N8"><dt>N8</dt><dd>Outcome after rehabilitation discharge.</dd></div>
+              <div id="fact-N9"><dt>N9</dt><dd>Which antipsychotic doses; whether quetiapine helped.</dd></div>
+            </dl>
+    </div>
+  </details>
+  <div class="disc">Educational only. Not medical advice. This page does not diagnose or treat any condition. If you are worried about your health or someone else's, see a clinician. If you are thinking about suicide, or worried about someone who is, in the US call or text 988 (Suicide and Crisis Lifeline); elsewhere, contact your local emergency number.</div>
+  <div class="row">
+    <button id="traceBtn" type="button" aria-pressed="false">Show fact trace</button>
+    <a href="/cases/">All case files</a>
+    <span>Elliot Crooks · elliotcrooks.com · © 2026</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+'use strict';
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
+const smooth=t=>{t=clamp(t);return t*t*(3-2*t)};
+const NS='http://www.w3.org/2000/svg';
+const el=(n,a,p)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);p&&p.appendChild(e);return e};
+
+/* temporary gate, same key and storage as the rest of the site */
+(function(){const PASS='elliot',g=$('#gate'),i=$('#gate-input'),b=$('#gate-btn'),er=$('#gate-err');const bg=[...document.body.children].filter(e=>e!==g&&e.tagName!=='SCRIPT');const enter=()=>requestAnimationFrame(()=>requestAnimationFrame(()=>document.body.classList.add('in')));let ok=false;try{ok=sessionStorage.getItem('ec_auth')==='1'}catch(e){}if(ok){g.classList.add('gone');enter();return;}bg.forEach(e=>e.inert=true);function go(){if(i.value===PASS){try{sessionStorage.setItem('ec_auth','1')}catch(e){}g.classList.add('gone');bg.forEach(e=>e.inert=false);enter();}else{er.classList.add('show');i.value='';i.focus();setTimeout(()=>er.classList.remove('show'),2000);}}b.addEventListener('click',go);i.addEventListener('keydown',e=>{if(e.key==='Enter')go();});i.focus();})();
+
+/* cursor */
+if(matchMedia('(pointer:fine)').matches&&!RM){const cur=$('#cur'),ring=$('#curR');let mx=-99,my=-99,rx=-99,ry=-99;document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cur.style.left=mx+'px';cur.style.top=my+'px'},{passive:true});(function aR(){rx+=(mx-rx)*.14;ry+=(my-ry)*.14;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(aR)})();document.addEventListener('mouseover',e=>{ring.classList.toggle('h',!!e.target.closest('a,button,input'))});}
+
+/* menu */
+const hb=$('#hamburger'),dr=$('#drawer');function menu(o){hb.classList.toggle('open',o);dr.classList.toggle('open',o);hb.setAttribute('aria-expanded',o);hb.setAttribute('aria-label',o?'Close menu':'Open menu');document.body.style.overflow=o?'hidden':'';[$('main'),$('footer'),$('.rail')].forEach(e=>e.inert=o);if(o)dr.querySelector('a').focus();}
+hb.addEventListener('click',()=>menu(!dr.classList.contains('open')));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dr.classList.contains('open')){menu(false);hb.focus();}});
+
+/* headline reveal */
+const io=new IntersectionObserver(es=>{es.forEach(x=>{if(!x.isIntersecting)return;x.target.classList.add('on');io.unobserve(x.target);})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+$$('h2.rv').forEach(h=>{const l=document.createElement('span');l.className='ln';while(h.firstChild)l.appendChild(h.firstChild);h.appendChild(l);});
+$$('h2.rv,#revealH').forEach(e=>io.observe(e));
+
+/* exam tabs (ARIA tabs pattern) */
+const tabs=$$('[role=tab]'),panels=$$('[role=tabpanel]');
+function sel(t,focus){tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;$('#'+x.getAttribute('aria-controls')).hidden=!on;});if(focus)t.focus();}
+tabs.forEach((t,i)=>{t.addEventListener('click',()=>sel(t));t.addEventListener('keydown',e=>{let j=null;if(e.key==='ArrowRight')j=(i+1)%tabs.length;if(e.key==='ArrowLeft')j=(i-1+tabs.length)%tabs.length;if(e.key==='Home')j=0;if(e.key==='End')j=tabs.length-1;if(j!==null){e.preventDefault();sel(tabs[j],true);}});});
+function counts(on){$$('[data-count]').forEach(c=>{const p=$('#'+c.dataset.count);const n=$$('.fd.ab',p).filter(f=>!(on&&f.classList.contains('flip'))).length+(on?$$('.fd.up',p).length:0);c.textContent=n+' abnormal';});}counts(false);
+
+/* visit switch: shows what the report records at the next hospital visit; rows it did not re-describe stay as they were */
+const lb=$('#lzpBtn'),ls=$('#lzpState'),box=$('#examBox');
+lb.addEventListener('click',()=>{const on=lb.getAttribute('aria-pressed')!=='true';lb.setAttribute('aria-pressed',on);box.classList.toggle('post',on);ls.textContent=on?'Showing: 2019':'Showing: 2014-2015';counts(on);});
+
+/* differential accordions */
+$$('.ddx-item button').forEach(b=>b.addEventListener('click',()=>{const it=b.parentElement,o=!it.classList.contains('open');it.classList.toggle('open',o);b.setAttribute('aria-expanded',o);}));
+
+/* lab bars: shared log axis of value ÷ upper limit. Positions are computed from the printed values; nothing animates through other values. */
+const A0=Math.log(0.15),A1=Math.log(30);const pos=x=>clamp((Math.log(Math.max(x,0.15))-A0)/(A1-A0))*100;
+$$('.axis-ticks').forEach(tk=>{[[0.25,'¼×'],[0.5,'½×'],[1,'1×'],[2,'2×'],[5,'5×'],[10,'10×'],[20,'20×']].forEach(([v,l])=>{const s=document.createElement('span');s.style.left=pos(v)+'%';s.textContent=l;tk.appendChild(s);});});
+$$('.lab[data-v]').forEach(r=>{const v=+r.dataset.v,lo=+r.dataset.lo,hi=+r.dataset.hi,b=$('.bar',r);const m=v/hi;
+  const add=(c,st,txt)=>{const d=document.createElement('i');d.className=c;Object.assign(d.style,st);if(txt)d.textContent=txt;b.appendChild(d);return d;};
+  add('track',{});[0.25,0.5,1,2,5,10,20].forEach(g=>add('grid',{left:pos(g)+'%'}));
+  const L=pos(lo/hi);add('norm',{left:L+'%',width:(pos(1)-L)+'%'});
+  if(r.dataset.soft){const s=pos(+r.dataset.soft/hi);add('norm soft',{left:s+'%',width:(pos(1)-s)+'%'});}
+  if(r.dataset.was)add('ghost',{left:pos(+r.dataset.was/hi)+'%'});
+  add(v>=lo&&v<=hi?'dot ok':'dot',{left:pos(m)+'%'});
+  const x=r.dataset.x||(m>1?(m>=10?Math.round(m):m.toFixed(1))+'× upper limit':v<lo?(v/lo*100).toFixed(0)+'% of lower limit':'in range');
+  const px=pos(m),lab=add('x',{left:px+'%'},x);if(px>78)lab.classList.add('r');else if(px<15)lab.classList.add('l');});
+
+/* scroll loop */
+const prog=$('#prog'),chs=$$('[data-ch]'),links=$$('.rail a'),nch=$('#nch'),rail=$('#rail');let tick=false;
+function onScroll(){tick=false;const vh=innerHeight,max=document.documentElement.scrollHeight-vh;prog.style.transform='scaleX('+clamp(scrollY/max)+')';
+  let cur=-1;chs.forEach((c,i)=>{if(c.getBoundingClientRect().top<vh*.5)cur=i});const nt=cur<0?'':links[cur].textContent;if(nch.textContent!==nt)nch.textContent=nt;
+  links.forEach((l,i)=>{l.classList.toggle('on',i===cur);if(i===cur)l.setAttribute('aria-current','true');else l.removeAttribute('aria-current')});
+  rail.classList.toggle('paper',cur>=0&&chs[cur].classList.contains('paper'));}
+addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});addEventListener('resize',()=>{onScroll();if(innerWidth>1024&&dr.classList.contains('open'))menu(false)},{passive:true});onScroll();
+
+/* fact trace */
+const tb=$('#traceBtn');function setTrace(o){document.body.classList.toggle('trace',o);tb.setAttribute('aria-pressed',o);tb.textContent=o?'Hide fact trace':'Show fact trace';}
+$$('sup.f').forEach(sp=>{sp.innerHTML=sp.textContent.trim().split(/\s+/).map(c=>'<a href="#fact-'+c+'">'+c+'</a>').join(' ')});
+document.addEventListener('click',e=>{const a=e.target.closest('sup.f a');if(a)$('#facts').open=true;});
+if(/^#fact-/.test(location.hash))$('#facts').open=true;
+tb.addEventListener('click',()=>setTrace(!document.body.classList.contains('trace')));if(/[?&]trace=1/.test(location.search))setTrace(true);
+})();
+</script>
+<script src="/assets/rad.js" defer></script>
+</body>
+</html>

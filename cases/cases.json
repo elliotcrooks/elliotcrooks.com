@@ -67,5 +67,15 @@
     "image": "/cases/06-ai-chatbot-psychosis/eliza.png",
     "alt": "A text-terminal conversation with ELIZA, an early chatbot",
     "credit": "Screenshot of ELIZA, not her chatbot: Wikimedia Commons, public domain"
+  },
+  {
+    "n": "07",
+    "slug": "07-epilepsy-religious-capgras",
+    "title": "Religious delusions in a man with lifelong epilepsy",
+    "blurb": "Seizures since he was 10, a religious conversion years ago, and now he is sure his wife is the Devil.",
+    "meta": "Epilepsy & Behavior Reports, 2022 · open access",
+    "image": "/cases/07-epilepsy-religious-capgras/hippocampal-sclerosis-example.jpg",
+    "alt": "Coronal MRI of another patient showing a smaller right hippocampus",
+    "credit": "MRI of another patient, not him: Alemam et al. 2023, CC BY 4.0"
   }
 ]
