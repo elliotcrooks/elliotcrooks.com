@@ -228,3 +228,19 @@ html:not(.js) .scan-tog{display:none}
 @media(max-width:640px){.syn li{grid-template-columns:1fr}}
 .paper .scan figcaption,.light .scan figcaption{background:#00070f;--text:#EEE9E1;--ink-2:#BCC6CE}
 .reveal .syn{border-color:rgba(255,255,255,.35)}.reveal .syn li{border-color:rgba(255,255,255,.35)}.reveal .syn .sv i.y{background:#fff}
+
+/* ---------- 9. light theme on case pages ---------- */
+/* paper sections keep their ivory ground (pages paint it with var(--iv), which turns to ink in light mode) */
+html[data-theme=light] section.paper,html[data-theme=light] section.light{background:#F2EDE4!important}
+/* grounds that stay dark in both themes: their text keeps the night roles */
+html[data-theme=light] :is(section.pause,section.reveal.on-signal,.scan-bar,.scan-img,.art){
+  --text:#EEE9E1;--ink-2:#BCC6CE;--iv:#F5F0E8;--rule:rgba(245,240,232,.16);--st:#8DB8D3;--sa:#C9B99A;color:#EEE9E1}
+html[data-theme=light] section.pause{background:#0B2A3D!important}
+html[data-theme=light] section.reveal:not(.on-signal){background:var(--space)!important}
+html[data-theme=light]{--sa:#76603A}
+html[data-theme=light] a.skip{background:#0B2A3D!important;color:#fff!important}
+html[data-theme=light] .dim{color:var(--ink-2)!important}
+html[data-theme=light] .lab dd small{opacity:1!important;color:var(--ink-2)!important}
+html[data-theme=light] .scan-cred a{color:#2B5F82}
+html[data-theme=light] .paper .scan figcaption a,html[data-theme=light] .light .scan figcaption a{color:#8DB8D3}
+html[data-theme=light] footer :is(p,span,cite,i){color:var(--ink-2)!important;opacity:1!important}

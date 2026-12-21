@@ -1,11 +1,8 @@
-/* Light / dark theme. Dark is the default; the choice is kept in localStorage.
-   Case pages stay dark for now (their figures are drawn for a dark ground). */
+/* Light / dark theme. Dark is the default; the choice is kept in localStorage. */
 (function(){
   var d=document.documentElement, k='ec_theme';
-  var locked=/^\/cases\/\d/.test(location.pathname);
   var t=null; try{t=localStorage.getItem(k)}catch(e){}
-  if(!locked && t==='light') d.setAttribute('data-theme','light');
-  if(locked) return;
+  if(t==='light') d.setAttribute('data-theme','light');
   function label(){return d.getAttribute('data-theme')==='light'?'Dark mode':'Light mode'}
   function make(cls){
     var b=document.createElement('button'); b.type='button'; b.className='theme-tog '+cls;
