@@ -87,5 +87,15 @@
     "image": "/cases/08-shared-capgras-sisters/lasegue-1876.jpg",
     "alt": "Portrait photograph of the psychiatrist Charles Lasègue in 1876",
     "credit": "Charles Lasègue, 1876: collection H. Cesbron, Wikimedia Commons, CC0"
+  },
+  {
+    "n": "09",
+    "slug": "09-tiktok-functional-tics",
+    "title": "Sudden tics in six teenage girls",
+    "blurb": "A 13-year-old touches her neck, and then she cannot stop moving for six hours. She is one of six teenage girls seen at one clinic within three months.",
+    "meta": "Movement Disorders Clinical Practice, 2021 · free on PMC",
+    "image": "/cases/09-tiktok-functional-tics/fmri-agency-map.jpg",
+    "alt": "Group fMRI map from another study on an inflated brain, with regions such as the temporoparietal junction labelled",
+    "credit": "fMRI map from another study, not these girls: Nahab et al. 2017, PLoS One, CC0"
   }
 ]
