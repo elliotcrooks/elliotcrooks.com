@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>document.documentElement.classList.add('js')</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Silent Lesion, case 04. After a four-day music festival, a woman in her early 20s cannot say her own name. A scroll-through case retold from a published open-access report.">
@@ -364,7 +365,9 @@ footer a{transition:color .2s}footer a:hover{color:var(--signal-hover)}
 /* ---- case 04 page additions (DESIGN.md v2) ---- */
 .cu .s{font-family:var(--fm)!important;font-weight:500}
 .scanpair{display:grid;grid-template-columns:1fr 1fr;gap:1rem;max-width:46rem;margin:clamp(1.6rem,3vw,2.4rem) 0}
-.scanpair .scanrow{margin:0}
+.scanpair .scan figcaption p{font-size:var(--t-small);line-height:1.55}
+.scans{max-width:46rem}.scans.two .scan{max-width:none}
+.scanrow{margin:0}
 @media(max-width:640px){.scanpair{grid-template-columns:1fr}}
 .bar .dot.ok{background:var(--text)}
 .lab-note+p{margin-top:1.4rem}
@@ -381,6 +384,8 @@ footer a{transition:color .2s}footer a:hover{color:var(--signal-hover)}
 .portrait img{width:7rem;height:auto;border:1px solid var(--line-2);filter:grayscale(1)}
 .portrait .t{display:block;font-size:var(--t-small);line-height:1.5}
 .portrait .k{display:block;margin-top:.6rem;font-size:var(--t-label);color:var(--ink-2);letter-spacing:.02em}
+.scan figcaption p{font-size:var(--t-small);line-height:1.55}
+.scans{max-width:46rem}.scans.two .scan{max-width:none}
 .scanrow{margin:clamp(1.6rem,3vw,2.4rem) 0;max-width:46rem}
 .fd.rd>span{font-weight:400}
 .zoom{display:block;cursor:zoom-in}
@@ -637,38 +642,74 @@ footer a{transition:color .2s}footer a:hover{color:var(--signal-hover)}
       <div class="lab text" role="row"><span class="nm" role="rowheader">Head CT</span><span class="txt" role="cell"><i class="mk ok"></i><span>Only mild thickening of the sinus lining.<sup class="f">F23</sup></span></span></div>
     </div>
 
-    <figure class="scanrow">
-      <div class="art"><a href="her-mri-brain.jpg" class="zoom" title="Open full size"><img src="her-mri-brain.jpg" alt="Two axial FLAIR slices of her brain, labelled A and B, with no bright areas in the white matter or deep grey nuclei" width="1200" height="574" loading="lazy" decoding="async"></a></div>
+    <figure class="scan">
+      <div class="scan-img">
+        <img src="her-mri-brain.jpg" width="1200" height="574" alt="Two axial FLAIR slices of her brain from the published report, labelled A and B, with no bright areas" loading="lazy" decoding="async">
+        <svg viewBox="0 0 1200 574" aria-hidden="true">
+          <text class="side" x="10" y="300" style="font-size:40px">R</text><text class="side" x="1166" y="300" style="font-size:40px">L</text>
+          <g class="ann">
+            <ellipse class="mk-l" cx="292" cy="262" rx="95" ry="120"/>
+            <g class="mk-n"><circle cx="200" cy="130" r="36"/><text x="200" y="130" style="font-size:40px">1</text></g>
+            <ellipse class="mk-l" cx="835" cy="288" rx="42" ry="60"/>
+            <ellipse class="mk-l" cx="980" cy="288" rx="42" ry="60"/>
+            <g class="mk-n"><circle cx="908" cy="380" r="36"/><text x="908" y="380" style="font-size:40px">2</text></g>
+          </g>
+        </svg>
+      </div>
+      <div class="scan-bar"><span class="scan-seq">Her scan · MRI, day 5 · axial FLAIR</span><button class="scan-tog" type="button">Show findings</button></div>
       <figcaption>
-        <span class="t"><span class="fd ok rd"><i class="mk ok"></i><span>Her brain MRI, day 5. FLAIR makes damaged or swollen tissue bright. Here the brain tissue, the deep grey nuclei (basal ganglia) and the white matter around the ventricles all look normal: no toxic damage to the white matter and no new lesion.<sup class="f">F45 F26</sup></span></span></span>
-        <span class="k"><b>Her scan</b> · Agostinho et al. 2026, Fig. 3 A–B, CC BY 4.0, cropped</span>
+        <ol class="scan-key">
+          <li><span class="n">1</span><span>The white matter around the ventricles: no bright patches.<sup class="f">F45</sup></span></li>
+          <li><span class="n">2</span><span>The deep grey nuclei (basal ganglia) on both sides: normal.<sup class="f">F45</sup></span></li>
+        </ol>
+        <p class="scan-cred">Image: Agostinho F, et al. <cite>Cureus</cite> 2026, figure 3 A–B, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>. Cropped. R and L letters and the numbered marks are ours.</p>
       </figcaption>
     </figure>
 
-    <div class="scanpair">
-      <figure class="scanrow">
-        <div class="art"><a href="her-cord-axial.jpg" class="zoom" title="Open full size"><img src="her-cord-axial.jpg" alt="Axial T2 MRI through her neck, labelled D. The spinal cord sits in bright spinal fluid and has a uniform grey signal." width="750" height="745" loading="lazy" decoding="async"></a></div>
+    <div class="scans two">
+      <figure class="scan">
+        <div class="scan-img">
+          <img src="her-cord-axial.jpg" width="750" height="745" alt="Axial T2 MRI through her neck from the published report, labelled D. The spinal cord sits in a bright ring of spinal fluid and has a uniform grey signal." loading="lazy" decoding="async">
+          <svg viewBox="0 0 750 745" aria-hidden="true">
+            <g class="ann">
+              <ellipse class="mk-l" cx="346" cy="510" rx="28" ry="13"/>
+              <g class="mk-n"><circle cx="440" cy="575" r="30"/><text x="440" y="575" style="font-size:34px">1</text></g>
+            </g>
+          </svg>
+        </div>
+        <div class="scan-bar"><span class="scan-seq">Her neck · MRI, day 5 · axial T2</span><button class="scan-tog" type="button">Show findings</button></div>
         <figcaption>
-          <span class="t"><span class="fd ok rd"><i class="mk ok"></i><span>Her neck, day 5. The cord is the grey disc inside the bright ring of spinal fluid. Its back part is uniform: no inverted V. The sagittal view, not shown, was normal along the whole neck.<sup class="f">F45</sup></span></span></span>
-          <span class="k"><b>Her scan</b> · Agostinho et al. 2026, Fig. 3 D, CC BY 4.0, cropped</span>
+          <ol class="scan-key">
+            <li><span class="n">1</span><span>The back (dorsal) columns of her cord: uniform grey, no inverted V. The sagittal view, not shown, was normal along the whole neck.<sup class="f">F45</sup></span></li>
+          </ol>
+          <p class="scan-cred">Image: Agostinho F, et al. <cite>Cureus</cite> 2026, figure 3 D, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>. Cropped. The numbered mark is ours.</p>
         </figcaption>
       </figure>
-      <figure class="scanrow">
-        <div class="art"><a href="inverted-v-example.jpg" class="zoom" title="Open full size"><img src="inverted-v-example.jpg" alt="Axial T2 MRI through the upper neck of another patient. Two orange arrows point to bright paired stripes in the back of the spinal cord, forming an upside-down V." width="395" height="292" loading="lazy" decoding="async"></a></div>
+      <figure class="scan">
+        <div class="scan-img">
+          <img src="inverted-v-example.jpg" width="395" height="292" alt="Axial T2 MRI through the upper neck of another patient. Two orange arrows point to bright paired stripes in the back of the spinal cord, forming an upside-down V." loading="lazy" decoding="async">
+        </div>
+        <div class="scan-bar"><span class="scan-seq">Another patient, not her · axial T2</span></div>
         <figcaption>
-          <span class="t">What she did not have. In another patient, a man with unsteady legs and lost vibration sense after heavy nitrous oxide use, the back columns of the cord turn bright in an upside-down V (arrows).<sup class="f">E1</sup> It is the kind of cord damage nitrous oxide classically causes after months of heavy use.<sup class="f">B2</sup></span>
-          <span class="k"><b>Example</b> · another patient, not her · Witzig et al. 2026, Fig. 1, CC BY 4.0, cropped</span>
+          <p>What she did not have. In a man with unsteady legs and lost vibration sense after heavy nitrous oxide use, the back columns of the cord turn bright in an upside-down V (the authors' arrows).<sup class="f">E1</sup> It is the kind of cord damage nitrous oxide classically causes after months of heavy use.<sup class="f">B2</sup></p>
+          <p class="scan-cred">Image: Witzig, et al. <cite>Cureus</cite> 2026, figure 1, axial panel, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>. Cropped.</p>
         </figcaption>
       </figure>
     </div>
 
-    <figure class="scanrow">
-      <div class="art"><a href="her-eeg.jpg" class="zoom" title="Open full size"><img src="her-eeg.jpg" alt="Twenty seconds of her EEG on day 5: rows of regular brain-wave traces from each scalp electrode, with no slow waves and no spikes" width="1150" height="764" loading="lazy" decoding="async"></a></div>
+    <figure class="scan" style="max-width:46rem">
+      <div class="scan-img">
+        <img src="her-eeg.jpg" width="1150" height="764" alt="About twenty seconds of her EEG on day 5 from the published report: rows of regular brain-wave traces from each scalp electrode, with no slow waves and no spikes" loading="lazy" decoding="async">
+      </div>
+      <div class="scan-bar"><span class="scan-seq">Her EEG · day 5 · 19-channel routine recording</span></div>
       <figcaption>
-        <span class="t"><span class="fd ok rd"><i class="mk ok"></i><span>Her EEG, day 5. A well-organized background, with a normal alpha rhythm of about 11 per second at the back of the head that is symmetric and damped when she opens her eyes. No slowing anywhere and no epileptic discharges.<sup class="f">F47 F26</sup> It was ordered because her consciousness fluctuated and her sibling has epilepsy.<sup class="f">F26</sup></span></span></span>
-        <span class="k"><b>Her recording</b> · Agostinho et al. 2026, Fig. 4, CC BY 4.0, cropped</span>
+        <p>A well-organized background, with a normal alpha rhythm of about 11 per second at the back of the head that is symmetric and damped when she opens her eyes. No slowing anywhere and no epileptic discharges.<sup class="f">F47 F26</sup> It was ordered because her consciousness fluctuated and her sibling has epilepsy.<sup class="f">F26</sup></p>
+        <p class="scan-cred">Image: Agostinho F, et al. <cite>Cureus</cite> 2026, figure 4, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>. Cropped to the left 70 percent.</p>
       </figcaption>
     </figure>
+    <div class="read">
+      <div><h3>How to read it</h3><p>FLAIR makes fluid dark and damaged or swollen tissue bright; on her brain scan nothing is bright that should not be: no toxic white-matter damage and no new lesion.<sup class="f">F45 F26</sup> On the neck scan, the spinal cord is the grey disc inside the white ring of spinal fluid, and its back part is where nitrous oxide damage would show.<sup class="f">B2 E1</sup></p></div>
+    </div>
     <p class="q">Everything structural is normal. The one objective clue is a B12 that looks fine and a homocysteine that says otherwise. What turns off B12 without lowering it?</p>
   </div>
 </section>
@@ -925,5 +966,6 @@ if(/^#fact-/.test(location.hash))$('#facts').open=true;
 tb.addEventListener('click',()=>setTrace(!document.body.classList.contains('trace')));if(/[?&]trace=1/.test(location.search))setTrace(true);
 })();
 </script>
+<script src="/assets/rad.js" defer></script>
 </body>
 </html>
