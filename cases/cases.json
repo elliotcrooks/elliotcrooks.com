@@ -47,5 +47,15 @@
     "image": "/cases/04-nitrous-oxide-psychosis/her-mri-brain.jpg",
     "alt": "Her brain MRI, two FLAIR slices, both normal",
     "credit": "MRI from the case report, Agostinho et al. 2026, CC BY 4.0"
+  },
+  {
+    "n": "05",
+    "slug": "05-bromism-ai-advice",
+    "title": "Paranoia, hallucinations and a negative anion gap",
+    "blurb": "A 60-year-old man is sure his neighbor is poisoning him. His chloride is 126 and his anion gap is below zero.",
+    "meta": "Annals of Internal Medicine: Clinical Cases, 2025 · open access",
+    "image": "/cases/05-bromism-ai-advice/sodium-bromide.jpg",
+    "alt": "A small heap of white sodium bromide crystals in a glass dish",
+    "credit": "Photo of a laboratory sample: Walkerma, Wikimedia Commons, public domain"
   }
 ]
